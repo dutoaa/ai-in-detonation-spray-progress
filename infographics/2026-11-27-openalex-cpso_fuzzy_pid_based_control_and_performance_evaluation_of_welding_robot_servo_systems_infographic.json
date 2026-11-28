@@ -1,0 +1,26 @@
+{
+  "key_insight": "CPSO-Fuzzy PID combines offline global parameter optimization with online fuzzy adaptation to improve welding robot servo stability and trajectory tracking.",
+  "engineering_relevance": "The approach targets consistent welding motion despite joint friction, changing end-effector loads, and welding speed transitions.",
+  "method": [
+    "Model robot rigid-body dynamics, joint friction, load variations, and servo drives.",
+    "Use constriction-factor particle swarm optimization to tune initial PID gains and fuzzy scaling factors offline.",
+    "Adjust PID gains online through fuzzy inference using tracking error and its rate of change."
+  ],
+  "evidence_signal": "The abstract reports simulation evaluation with 0.5–3 kg end-effector loads, friction disturbances, and multi-segment speed switching, comparing against PID, Fuzzy PID, and RBF-PID controllers.",
+  "watch_item": "The supplied abstract is truncated and provides neither quantitative performance gains nor hardware validation, leaving real-world effectiveness uncertain.",
+  "hashtags": [
+    "#WeldingRobotics",
+    "#FuzzyPID",
+    "#ParticleSwarmOptimization",
+    "#ServoControl",
+    "#AIProcessOptimization"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-11-27-openalex-cpso_fuzzy_pid_based_control_and_performance_evaluation_of_welding_robot_servo_systems",
+  "paper_title": "CPSO-Fuzzy PID-based control and performance evaluation of welding robot servo systems",
+  "paper_date": "2026-11-27",
+  "paper_category": "AI Process Optimization",
+  "generated_at": "2026-11-28T18:43:35",
+  "generator": "openai"
+}
