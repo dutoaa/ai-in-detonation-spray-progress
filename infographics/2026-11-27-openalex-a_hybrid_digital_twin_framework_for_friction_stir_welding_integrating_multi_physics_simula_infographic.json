@@ -1,13 +1,13 @@
 {
-  "key_insight": "A hybrid digital twin combines physics simulation, live sensor data, and machine learning to predict friction stir weld quality and track process disturbances.",
-  "engineering_relevance": "The framework supports real-time quality monitoring and proactive defect prevention for AA6061-T6 aluminum welding.",
+  "key_insight": "A hybrid digital twin combines physics simulation, live sensors, and machine learning to monitor friction stir welding and predict weld quality.",
+  "engineering_relevance": "The framework supports adaptive quality assurance for AA6061-T6 aluminum welding by tracking disturbances such as tool wear and clamping variability.",
   "method": [
-    "Model heat transfer, material flow, and residual stress with multi-physics finite elements.",
-    "Update the virtual model using thermal, force, and vibration sensor data.",
-    "Predict mechanical properties with an artificial neural network and classify defects with a support vector machine."
+    "Model heat transfer, material flow, and residual stress using multi-physics finite elements.",
+    "Update the virtual model with real-time thermal, force, and vibration measurements.",
+    "Use an artificial neural network to predict mechanical properties and a support vector machine to classify weld defects."
   ],
   "evidence_signal": "The abstract reports property-prediction R² above 0.9, defect-classification accuracy above 92%, and tensile strength and hardness predictions within ±4% of experimental measurements.",
-  "watch_item": "Performance across other alloys and production conditions remains unclear because dataset size and validation design are not specified in the abstract.",
+  "watch_item": "Dataset size, validation splits, and real-time update latency are not specified in the abstract, leaving deployment robustness uncertain.",
   "hashtags": [
     "#DigitalTwin",
     "#FrictionStirWelding",
@@ -21,6 +21,6 @@
   "paper_title": "A hybrid digital twin framework for friction stir welding integrating multi-physics simulation, sensor data, and machine learning",
   "paper_date": "2026-11-27",
   "paper_category": "AI Process Optimization",
-  "generated_at": "2026-11-28T18:43:32",
+  "generated_at": "2026-11-29T19:05:08",
   "generator": "openai"
 }
