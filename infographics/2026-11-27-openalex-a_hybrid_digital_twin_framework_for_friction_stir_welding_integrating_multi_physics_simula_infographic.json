@@ -1,18 +1,18 @@
 {
-  "key_insight": "A hybrid digital twin combines physics simulation, live sensors, and machine learning to monitor friction stir welding and predict weld quality.",
-  "engineering_relevance": "The framework supports adaptive quality assurance for AA6061-T6 aluminum welding by tracking disturbances such as tool wear and clamping variability.",
+  "key_insight": "A hybrid digital twin combines physics simulation, live sensor data, and machine learning to predict friction stir weld quality and track process disturbances.",
+  "engineering_relevance": "The framework supports real-time quality assurance for AA6061-T6 aluminum welding, with potential to reduce inconsistent joints and enable proactive defect prevention.",
   "method": [
-    "Model heat transfer, material flow, and residual stress using multi-physics finite elements.",
+    "Model heat transfer, material flow, and residual stress using multi-physics finite element simulation.",
     "Update the virtual model with real-time thermal, force, and vibration measurements.",
-    "Use an artificial neural network to predict mechanical properties and a support vector machine to classify weld defects."
+    "Predict mechanical properties with an artificial neural network and classify defects with a support vector machine."
   ],
-  "evidence_signal": "The abstract reports property-prediction R² above 0.9, defect-classification accuracy above 92%, and tensile strength and hardness predictions within ±4% of experimental measurements.",
-  "watch_item": "Dataset size, validation splits, and real-time update latency are not specified in the abstract, leaving deployment robustness uncertain.",
+  "evidence_signal": "The abstract reports property-prediction R² above 0.9, defect-classification accuracy above 92%, and tensile strength and hardness predictions within ±4% of measured values.",
+  "watch_item": "Dataset size, validation split, and performance beyond AA6061-T6 are not specified in the abstract, leaving broader deployment reliability uncertain.",
   "hashtags": [
     "#DigitalTwin",
     "#FrictionStirWelding",
     "#MachineLearning",
-    "#PredictiveQuality",
+    "#MultiphysicsSimulation",
     "#SmartManufacturing"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "A hybrid digital twin framework for friction stir welding integrating multi-physics simulation, sensor data, and machine learning",
   "paper_date": "2026-11-27",
   "paper_category": "AI Process Optimization",
-  "generated_at": "2026-11-29T19:05:08",
+  "generated_at": "2026-11-30T23:57:55",
   "generator": "openai"
 }

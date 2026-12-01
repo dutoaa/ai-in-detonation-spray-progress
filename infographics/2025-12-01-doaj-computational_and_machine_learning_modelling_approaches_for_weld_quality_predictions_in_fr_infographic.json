@@ -1,18 +1,18 @@
 {
-  "key_insight": "Combining physics-based simulation and neural networks mapped HDPE friction stir welding quality, identifying 1500 rpm, 30 mm/min and 60 °C bottom preheating as optimal within the tested conditions.",
-  "engineering_relevance": "Bottom preheating reduced peak plunge force from 1600 N to about 1100 N, supporting more stable processing and defect-free HDPE joints.",
+  "key_insight": "Combining 3D welding simulations with neural networks identified an optimal tested HDPE friction stir welding condition of 1500 rpm, 30 mm/min and 60 °C bottom preheating.",
+  "engineering_relevance": "The framework supports process-window selection for robust HDPE joints by predicting thermal response, axial forces and defect formation.",
   "method": [
-    "Developed a 3D Coupled Eulerian–Lagrangian model of temperature, force, material flow and defects.",
-    "Trained two multilayer perceptron neural networks on experimental temperature and axial-force responses.",
-    "Combined simulation and ANN predictions to map defective and defect-free processing windows."
+    "Model material flow, temperatures and defects using a 3D Coupled Eulerian–Lagrangian simulation.",
+    "Train two multilayer perceptron neural networks on experimental temperature and axial-force data.",
+    "Combine simulation and ANN predictions to map defective and defect-free welding windows."
   ],
-  "evidence_signal": "The CEL model agreed well with experimental thermal, mechanical and void-formation observations, while ANN temperature and force predictions achieved R² values of 0.91–0.99.",
-  "watch_item": "Performance beyond the tested welding parameters and preheating conditions requires further validation.",
+  "evidence_signal": "Simulations agreed with experimental results, ANNs achieved R² values of 0.91–0.99, and 60 °C bottom preheating reduced peak plunge force from 1600 N to approximately 1100 N.",
+  "watch_item": "Performance outside the tested process-parameter space remains unestablished, so new operating conditions require validation.",
   "hashtags": [
     "#FrictionStirWelding",
     "#HDPE",
     "#MachineLearning",
-    "#ComputationalMechanics",
+    "#ComputationalModeling",
     "#ProcessOptimization"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Computational and machine learning modelling approaches for weld quality predictions in friction stir welding of high-density polyethylene",
   "paper_date": "2025-12-01",
   "paper_category": "AI Process Optimization",
-  "generated_at": "2026-11-29T19:05:12",
+  "generated_at": "2026-11-30T23:58:19",
   "generator": "openai"
 }
