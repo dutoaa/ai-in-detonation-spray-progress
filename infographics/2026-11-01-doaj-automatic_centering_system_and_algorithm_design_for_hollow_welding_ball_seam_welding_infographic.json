@@ -1,0 +1,26 @@
+{
+  "key_insight": "A vision-guided automatic centering system aligns hollow-sphere weld seams with the welding gun within 55 seconds while improving alignment accuracy over manual adjustment.",
+  "engineering_relevance": "Adding controlled rotation and image-based feedback to semi-automatic welding equipment supports more consistent alignment and progression toward fully automated hollow-sphere welding.",
+  "method": [
+    "Add a rotational mechanism with drive and control systems to adjust the weld seam center plane.",
+    "Use front-view images, Hough circle detection, masking, and least-squares fitting for coarse alignment.",
+    "Process line-laser images with grayscale conversion, blur, threshold truncation, cropping, thinning, and convolution for precise centering."
+  ],
+  "evidence_signal": "Experiments report 68.1% better maximum-deviation accuracy than manual alignment, 12% better average-deviation accuracy than machine-learning recognition, and a stated 275% adjustment-time improvement on edge devices such as Raspberry Pi.",
+  "watch_item": "The abstract does not specify sample size, absolute alignment errors, or how the reported 275% adjustment-time improvement was calculated.",
+  "hashtags": [
+    "#AutomatedWelding",
+    "#MachineVision",
+    "#WeldSeamAlignment",
+    "#EdgeComputing",
+    "#ManufacturingAutomation"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-11-01-doaj-automatic_centering_system_and_algorithm_design_for_hollow_welding_ball_seam_welding",
+  "paper_title": "Automatic Centering System and Algorithm Design for Hollow Welding Ball Seam Welding",
+  "paper_date": "2026-11-01",
+  "paper_category": "AI Process Optimization",
+  "generated_at": "2026-12-03T13:12:16",
+  "generator": "openai"
+}
