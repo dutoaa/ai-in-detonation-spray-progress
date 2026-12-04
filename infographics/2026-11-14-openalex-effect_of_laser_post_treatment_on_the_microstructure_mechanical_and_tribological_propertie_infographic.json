@@ -1,19 +1,19 @@
 {
-  "key_insight": "Laser post-treatment reduced wear rates by approximately 24% for detonation-sprayed coatings and 39% for gas-flame-sprayed coatings, with deposition-dependent changes in hardness and stiffness.",
-  "engineering_relevance": "Laser post-treatment offers a route to improve wear resistance of Ni–Cr–Fe–Si–B–C coatings on AISI 321 stainless steel, but stiffness requirements should guide process selection.",
+  "key_insight": "Laser post-treatment reduced wear rates by approximately 24% for detonation-sprayed coatings and 39% for gas-flame-sprayed coatings, while increasing hardness in both.",
+  "engineering_relevance": "Laser post-treatment offers a route to improve the sliding-wear resistance of Ni–Cr–Fe–Si–B–C coatings on AISI 321 stainless steel.",
   "method": [
     "Deposit coatings by detonation spraying and gas-flame spraying, then apply laser post-treatment.",
-    "Characterize microstructure, chemistry, and phases using SEM, EDS, and XRD.",
-    "Compare mechanical properties by instrumented indentation and dry-sliding performance by ball-on-disk testing."
+    "Characterize microstructure and phases using SEM, EDS, and X-ray diffraction.",
+    "Compare mechanical properties and dry-sliding performance using instrumented indentation and ball-on-disk testing."
   ],
   "evidence_signal": "Wear rates decreased from 1.939 to 1.465 × 10⁻⁴ mm³/(N·m) for detonation-sprayed coatings and from 2.419 to 1.476 × 10⁻⁴ mm³/(N·m) for gas-flame-sprayed coatings.",
-  "watch_item": "Gas-flame-sprayed coating modulus decreased from 228.0 to 187.0 GPa after laser treatment, so improved wear resistance should not be assumed to imply improved stiffness.",
+  "watch_item": "Mechanical effects depend on deposition method: laser treatment increased the detonation-sprayed coating modulus but decreased the gas-flame-sprayed coating modulus from 228.0 to 187.0 GPa.",
   "hashtags": [
     "#LaserPostTreatment",
     "#DetonationSpraying",
-    "#ThermalSpray",
+    "#FlameSpraying",
     "#WearResistance",
-    "#CoatingMicrostructure"
+    "#SurfaceEngineering"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Effect of Laser Post-Treatment on the Microstructure, Mechanical and Tribological Properties of Detonation- and Flame-Sprayed Ni–Cr–Fe–Si–B–C Coatings",
   "paper_date": "2026-11-14",
   "paper_category": "Coating Microstructure",
-  "generated_at": "2026-12-03T13:12:13",
+  "generated_at": "2026-12-04T19:39:31",
   "generator": "openai"
 }
