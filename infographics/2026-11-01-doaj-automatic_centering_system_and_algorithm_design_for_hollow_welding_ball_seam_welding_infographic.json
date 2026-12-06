@@ -1,13 +1,13 @@
 {
-  "key_insight": "A vision-guided automatic centering system aligns hollow-sphere weld seams with the welding gun within 55 seconds, reducing maximum seam deviation by 68.1% versus manual adjustment.",
-  "engineering_relevance": "Retrofitting semi-automatic welding equipment with controlled rotation and camera-based alignment can improve positioning consistency and support fully automated hollow-sphere welding.",
+  "key_insight": "A vision-guided automatic centering system aligns hollow-sphere weld seams with the welding gun within 55 seconds while reducing alignment error.",
+  "engineering_relevance": "Retrofitting semi-automatic welding equipment with controlled rotation and camera feedback could improve alignment consistency and support fully automated hollow-sphere welding.",
   "method": [
-    "Add a rotational mechanism with drive and control systems to orient the weld seam plane.",
+    "Add a rotational mechanism with drive and control systems to adjust the weld seam plane.",
     "Use front-view images, Hough circle detection, masking, and least-squares fitting for coarse alignment.",
-    "Process line-laser images through denoising, cropping, thinning, and convolution for precise seam-center adjustment."
+    "Process line-laser images with filtering, cropping, thinning, and convolution to locate the seam center for fine adjustment."
   ],
-  "evidence_signal": "Experiments report alignment within 55 seconds, 68.1% lower maximum deviation than manual adjustment, and 12% better average-deviation accuracy than machine-learning-based recognition.",
-  "watch_item": "The abstract does not specify sample size, absolute positioning errors, or robustness across surface conditions; its reported 275% adjustment-time improvement on Raspberry Pi requires clarification.",
+  "evidence_signal": "The abstract reports 68.1% better maximum-deviation accuracy than manual alignment, 12% better average-deviation accuracy than machine-learning image recognition, and a claimed 275% adjustment-time improvement on Raspberry Pi-class devices.",
+  "watch_item": "The abstract does not specify sample size, absolute alignment errors, or how the reported 275% adjustment-time improvement was calculated.",
   "hashtags": [
     "#WeldingAutomation",
     "#MachineVision",
@@ -21,6 +21,6 @@
   "paper_title": "Automatic Centering System and Algorithm Design for Hollow Welding Ball Seam Welding",
   "paper_date": "2026-11-01",
   "paper_category": "AI Process Optimization",
-  "generated_at": "2026-12-05T19:11:18",
+  "generated_at": "2026-12-06T19:07:47",
   "generator": "openai"
 }
