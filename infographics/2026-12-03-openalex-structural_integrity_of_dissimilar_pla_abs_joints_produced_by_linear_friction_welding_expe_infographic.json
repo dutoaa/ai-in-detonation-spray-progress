@@ -1,13 +1,13 @@
 {
-  "key_insight": "Higher printed infill improved both weld feasibility and flexural strength in dissimilar PLA–ABS joints made by linear friction welding.",
-  "engineering_relevance": "Infill architecture is a critical design variable when joining FDM-printed PLA and ABS for multi-material functional parts.",
+  "key_insight": "Higher printed infill improved PLA–ABS linear friction weld feasibility and flexural strength, with 50% infill giving the strongest, least variable joints.",
+  "engineering_relevance": "Infill architecture is a key design variable when joining printed PLA and ABS into multi-material functional components.",
   "method": [
-    "Welded rectilinear-infill specimens at 15%, 30%, and 50% using six parameter combinations at 60 Hz.",
-    "Assessed weld feasibility, four-point bending strength, and fracture surfaces.",
+    "Welded FDM specimens with 15%, 30%, and 50% rectilinear infill at 60 Hz using six parameter combinations.",
+    "Assessed weld feasibility, four-point bending strength, and post-fracture interface appearance.",
     "Modeled idealized interface cracks and prescribed residual stresses using 2D linear-elastic finite elements."
   ],
-  "evidence_signal": "All six settings produced testable joints at 30% and 50% infill versus three at 15%; mean flexural strengths were 3.496, 7.195, and 0.794 MPa, respectively, with all specimens fracturing at the interface.",
-  "watch_item": "FE crack-driving-force results are not measured joint properties: the model omits the welding thermal cycle and bending test, and interfacial toughness was not measured.",
+  "evidence_signal": "All six welding conditions produced testable joints at 30% and 50% infill, versus three at 15%; mean flexural strengths were 3.496, 7.195, and 0.794 MPa, respectively, and all specimens fractured at the interface.",
+  "watch_item": "Mechanical interlocking remains unconfirmed without microscopy, and the idealized model neither reproduces welding or bending conditions nor establishes interfacial toughness.",
   "hashtags": [
     "#LinearFrictionWelding",
     "#AdditiveManufacturing",
@@ -21,6 +21,6 @@
   "paper_title": "Structural Integrity of Dissimilar PLA–ABS Joints Produced by Linear Friction Welding: Experimental and Numerical Investigation",
   "paper_date": "2026-12-03",
   "paper_category": "Coating Microstructure",
-  "generated_at": "2026-12-06T19:07:42",
+  "generated_at": "2026-12-08T00:24:26",
   "generator": "openai"
 }

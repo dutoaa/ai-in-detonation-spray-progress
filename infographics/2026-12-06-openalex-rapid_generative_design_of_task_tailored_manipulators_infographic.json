@@ -1,0 +1,26 @@
+{
+  "key_insight": "A transformer generates task-tailored robotic manipulators as sequences of links, reducing design generation from hours with optimization-based methods to seconds.",
+  "engineering_relevance": "Rapid synthesis of modular robot designs could help engineers adapt manipulators to specific workspaces, obstacles, and hardware constraints.",
+  "method": [
+    "Learn inverse kinematics across diverse manipulator morphologies.",
+    "Generate candidate link sequences from task specifications using a transformer.",
+    "Fine-tune robot designs and inverse-kinematics solutions through a fully differentiable framework."
+  ],
+  "evidence_signal": "Numerical experiments evaluate clutter navigation, workspace performance, and hardware constraints; a modular robot designed in simulation successfully traverses a real obstacle course.",
+  "watch_item": "The abstract does not establish broad real-world reliability or quantify performance under manufacturing tolerances and physical-model mismatch.",
+  "hashtags": [
+    "#GenerativeDesign",
+    "#RobotMorphology",
+    "#ModularRobotics",
+    "#InverseKinematics",
+    "#MachineDesign"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-06-openalex-rapid_generative_design_of_task_tailored_manipulators",
+  "paper_title": "Rapid generative design of task-tailored manipulators",
+  "paper_date": "2026-12-06",
+  "paper_category": "AI Machine Design",
+  "generated_at": "2026-12-08T00:23:51",
+  "generator": "openai"
+}
