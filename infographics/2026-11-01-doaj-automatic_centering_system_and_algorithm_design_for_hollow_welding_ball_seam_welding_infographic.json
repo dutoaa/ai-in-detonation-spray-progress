@@ -1,13 +1,13 @@
 {
-  "key_insight": "A vision-guided automatic centering system aligns hollow-sphere weld seams with the welding gun within 55 seconds while improving alignment accuracy.",
-  "engineering_relevance": "Retrofitting semi-automatic welding equipment with rotational control and image processing could reduce manual alignment variability and support fuller automation.",
+  "key_insight": "A vision-guided automatic centering system aligns hollow-sphere weld seams with the welding gun within 55 seconds while reducing alignment error.",
+  "engineering_relevance": "Retrofitting semi-automatic welding equipment with rotational control and camera-based alignment could improve consistency and support fully automated hollow-sphere welding.",
   "method": [
     "Add a driven rotational mechanism to control the weld seam center plane.",
     "Use front-view images, Hough circle detection, masking, and least-squares fitting for coarse alignment.",
-    "Refine alignment using filtered line-laser images, cropping, thinning, and convolution."
+    "Process line-laser images with filtering, thresholding, cropping, thinning, and convolution for precise seam localization."
   ],
-  "evidence_signal": "Experiments report 68.1% better maximum-deviation accuracy than manual adjustment, 12% better average-deviation accuracy than machine-learning recognition, and a reported 275% adjustment-time improvement on Raspberry Pi.",
-  "watch_item": "The abstract does not specify test-set size, absolute alignment errors, or the definition of the reported 275% timing improvement.",
+  "evidence_signal": "The abstract reports 68.1% better maximum-deviation accuracy than manual alignment, 12% better average-deviation accuracy than machine-learning recognition, and a reported 275% improvement in adjustment time on edge devices such as Raspberry Pi.",
+  "watch_item": "The abstract does not specify test-set size or operating conditions, and its reported 275% adjustment-time improvement requires clarification.",
   "hashtags": [
     "#WeldingAutomation",
     "#MachineVision",
@@ -21,6 +21,6 @@
   "paper_title": "Automatic Centering System and Algorithm Design for Hollow Welding Ball Seam Welding",
   "paper_date": "2026-11-01",
   "paper_category": "AI Process Optimization",
-  "generated_at": "2026-12-10T01:22:04",
+  "generated_at": "2026-12-11T04:16:12",
   "generator": "openai"
 }

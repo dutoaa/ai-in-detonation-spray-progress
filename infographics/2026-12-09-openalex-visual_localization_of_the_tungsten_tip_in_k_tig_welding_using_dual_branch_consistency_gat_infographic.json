@@ -1,0 +1,26 @@
+{
+  "key_insight": "Consistency gating combines precise coordinate regression with more stable detection to robustly localize the tungsten tip in K-TIG welding.",
+  "engineering_relevance": "Reliable tip localization can support torch alignment, seam tracking, and closed-loop welding control despite arc glare, spatter, and appearance changes.",
+  "method": [
+    "Estimate tip coordinates using YOLOv11-nano-pose and ResNet18 regression branches.",
+    "Use coordinate disagreement as a parameter-free failure signal.",
+    "Select regression when predictions agree; otherwise fall back to detection."
+  ],
+  "evidence_signal": "CGC achieved 1.75 px mean error and 100% PCK@5px on validation; on ten consecutive held-out-condition frames, it reduced regression's 254.04 px error to 4.22 px with 100% PCK@10px.",
+  "watch_item": "Distribution-shift evidence covers only ten consecutive frames from one held-out welding condition, so broader robustness remains unverified.",
+  "hashtags": [
+    "#KTIGWelding",
+    "#WeldingAutomation",
+    "#ComputerVision",
+    "#TipLocalization",
+    "#RobustAI"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-09-openalex-visual_localization_of_the_tungsten_tip_in_k_tig_welding_using_dual_branch_consistency_gat",
+  "paper_title": "Visual localization of the tungsten tip in K-TIG welding using dual-branch consistency gating",
+  "paper_date": "2026-12-09",
+  "paper_category": "Welding Processes",
+  "generated_at": "2026-12-11T04:15:54",
+  "generator": "openai"
+}
