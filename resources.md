@@ -1,20 +1,53 @@
 # AI Detonation Spray and Coating Progress Public Resources
 
-Generated: 2026-12-11
+Generated: 2026-12-12
 Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 
-## 1. Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management
+## 1. Automatic classification of welding defects in radiographic images: from the radiographic method to deep learning
 
-- Date: 2026-12-07
+- Date: 2026-12-10
 - Source: OpenAlex
-- Venue: Next Materials
-- Category: Thermal Spray Coatings
-- DOI: 10.1016/j.nxmate.2026.104143
-- Source link: https://doi.org/10.1016/j.nxmate.2026.104143
-- PDF: https://www.sciencedirect.com/science/article/pii/S2949822826025608/pdf
-- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-07-openalex-engineering_coating_selection_a_unified_feasibility_index_framework_for_surface_engineerin_infographic.json
+- Venue: Nondestructive Testing And Evaluation
+- Category: Coating Microstructure
+- DOI: 10.1080/10589759.2026.2776484
+- Source link: https://doi.org/10.1080/10589759.2026.2776484
+- PDF: https://www.tandfonline.com/doi/pdf/10.1080/10589759.2026.2776484?needAccess=true
+- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-10-openalex-automatic_classification_of_welding_defects_in_radiographic_images_from_the_radiographic_m_infographic.json
 
-## 2. Microstructure and surface performance of detonation gun sprayed 80Ni20Cr and NiCrAlY coatings on Al 6061-T6 substrate for structural applications
+## 2. Development of Quantitative Decision Framework for Welding Process Selection in Marine Fabrication using Statistical and Simulation Methods
+
+- Date: 2026-12-09
+- Source: OpenAlex
+- Venue: International Journal of Mechanical Engineering
+- Category: Welding Processes
+- DOI: 10.14445/23488360/ijme-v13i11p102
+- Source link: https://doi.org/10.14445/23488360/ijme-v13i11p102
+- PDF: https://www.internationaljournalssrg.org/IJME/2026/Volume13-Issue11/IJME-V13I11P102.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-09-openalex-development_of_quantitative_decision_framework_for_welding_process_selection_in_marine_fab_infographic.json
+
+## 3. Reinforcement learning-based control of a PV-integrated welding power supply
+
+- Date: 2026-12-10
+- Source: OpenAlex
+- Venue: Research Square
+- Category: Welding Processes
+- DOI: 10.1007/s00170-026-19705-y
+- Source link: https://doi.org/10.1007/s00170-026-19705-y
+- PDF: https://www.researchsquare.com/article/rs-10845280/latest.pdf
+- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-10-openalex-reinforcement_learning_based_control_of_a_pv_integrated_welding_power_supply_infographic.json
+
+## 4. Intelligent Identification and Prediction of Materials for Friction Stir Welding Based on Force, Bending Moment, Torque, and Temperature Sensing
+
+- Date: 2026-12-10
+- Source: OpenAlex
+- Venue: Journal of Manufacturing and Materials Processing
+- Category: Welding Processes
+- DOI: 10.3390/jmmp10120577
+- Source link: https://doi.org/10.3390/jmmp10120577
+- PDF: None
+- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-10-openalex-intelligent_identification_and_prediction_of_materials_for_friction_stir_welding_based_on_infographic.json
+
+## 5. Microstructure and surface performance of detonation gun sprayed 80Ni20Cr and NiCrAlY coatings on Al 6061-T6 substrate for structural applications
 
 - Date: 2026-10-28
 - Source: OpenAlex
@@ -25,29 +58,18 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: None
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-10-28-openalex-microstructure_and_surface_performance_of_detonation_gun_sprayed_80ni20cr_and_nicraly_coat_infographic.json
 
-## 3. Visual localization of the tungsten tip in K-TIG welding using dual-branch consistency gating
+## 6. Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management
 
-- Date: 2026-12-09
+- Date: 2026-12-07
 - Source: OpenAlex
-- Venue: Research Square
-- Category: Welding Processes
-- DOI: 10.1007/s40194-026-02733-3
-- Source link: https://doi.org/10.1007/s40194-026-02733-3
-- PDF: https://www.researchsquare.com/article/rs-10288265/latest.pdf
-- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-09-openalex-visual_localization_of_the_tungsten_tip_in_k_tig_welding_using_dual_branch_consistency_gat_infographic.json
+- Venue: Next Materials
+- Category: Thermal Spray Coatings
+- DOI: 10.1016/j.nxmate.2026.104143
+- Source link: https://doi.org/10.1016/j.nxmate.2026.104143
+- PDF: https://www.sciencedirect.com/science/article/pii/S2949822826025608/pdf
+- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-07-openalex-engineering_coating_selection_a_unified_feasibility_index_framework_for_surface_engineerin_infographic.json
 
-## 4. Study on the oil film flow field in hydrostatic bearings of friction welding spindles
-
-- Date: 2026-12-09
-- Source: OpenAlex
-- Venue: Scientific Reports
-- Category: Welding Processes
-- DOI: 10.1038/s41598-026-83883-8
-- Source link: https://doi.org/10.1038/s41598-026-83883-8
-- PDF: None
-- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-09-openalex-study_on_the_oil_film_flow_field_in_hydrostatic_bearings_of_friction_welding_spindles_infographic.json
-
-## 5. Microstructure, Wear and Corrosion Resistances of Atmospheric Plasma, Detonation, High Velocity Oxy-fuel and High Velocity Air-fuel Sprayed WC-10Co-4Cr Cemented Carbide Coatings
+## 7. Microstructure, Wear and Corrosion Resistances of Atmospheric Plasma, Detonation, High Velocity Oxy-fuel and High Velocity Air-fuel Sprayed WC-10Co-4Cr Cemented Carbide Coatings
 
 - Date: 2026-09-01
 - Source: DOAJ
@@ -58,7 +80,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://matsc.ktu.lt/index.php/MatSc/article/download/44363/23680
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-09-01-doaj-microstructure_wear_and_corrosion_resistances_of_atmospheric_plasma_detonation_high_veloci_infographic.json
 
-## 6. Molten pool dynamic behavior and arc characteristics in laser-TIG hybrid welding of Invar steel
+## 8. Molten pool dynamic behavior and arc characteristics in laser-TIG hybrid welding of Invar steel
 
 - Date: 2026-09-01
 - Source: DOAJ
@@ -69,18 +91,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: None
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-09-01-doaj-molten_pool_dynamic_behavior_and_arc_characteristics_in_laser_tig_hybrid_welding_of_invar_infographic.json
 
-## 7. Thermal and structural evolution during ultrasonic welding of Mg and Cu sheets: a combined simulation and experimental study
-
-- Date: 2026-12-09
-- Source: OpenAlex
-- Venue: Frontiers in Materials
-- Category: Coating Microstructure
-- DOI: 10.3389/fmats.2026.2057449
-- Source link: https://doi.org/10.3389/fmats.2026.2057449
-- PDF: https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2026.2057449/pdf
-- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-09-openalex-thermal_and_structural_evolution_during_ultrasonic_welding_of_mg_and_cu_sheets_a_combined_infographic.json
-
-## 8. Thermal Fatigue and Adhesion–Cohesion Performance of Atmospheric Plasma-Sprayed Ni–5 wt.% Al Coatings
+## 9. Thermal Fatigue and Adhesion–Cohesion Performance of Atmospheric Plasma-Sprayed Ni–5 wt.% Al Coatings
 
 - Date: 2026-12-02
 - Source: OpenAlex
@@ -91,7 +102,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://revistaingenieria.univalle.edu.co/index.php/ingenieria_y_competitividad/article/download/16120/20030
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-12-02-openalex-thermal_fatigue_and_adhesion_cohesion_performance_of_atmospheric_plasma_sprayed_ni_5_wt_al_infographic.json
 
-## 9. EFFECT OF CEO2 AND LA2O3 REINFORCEMENTS ON MECHANICAL, TRIBOLOGICAL AND MICROSTRUCTURAL PROPERTIES OF WC–12CO COATING BY HIGH-VELOCITY OXYGEN FUEL DEPOSITION TECHNIQUE
+## 10. EFFECT OF CEO2 AND LA2O3 REINFORCEMENTS ON MECHANICAL, TRIBOLOGICAL AND MICROSTRUCTURAL PROPERTIES OF WC–12CO COATING BY HIGH-VELOCITY OXYGEN FUEL DEPOSITION TECHNIQUE
 
 - Date: 2026-11-03
 - Source: OpenAlex
@@ -102,7 +113,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://actainnovations.com/index.php/pub/article/download/3052/1652
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-03-openalex-effect_of_ceo2_and_la2o3_reinforcements_on_mechanical_tribological_and_microstructural_pro_infographic.json
 
-## 10. INVESTIGATION OF THE FORMATION OF STRUCTURE AND WEAR-RESISTANT PROPERTIES OF WC–CO–CR COATINGS PRODUCED BY HVOF AND DETONATION SPRAYING
+## 11. INVESTIGATION OF THE FORMATION OF STRUCTURE AND WEAR-RESISTANT PROPERTIES OF WC–CO–CR COATINGS PRODUCED BY HVOF AND DETONATION SPRAYING
 
 - Date: 2026-09-30
 - Source: OpenAlex
@@ -113,7 +124,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://journals.ektu.kz/catmsp/article/download/1719/189
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-09-30-openalex-investigation_of_the_formation_of_structure_and_wear_resistant_properties_of_wc_co_cr_coat_infographic.json
 
-## 11. Interpretable ensemble learning for tensile strength prediction and welding process window optimization of friction stir-welded 7N01 aluminum alloy
+## 12. Interpretable ensemble learning for tensile strength prediction and welding process window optimization of friction stir-welded 7N01 aluminum alloy
 
 - Date: 2026-11-01
 - Source: DOAJ
@@ -124,7 +135,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://www.sciencedirect.com/science/article/pii/S2238785426028784/pdf
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-01-doaj-interpretable_ensemble_learning_for_tensile_strength_prediction_and_welding_process_window_infographic.json
 
-## 12. Effect of Laser Post-Treatment on the Microstructure, Mechanical and Tribological Properties of Detonation- and Flame-Sprayed Ni–Cr–Fe–Si–B–C Coatings
+## 13. Effect of Laser Post-Treatment on the Microstructure, Mechanical and Tribological Properties of Detonation- and Flame-Sprayed Ni–Cr–Fe–Si–B–C Coatings
 
 - Date: 2026-11-14
 - Source: OpenAlex
@@ -135,7 +146,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: None
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-14-openalex-effect_of_laser_post_treatment_on_the_microstructure_mechanical_and_tribological_propertie_infographic.json
 
-## 13. Automatic Centering System and Algorithm Design for Hollow Welding Ball Seam Welding
+## 14. Automatic Centering System and Algorithm Design for Hollow Welding Ball Seam Welding
 
 - Date: 2026-11-01
 - Source: DOAJ
@@ -146,7 +157,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: None
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-01-doaj-automatic_centering_system_and_algorithm_design_for_hollow_welding_ball_seam_welding_infographic.json
 
-## 14. Investigation of the Effect of HVOF Spray Parameters on the Quality Properties of Cr3C2-20(Ni20Cr) Coating on Ti6Al4V Substrate
+## 15. Investigation of the Effect of HVOF Spray Parameters on the Quality Properties of Cr3C2-20(Ni20Cr) Coating on Ti6Al4V Substrate
 
 - Date: 2026-10-27
 - Source: OpenAlex
@@ -157,7 +168,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://publicationsdrdo.in/index.php/dsj/article/download/21852/8938
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-10-27-openalex-investigation_of_the_effect_of_hvof_spray_parameters_on_the_quality_properties_of_cr3c2_20_infographic.json
 
-## 15. Interface formation and anti-penetration mechanism of fiber-reinforced aluminum-steel composites prepared by explosive welding
+## 16. Interface formation and anti-penetration mechanism of fiber-reinforced aluminum-steel composites prepared by explosive welding
 
 - Date: 2026-11-26
 - Source: OpenAlex
@@ -168,7 +179,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://www.nature.com/articles/s41598-026-76818-w_reference.pdf
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-26-openalex-interface_formation_and_anti_penetration_mechanism_of_fiber_reinforced_aluminum_steel_comp_infographic.json
 
-## 16. INVESTIGATION OF THERMAL PROCESSES DURING DETONATION SPRAYING OF CAPILLARYPOROUS COATINGS
+## 17. INVESTIGATION OF THERMAL PROCESSES DURING DETONATION SPRAYING OF CAPILLARYPOROUS COATINGS
 
 - Date: 2026-11-20
 - Source: OpenAlex
@@ -179,7 +190,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://tech.vestnik.shakarim.kz/jour/article/download/2711/1080
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-20-openalex-investigation_of_thermal_processes_during_detonation_spraying_of_capillaryporous_coatings_infographic.json
 
-## 17. Influence of Fe-Ion-induced displacement damage on deuterium retention and plasma-induced surface degradation of detonation-sprayed tungsten coating
+## 18. Influence of Fe-Ion-induced displacement damage on deuterium retention and plasma-induced surface degradation of detonation-sprayed tungsten coating
 
 - Date: 2026-11-17
 - Source: OpenAlex
@@ -190,7 +201,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: None
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-17-openalex-influence_of_fe_ion_induced_displacement_damage_on_deuterium_retention_and_plasma_induced_infographic.json
 
-## 18. Indentation Evaluation of Elastic–Plastic Response and Surface Modifications in Stainless Steel
+## 19. Indentation Evaluation of Elastic–Plastic Response and Surface Modifications in Stainless Steel
 
 - Date: 2026-11-09
 - Source: OpenAlex
@@ -201,7 +212,7 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - PDF: https://www.mdpi.com/2075-4701/16/11/1230/pdf
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-09-openalex-indentation_evaluation_of_elastic_plastic_response_and_surface_modifications_in_stainless_infographic.json
 
-## 19. Effect of Vacuum Heat Treatment on the Structural-Phase State of Detonation-Sprayed NiCrAl Coatings
+## 20. Effect of Vacuum Heat Treatment on the Structural-Phase State of Detonation-Sprayed NiCrAl Coatings
 
 - Date: 2026-09-21
 - Source: OpenAlex
@@ -211,14 +222,3 @@ Public site: https://dutoaa.github.io/ai-in-detonation-spray-progress/
 - Source link: https://doi.org/10.3390/ma19184023
 - PDF: None
 - Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-09-21-openalex-effect_of_vacuum_heat_treatment_on_the_structural_phase_state_of_detonation_sprayed_nicral_infographic.json
-
-## 20. HOLOGRAPHIC INVESTIGATION OF THERMAL STABILITY OF COATINGS FROM NATURAL MATERIALS PRODUCED BY THE DETONATION METHOD
-
-- Date: 2026-11-20
-- Source: OpenAlex
-- Venue: Bulletin of Shakarim University Technical Sciences
-- Category: Detonation Spray Process
-- DOI: 10.53360/2788-7995-2026-3(23)-73
-- Source link: https://doi.org/10.53360/2788-7995-2026-3(23)-73
-- PDF: https://tech.vestnik.shakarim.kz/jour/article/download/2708/1091
-- Infographic JSON: https://dutoaa.github.io/ai-in-detonation-spray-progress/infographics/2026-11-20-openalex-holographic_investigation_of_thermal_stability_of_coatings_from_natural_materials_produced_infographic.json

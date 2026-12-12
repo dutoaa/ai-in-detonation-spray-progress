@@ -1,0 +1,26 @@
+{
+  "key_insight": "Multi-sensor machine learning identified eight friction stir welding materials before stable welding, with the best neural network achieving 97.31 ± 2.52% accuracy.",
+  "engineering_relevance": "Early material identification can guide welding-parameter selection, while reduced sensor configurations may simplify practical deployment.",
+  "method": [
+    "Acquire plunge force, two bending moments, spindle torque, and temperature signals.",
+    "Extract signal features and train material-classification models.",
+    "Use feature importance, SHAP, and sensor ablation to assess contributions."
+  ],
+  "evidence_signal": "All evaluated models exceeded 89% classification accuracy; the backpropagation neural network achieved a 96.48 ± 3.48% F1-score and 99.56 ± 1.02% AUC, and a ZL102 demonstration produced a sound joint with 94.5% joint efficiency.",
+  "watch_item": "Performance was demonstrated on eight metallic materials; generalization to unseen alloys and different welding conditions remains to be established.",
+  "hashtags": [
+    "#FrictionStirWelding",
+    "#MachineLearning",
+    "#SensorFusion",
+    "#MaterialsIdentification",
+    "#SmartManufacturing"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-10-openalex-intelligent_identification_and_prediction_of_materials_for_friction_stir_welding_based_on",
+  "paper_title": "Intelligent Identification and Prediction of Materials for Friction Stir Welding Based on Force, Bending Moment, Torque, and Temperature Sensing",
+  "paper_date": "2026-12-10",
+  "paper_category": "Welding Processes",
+  "generated_at": "2026-12-12T04:01:12",
+  "generator": "openai"
+}

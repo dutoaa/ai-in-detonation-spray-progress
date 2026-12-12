@@ -1,0 +1,26 @@
+{
+  "key_insight": "Reinforcement learning adaptively tunes a PI current controller to improve PV-powered welding performance under changing arc length and solar availability.",
+  "engineering_relevance": "The approach supports energy-efficient industrial welding while accommodating renewable-power intermittency and nonlinear arc dynamics.",
+  "method": [
+    "Combine fast PI arc-current control with slower RL-based gain scheduling.",
+    "Implement the PV-integrated power supply using SiC MOSFET conversion stages.",
+    "Validate on laboratory hardware, a 5 kW test bed, and simulations with arc-length-induced gain variation."
+  ],
+  "evidence_signal": "Hardware tests reported approximately 90% efficiency, 4% THD, and up to 33% faster response than conventional PI control; simulations showed approximately 25% lower mean tracking error than fixed-gain PI.",
+  "watch_item": "Simulation gains came with a modest switching-related harmonic trade-off, and robustness beyond the tested operating conditions remains to be established.",
+  "hashtags": [
+    "#ReinforcementLearning",
+    "#Welding",
+    "#Photovoltaics",
+    "#PowerElectronics",
+    "#AdaptiveControl"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-10-openalex-reinforcement_learning_based_control_of_a_pv_integrated_welding_power_supply",
+  "paper_title": "Reinforcement learning-based control of a PV-integrated welding power supply",
+  "paper_date": "2026-12-10",
+  "paper_category": "Welding Processes",
+  "generated_at": "2026-12-12T04:01:10",
+  "generator": "openai"
+}
