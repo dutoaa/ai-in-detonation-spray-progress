@@ -1,19 +1,19 @@
 {
-  "key_insight": "Reinforcement learning adaptively tunes a PI current controller to improve PV-powered welding performance under changing arc length and solar availability.",
-  "engineering_relevance": "The approach supports energy-efficient industrial welding while accommodating renewable-power intermittency and nonlinear arc dynamics.",
+  "key_insight": "Reinforcement learning adaptively tunes a PI controller to improve current tracking in a PV-integrated welding power supply under changing arc length and solar availability.",
+  "engineering_relevance": "The approach supports energy-efficient, renewable-powered welding while maintaining control under nonlinear arc dynamics and intermittent PV input.",
   "method": [
-    "Combine fast PI arc-current control with slower RL-based gain scheduling.",
-    "Implement the PV-integrated power supply using SiC MOSFET conversion stages.",
-    "Validate on laboratory hardware, a 5 kW test bed, and simulations with arc-length-induced gain variation."
+    "Fast inner PI loop regulates arc current; slower outer RL policy schedules controller gains.",
+    "SiC MOSFET hardware tested on laboratory and industrial-scale 5 kW setups.",
+    "Complementary simulations model arc-length-induced process-gain variation across independent disturbances."
   ],
-  "evidence_signal": "Hardware tests reported approximately 90% efficiency, 4% THD, and up to 33% faster response than conventional PI control; simulations showed approximately 25% lower mean tracking error than fixed-gain PI.",
-  "watch_item": "Simulation gains came with a modest switching-related harmonic trade-off, and robustness beyond the tested operating conditions remains to be established.",
+  "evidence_signal": "Hardware tests reported approximately 90% efficiency, 4% THD, and up to 33% faster dynamic response than conventional PI control; simulations showed approximately 25% lower mean tracking error than fixed-gain PI.",
+  "watch_item": "Simulation results indicate a modest switching-related harmonic trade-off, and the abstract does not establish generalization beyond the tested operating conditions.",
   "hashtags": [
     "#ReinforcementLearning",
-    "#Welding",
+    "#WeldingControl",
     "#Photovoltaics",
     "#PowerElectronics",
-    "#AdaptiveControl"
+    "#SustainableManufacturing"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Reinforcement learning-based control of a PV-integrated welding power supply",
   "paper_date": "2026-12-10",
   "paper_category": "Welding Processes",
-  "generated_at": "2026-12-12T04:01:10",
+  "generated_at": "2026-12-13T02:39:03",
   "generator": "openai"
 }

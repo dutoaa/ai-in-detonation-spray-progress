@@ -1,100 +1,15 @@
 [
   {
-    "id": "2026-12-10-openalex-automatic_classification_of_welding_defects_in_radiographic_images_from_the_radiographic_m",
-    "doi": "10.1080/10589759.2026.2776484",
-    "date": "2026-12-10",
-    "title": "Automatic classification of welding defects in radiographic images: from the radiographic method to deep learning",
-    "authors": "Georgios Vasileiadis",
-    "abstract": "Reliable automated radiographic weld inspection depends on both classifier performance and the independence of evaluation data. This study examines how the held-out unit affects four-class defect recognition using 24,407 RIAWELC patches (no defect, porosity, cracks and lack of penetration). A filename-based audit identifies 479 normalised source segments and 29 specimen proxies; all 398 normalised segments in the official test partition also occur in training. Reported five-fold comparisons of handcrafted features, a convolutional neural network (CNN) trained from scratch, and frozen and fine-tuned ResNet-18 models show that specimen grouping reduces mean accuracy by 9.2–17.6 percentage points relative to segment grouping. Fine-tuned ResNet-18 accuracy declines from 0.984 to 0.883; the scratch CNN achieves 0.882 with specimen grouping and higher pooled crack recall. At the four-class argmax operating point, the fine-tuned model reportedly flags 0.994 of defective patches, with a false-indication rate of approximately 0.001. A matched-resolution pilot compares 96 × 96 and 224 × 224 inputs using identical patches and specimen folds. The contribution links source-hierarchy auditing to the sensitivity of model comparisons and distinguishes defect typing from patch-level screening. Limited specimen proxies and unavailable historical execution records constrain generalisation and exact reproduction; independent industrial validation remains necessary.",
-    "category": "Coating Microstructure",
-    "source": "OpenAlex",
-    "venue": "Nondestructive Testing And Evaluation",
-    "published": "2026-12-10T00:00:00+00:00",
-    "updated": "",
-    "primary_category": "journal-article",
-    "categories": [
-      "journal-article"
-    ],
-    "links": [
-      {
-        "title": "OpenAlex",
-        "url": "https://openalex.org/W7250245293"
-      },
-      {
-        "title": "DOI",
-        "url": "https://doi.org/10.1080/10589759.2026.2776484"
-      },
-      {
-        "title": "Publisher",
-        "url": "https://doi.org/10.1080/10589759.2026.2776484"
-      },
-      {
-        "title": "Open access PDF",
-        "url": "https://www.tandfonline.com/doi/pdf/10.1080/10589759.2026.2776484?needAccess=true"
-      }
-    ],
-    "open_access": true,
-    "score": 85,
-    "infographic": {
-      "key_insight": "Holding out entire specimen proxies rather than source segments lowers weld-defect classification accuracy by 9.2–17.6 percentage points, exposing sensitivity to evaluation independence.",
-      "engineering_relevance": "Automated radiographic weld inspection should be validated on independent specimens before deployment, with defect typing assessed separately from defective-patch screening.",
-      "method": [
-        "Audit filenames to identify source segments and specimen proxies.",
-        "Compare handcrafted-feature classifiers, a scratch CNN and frozen/fine-tuned ResNet-18 using five-fold grouped evaluation.",
-        "Pilot 96 × 96 versus 224 × 224 inputs using matched patches and specimen folds."
-      ],
-      "evidence_signal": "Among 24,407 four-class patches, all 398 normalized source segments in the official test partition also occur in training; fine-tuned ResNet-18 accuracy falls from 0.984 with segment grouping to 0.883 with specimen grouping.",
-      "watch_item": "Only 29 filename-derived specimen proxies and unavailable historical execution records limit generalization and exact reproducibility; independent industrial validation remains necessary.",
-      "hashtags": [
-        "#WeldInspection",
-        "#RadiographicTesting",
-        "#DeepLearning",
-        "#DataLeakage",
-        "#NondestructiveTesting"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-openalex-automatic_classification_of_welding_defects_in_radiographic_images_from_the_radiographic_m",
-      "paper_title": "Automatic classification of welding defects in radiographic images: from the radiographic method to deep learning",
-      "paper_date": "2026-12-10",
-      "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:06",
-      "generator": "openai"
-    },
-    "translation": {
-      "zh-Hans": {
-        "title": "射线图像中焊接缺陷的自动分类：从射线检测方法到深度学习",
-        "abstract": "可靠的焊缝射线自动检测既取决于分类器性能，也取决于评估数据的独立性。本研究使用24,407个RIAWELC图像块（无缺陷、气孔、裂纹和未焊透），考察留出单元如何影响四类缺陷识别。基于文件名的审计识别出479个规范化源片段和29个试件代理单元；官方测试分区中的全部398个规范化源片段也均出现在训练数据中。所报告的五折比较涵盖基于手工特征的分类器、从头训练的卷积神经网络（CNN），以及冻结和微调的ResNet-18模型，结果表明，相较于按源片段分组，按试件分组使平均准确率下降了9.2–17.6个百分点。微调ResNet-18的准确率从0.984降至0.883；从头训练的CNN在按试件分组时达到0.882，且汇总裂纹召回率更高。据报告，在四类argmax决策工作点下，微调模型可标记出0.994的缺陷图像块，误指示率约为0.001。一项分辨率匹配对照的预试验使用相同的图像块和试件折划分，比较了96 × 96与224 × 224的输入。本研究的贡献在于将数据来源层级审计与模型比较结果的敏感性联系起来，并区分缺陷类型判别与图像块级筛查。试件代理单元数量有限且历史运行记录不可用，限制了泛化能力和精确复现；仍需开展独立的工业验证。",
-        "infographic": {
-          "key_insight": "留出整个试件代理单元而非源片段，会使焊接缺陷分类准确率下降9.2–17.6个百分点，揭示了其对评估独立性的敏感性。",
-          "engineering_relevance": "焊缝射线自动检测在部署前应使用独立试件进行验证，并将缺陷类型判别与缺陷图像块筛查分开评估。",
-          "method": [
-            "审计文件名，以识别源片段和试件代理单元。",
-            "采用五折分组评估，比较基于手工特征的分类器、从头训练的CNN以及冻结和微调的ResNet-18。",
-            "使用匹配的图像块和试件折划分，对96 × 96与224 × 224的输入进行预试验比较。"
-          ],
-          "evidence_signal": "在24,407个四类图像块中，官方测试分区中的全部398个规范化源片段也均出现在训练数据中；微调ResNet-18的准确率从按源片段分组时的0.984降至按试件分组时的0.883。",
-          "watch_item": "仅有29个由文件名推导出的试件代理单元，且历史运行记录不可用，限制了泛化能力和精确可复现性；仍需开展独立的工业验证。"
-        },
-        "model": "gpt-6.1-sol",
-        "service_tier": "ultrafast"
-      },
-      "generator": "openai",
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast"
-    }
-  },
-  {
-    "id": "2026-12-09-openalex-development_of_quantitative_decision_framework_for_welding_process_selection_in_marine_fab",
-    "doi": "10.14445/23488360/ijme-v13i11p102",
-    "date": "2026-12-09",
-    "title": "Development of Quantitative Decision Framework for Welding Process Selection in Marine Fabrication using Statistical and Simulation Methods",
-    "authors": "J Anjaneyulu, M. Venkata Ramana, Chellapilla V. K. N. S. N. Moorthy, Jogula Vijay Kumar",
-    "abstract": "The welding process is the mostly used manufacturing process in shipbuilding that is influenced by various parameters like current, voltage, weld run speed and efficiency that affect the heat distribution, temperature flow and quality of the weld. In this work, the variability analysis is undertaken by implementing Montecarlo simulation in Python. This mainly incorporated the probabilistic approach by identifying various parameters that effect the weld quality and optimal parameters selection. Thermal analysis is performed using Finite element analysis software ANSYS for exploring temperature distribution, heat flow rates in the welded joints that are involved in shipbuilding. The marine structural components eg. web frame, stiffeners, plates and shells, are modelled using CAD software SolidWorks to understand their practical relevance. The finite element analysis software is used for transient thermal analysis to establish the temperature distribution and thermal flux flow in the ship components. The integration of numerical simulation, structural application and statistical modelling can be utilized for development of decision framework which can be used for choosing efficient welding processes that is adopted for shipbuilding. The method that is to be proposed can improve reliability by considering variability, and that will be formed a basis for improving productivity as manual intervention during fabrication is prevented.",
+    "id": "2026-12-11-openalex-review_of_research_on_welding_of_components_made_from_aluminium_alloys_produced_by_selecti",
+    "doi": "10.17212/1994-6309-2026-28.4-106-126",
+    "date": "2026-12-11",
+    "title": "Review of research on welding of components made from aluminium alloys produced by selective laser melting",
+    "authors": "Sergey V. Konovalov, I. A. Kan, И. А. Панченко",
+    "abstract": "Introduction. Welding of aluminum parts produced by selective laser melting (SLM) presents significant challenges. The material has a fine-grained, non-equilibrium microstructure and pronounced anisotropy of properties, which complicates joining. This review aims to collect and analyze data on the weldability of alloys from the Al–Si–Mg, Al–Mg–Sc–Zr, and Al–Ce–Cu systems manufactured by SLM. Materials and methods. The analysis covers 70 publications, primarily from the last five years. Both fusion welding methods (laser, arc, and electron-beam) and solid-state friction stir welding (FSW) are examined. To compare the results, the joint strength coefficient is used, defined as the ratio of the ultimate tensile strength of the welded joint to that of the base metal. Results and discussion. The comparison shows that arc welding produces the highest porosity: pore sizes reach up to 1.2 mm, and the strength coefficient is 0.29–0.66 (for arc methods in general; 0.29–0.58 for TIG). Laser welding provides a narrow heat-affected zone; the strength coefficient of autogenous joints is 0.37, increasing to 0.61–0.62 when filler wire is used. The best results are achieved with FSW: porosity is practically absent, the strength coefficient ranges from 0.81 to 0.98 (for AlSi10Mg; 0.81–0.86 for AlSi9Mg (Russian grade AK9)), and a fine-grained equiaxed structure forms in the weld. The SLM material exhibits pronounced anisotropy, which is particularly evident in ductility (variations up to 40%) and fatigue life (up to 92%). The formation of gas porosity during welding is primarily driven by the high hydrogen content in the base material (exceeding solid-state solubility by a factor of 133), as well as by powder condition and welding parameters. Porosity can be mitigated through a combination of measures: microalloying the filler metal, vacuum drying of the powder, heat treatment, and laser cleaning of the edges. Most quantitative data pertain to the Al–Si–Mg system. For the Al–Mg–Sc–Zr system, only isolated studies are available, while for Al–Ce–Cu, such data are absent. Conclusion. Based on the review findings, a process map for selecting the appropriate welding method according to the alloy system and workpiece thickness has been developed. Laser welding is recommended for thin parts (1–3 mm), while FSW is preferred for thicker components (3–6 mm). These results can be useful for designing and repairing welded structures made from SLM-synthesized aluminum alloys.",
     "category": "Welding Processes",
     "source": "OpenAlex",
-    "venue": "International Journal of Mechanical Engineering",
-    "published": "2026-12-09T00:00:00+00:00",
+    "venue": "Metal Working and Material Science",
+    "published": "2026-12-11T00:00:00+00:00",
     "updated": "",
     "primary_category": "journal-article",
     "categories": [
@@ -103,233 +18,59 @@
     "links": [
       {
         "title": "OpenAlex",
-        "url": "https://openalex.org/W7249520754"
+        "url": "https://openalex.org/W7250340170"
       },
       {
         "title": "DOI",
-        "url": "https://doi.org/10.14445/23488360/ijme-v13i11p102"
+        "url": "https://doi.org/10.17212/1994-6309-2026-28.4-106-126"
       },
       {
         "title": "Publisher",
-        "url": "https://doi.org/10.14445/23488360/ijme-v13i11p102"
-      },
-      {
-        "title": "Open access PDF",
-        "url": "https://www.internationaljournalssrg.org/IJME/2026/Volume13-Issue11/IJME-V13I11P102.pdf"
+        "url": "https://doi.org/10.17212/1994-6309-2026-28.4-106-126"
       }
     ],
-    "open_access": true,
-    "score": 72,
+    "open_access": false,
+    "score": 77,
     "infographic": {
-      "key_insight": "The study proposes a quantitative framework combining parameter variability and thermal simulation to support welding process selection in shipbuilding.",
-      "engineering_relevance": "The framework could support more reliable welding decisions for marine components such as web frames, stiffeners, plates, and shells.",
+      "key_insight": "Friction stir welding delivers the strongest reported joints in SLM aluminium alloys, with joint-to-base-metal strength ratios of 0.81–0.98 for AlSi10Mg and practically no porosity.",
+      "engineering_relevance": "Welding process selection and porosity control are critical to retaining strength when joining additively manufactured aluminium components.",
       "method": [
-        "Use Python Monte Carlo simulation to assess variability in welding parameters.",
-        "Perform ANSYS transient thermal analysis of temperature distribution and heat flux.",
-        "Model marine structural components in SolidWorks to represent fabrication applications."
+        "Reviewed 70 publications on welding SLM aluminium alloys.",
+        "Compared laser, arc, electron-beam and friction stir welding.",
+        "Evaluated joint strength using welded-joint/base-metal ultimate tensile strength ratios."
       ],
-      "evidence_signal": "The abstract describes statistical and thermal simulation methods but reports no numerical results, process rankings, or experimental validation.",
-      "watch_item": "Practical deployment requires validation against measured weld quality and fabrication performance before reliability or productivity gains can be established.",
+      "evidence_signal": "Reported strength ratios were 0.29–0.66 for arc welding, 0.37 for autogenous laser welding and 0.61–0.62 for laser welding with filler wire.",
+      "watch_item": "Most quantitative evidence concerns Al–Si–Mg alloys; data are sparse for Al–Mg–Sc–Zr and absent for Al–Ce–Cu, limiting generalization.",
       "hashtags": [
-        "#Welding",
-        "#Shipbuilding",
-        "#MonteCarloSimulation",
-        "#FiniteElementAnalysis",
-        "#ProcessSelection"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-09-openalex-development_of_quantitative_decision_framework_for_welding_process_selection_in_marine_fab",
-      "paper_title": "Development of Quantitative Decision Framework for Welding Process Selection in Marine Fabrication using Statistical and Simulation Methods",
-      "paper_date": "2026-12-09",
-      "paper_category": "Welding Processes",
-      "generated_at": "2026-12-12T04:01:08",
-      "generator": "openai"
-    },
-    "translation": {
-      "zh-Hans": {
-        "title": "利用统计与仿真方法开发船舶制造焊接工艺选择的定量决策框架",
-        "abstract": "焊接是造船中最常用的制造工艺，受电流、电压、焊接速度和效率等多种参数影响，这些参数会影响热量分布、温度传递和焊缝质量。本研究通过在 Python 中实施蒙特卡洛仿真开展变异性分析，主要采用概率方法，识别影响焊缝质量和最优参数选择的各种参数。利用有限元分析软件 ANSYS 进行热分析，探究造船所涉及焊接接头中的温度分布和热流率。使用 CAD 软件 SolidWorks 对强肋骨、加强筋、板和壳等船舶结构部件进行建模，以了解其实际应用意义。利用有限元分析软件进行瞬态热分析，确定船舶部件中的温度分布和热通量流动。数值仿真、结构应用与统计建模的集成可用于开发决策框架，以选择适用于造船的高效焊接工艺。拟提出的方法可通过考虑变异性来提高可靠性，并通过避免制造过程中的人工干预，为提高生产率奠定基础。",
-        "infographic": {
-          "key_insight": "本研究提出了一种结合参数变异性与热仿真的定量框架，以支持造船中的焊接工艺选择。",
-          "engineering_relevance": "该框架可为强肋骨、加强筋、板和壳等船舶部件提供更可靠的焊接决策支持。",
-          "method": [
-            "使用 Python 蒙特卡洛仿真评估焊接参数的变异性。",
-            "使用 ANSYS 对温度分布和热通量进行瞬态热分析。",
-            "在 SolidWorks 中对船舶结构部件进行建模，以表征制造应用场景。"
-          ],
-          "evidence_signal": "摘要描述了统计与热仿真方法，但未报告数值结果、工艺排名或实验验证。",
-          "watch_item": "在确认可靠性或生产率提升之前，实际部署需要依据实测焊缝质量和制造性能进行验证。"
-        },
-        "model": "gpt-6.1-sol",
-        "service_tier": "ultrafast"
-      },
-      "generator": "openai",
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast"
-    }
-  },
-  {
-    "id": "2026-12-10-openalex-reinforcement_learning_based_control_of_a_pv_integrated_welding_power_supply",
-    "doi": "10.1007/s00170-026-19705-y",
-    "date": "2026-12-10",
-    "title": "Reinforcement learning-based control of a PV-integrated welding power supply",
-    "authors": "Islam Hassan, Khairy Sayed",
-    "abstract": "The integration of photovoltaic (PV) generation with industrial arc welding equipment offers a pathway toward sustainable manufacturing, but the intermittent nature of solar power and the highly dynamic, nonlinear behavior of the welding arc pose significant control challenges. This paper presents the design, hardware implementation, and experimental validation of a PV-integrated, high-frequency welding power supply governed by a hierarchical control architecture: a fast inner-loop proportional-integral (PI) controller regulating arc current, and a slower outer-loop reinforcement learning (RL) policy that performs adaptive gain scheduling in response to time-varying arc length and PV availability. The hardware prototype, built around silicon carbide (SiC) MOSFET conversion stages, was validated on both a laboratory-scale bench and an industrial-scale 5 kW test bed under variable arc lengths, pulsed welding loads, and PV-emulated intermittency. Experimental results show that the proposed system achieves an energy efficiency of approximately 90%, a total harmonic distortion (THD) of approximately 4%, a dynamic response time improvement of up to 33% relative to a conventional PI controller, and reduced energy consumption per weld cycle, outperforming battery-buffered, PI-only, and rule-based baselines across all benchmarked metrics. To complement the hardware results and provide a fully reproducible definition of the RL control methodology, a simulation-based study was additionally conducted, explicitly modeling arc-length-induced process-gain variation as documented in the welding literature. Across multiple independent disturbance realizations, the trained RL policy reduced mean tracking error by approximately 25% relative to a fixed-gain PI baseline, with efficiency comparable to the best baseline and a modest trade-off in switching-related harmonic content. These findings demonstrate that RL-augmented control offers measurable advantages for renewable-energy-powered industrial power electronics under realistic operating uncertainty.",
-    "category": "Welding Processes",
-    "source": "OpenAlex",
-    "venue": "Research Square",
-    "published": "2026-12-10T00:00:00+00:00",
-    "updated": "",
-    "primary_category": "journal-article",
-    "categories": [
-      "journal-article"
-    ],
-    "links": [
-      {
-        "title": "OpenAlex",
-        "url": "https://openalex.org/W7221184274"
-      },
-      {
-        "title": "DOI",
-        "url": "https://doi.org/10.1007/s00170-026-19705-y"
-      },
-      {
-        "title": "Publisher",
-        "url": "https://doi.org/10.21203/rs.3.rs-10845280/v1"
-      },
-      {
-        "title": "Open access PDF",
-        "url": "https://www.researchsquare.com/article/rs-10845280/latest.pdf"
-      }
-    ],
-    "open_access": true,
-    "score": 67,
-    "infographic": {
-      "key_insight": "Reinforcement learning adaptively tunes a PI current controller to improve PV-powered welding performance under changing arc length and solar availability.",
-      "engineering_relevance": "The approach supports energy-efficient industrial welding while accommodating renewable-power intermittency and nonlinear arc dynamics.",
-      "method": [
-        "Combine fast PI arc-current control with slower RL-based gain scheduling.",
-        "Implement the PV-integrated power supply using SiC MOSFET conversion stages.",
-        "Validate on laboratory hardware, a 5 kW test bed, and simulations with arc-length-induced gain variation."
-      ],
-      "evidence_signal": "Hardware tests reported approximately 90% efficiency, 4% THD, and up to 33% faster response than conventional PI control; simulations showed approximately 25% lower mean tracking error than fixed-gain PI.",
-      "watch_item": "Simulation gains came with a modest switching-related harmonic trade-off, and robustness beyond the tested operating conditions remains to be established.",
-      "hashtags": [
-        "#ReinforcementLearning",
-        "#Welding",
-        "#Photovoltaics",
-        "#PowerElectronics",
-        "#AdaptiveControl"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-openalex-reinforcement_learning_based_control_of_a_pv_integrated_welding_power_supply",
-      "paper_title": "Reinforcement learning-based control of a PV-integrated welding power supply",
-      "paper_date": "2026-12-10",
-      "paper_category": "Welding Processes",
-      "generated_at": "2026-12-12T04:01:10",
-      "generator": "openai"
-    },
-    "translation": {
-      "zh-Hans": {
-        "title": "基于强化学习的光伏集成焊接电源控制",
-        "abstract": "将光伏（PV）发电与工业电弧焊接设备相结合，为可持续制造提供了一条路径，但太阳能发电的间歇性以及焊接电弧的高度动态、非线性行为带来了重大的控制挑战。本文介绍了一种光伏集成高频焊接电源的设计、硬件实现和实验验证，该电源采用分层控制架构：快速内环比例积分（PI）控制器用于调节电弧电流，较慢的外环强化学习（RL）策略则根据随时间变化的弧长和光伏可用功率进行自适应增益调度。硬件原型以碳化硅（SiC）MOSFET功率变换级为核心，在实验室规模试验台和工业规模5 kW试验平台上，针对弧长变化、脉冲焊接负载及模拟光伏间歇性等工况进行了验证。实验结果表明，所提出的系统实现了约90%的能量效率、约4%的总谐波失真（THD），相较传统PI控制器，动态响应时间最多缩短33%，且每个焊接周期的能耗有所降低，在所有基准测试指标上均优于电池缓冲、仅采用PI控制和基于规则控制的基准方案。为补充硬件结果，并为RL控制方法提供可完全复现的定义，还开展了基于仿真的研究，显式建模了焊接文献中记载的弧长引起的过程增益变化。在多个独立扰动实现下，训练后的RL策略相较固定增益PI基准方案将平均跟踪误差降低了约25%，效率与最佳基准方案相当，但在开关相关谐波含量方面存在小幅权衡。这些发现表明，在实际运行不确定性下，RL增强控制可为可再生能源供电的工业电力电子系统带来可量化的优势。",
-        "infographic": {
-          "key_insight": "强化学习对PI电流控制器进行自适应调节，以改善弧长和太阳能可用功率变化条件下的光伏供电焊接性能。",
-          "engineering_relevance": "该方法在适应可再生能源供电间歇性和非线性电弧动态特性的同时，支持高能效工业焊接。",
-          "method": [
-            "将快速PI电弧电流控制与较慢的基于RL的增益调度相结合。",
-            "采用SiC MOSFET功率变换级实现光伏集成电源。",
-            "通过实验室硬件、5 kW试验平台以及包含弧长引起的增益变化的仿真进行验证。"
-          ],
-          "evidence_signal": "硬件测试报告的效率约为90%、THD约为4%，响应时间较传统PI控制最多缩短33%；仿真表明，平均跟踪误差较固定增益PI降低约25%。",
-          "watch_item": "仿真中的性能提升伴随着开关相关谐波方面的小幅权衡，而超出已测试运行条件的鲁棒性仍有待验证。"
-        },
-        "model": "gpt-6.1-sol",
-        "service_tier": "ultrafast"
-      },
-      "generator": "openai",
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast"
-    }
-  },
-  {
-    "id": "2026-12-10-openalex-intelligent_identification_and_prediction_of_materials_for_friction_stir_welding_based_on",
-    "doi": "10.3390/jmmp10120577",
-    "date": "2026-12-10",
-    "title": "Intelligent Identification and Prediction of Materials for Friction Stir Welding Based on Force, Bending Moment, Torque, and Temperature Sensing",
-    "authors": "Quan Liu, Wai I. Lam, Min Zhou, Chan Wa Tam, Qian Qiao, Yongyong Lin",
-    "abstract": "An in-process material classification for friction stir welding (FSW) and a machine-learning-based framework driven by multi-sensor data were developed. The sensing system simultaneously acquired five independent signals, including plunge force, bending moments, spindle torque, and temperature. The extracted features of these signals exhibited strong correlations with the types of FSWed materials. Feature importance analysis and Shapley additive explanations (SHAP) revealed that plunge force and temperature-related features made the greatest contributions to classification, followed by torque- and bending moments-related features. Experimental results on eight common metallic materials demonstrated that all machine-learning-based models can accurately identify material types before the stable-welding stage, achieving overall classification accuracy exceeding 89%. The backpropagation neural network achieved the best performance, with prediction accuracy, F1-score, and AUC of 97.31 ± 2.52%, 96.48 ± 3.48%, and 99.56 ± 1.02%, respectively. Sensor ablation experiments further showed that removing either the two bending moment sensors or the torque sensor resulted in only a slight reduction in accuracy, with the model performance remaining above 96.05%, indicating that a simplified sensor configuration is sufficient for practical deployment. Finally, the practical applicability of the proposed approach was demonstrated by successfully identifying ZL102 and subsequently producing a sound joint with selected FSW parameters, achieving a joint efficiency of 94.5%.",
-    "category": "Welding Processes",
-    "source": "OpenAlex",
-    "venue": "Journal of Manufacturing and Materials Processing",
-    "published": "2026-12-10T00:00:00+00:00",
-    "updated": "",
-    "primary_category": "journal-article",
-    "categories": [
-      "journal-article"
-    ],
-    "links": [
-      {
-        "title": "OpenAlex",
-        "url": "https://openalex.org/W7250254403"
-      },
-      {
-        "title": "DOI",
-        "url": "https://doi.org/10.3390/jmmp10120577"
-      },
-      {
-        "title": "Publisher",
-        "url": "https://doi.org/10.3390/jmmp10120577"
-      },
-      {
-        "title": "Open access copy",
-        "url": "https://doi.org/10.3390/jmmp10120577"
-      }
-    ],
-    "open_access": true,
-    "score": 67,
-    "infographic": {
-      "key_insight": "Multi-sensor machine learning identified eight friction stir welding materials before stable welding, with the best neural network achieving 97.31 ± 2.52% accuracy.",
-      "engineering_relevance": "Early material identification can guide welding-parameter selection, while reduced sensor configurations may simplify practical deployment.",
-      "method": [
-        "Acquire plunge force, two bending moments, spindle torque, and temperature signals.",
-        "Extract signal features and train material-classification models.",
-        "Use feature importance, SHAP, and sensor ablation to assess contributions."
-      ],
-      "evidence_signal": "All evaluated models exceeded 89% classification accuracy; the backpropagation neural network achieved a 96.48 ± 3.48% F1-score and 99.56 ± 1.02% AUC, and a ZL102 demonstration produced a sound joint with 94.5% joint efficiency.",
-      "watch_item": "Performance was demonstrated on eight metallic materials; generalization to unseen alloys and different welding conditions remains to be established.",
-      "hashtags": [
+        "#SelectiveLaserMelting",
+        "#AluminiumAlloys",
         "#FrictionStirWelding",
-        "#MachineLearning",
-        "#SensorFusion",
-        "#MaterialsIdentification",
-        "#SmartManufacturing"
+        "#WeldPorosity",
+        "#AdditiveManufacturing"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-openalex-intelligent_identification_and_prediction_of_materials_for_friction_stir_welding_based_on",
-      "paper_title": "Intelligent Identification and Prediction of Materials for Friction Stir Welding Based on Force, Bending Moment, Torque, and Temperature Sensing",
-      "paper_date": "2026-12-10",
+      "paper_id": "2026-12-11-openalex-review_of_research_on_welding_of_components_made_from_aluminium_alloys_produced_by_selecti",
+      "paper_title": "Review of research on welding of components made from aluminium alloys produced by selective laser melting",
+      "paper_date": "2026-12-11",
       "paper_category": "Welding Processes",
-      "generated_at": "2026-12-12T04:01:12",
+      "generated_at": "2026-12-13T02:38:58",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "基于力、弯矩、扭矩和温度传感的搅拌摩擦焊材料智能识别与预测",
-        "abstract": "开发了一种搅拌摩擦焊（FSW）过程中的材料分类方法，以及一个由多传感器数据驱动的机器学习框架。传感系统同步采集五路独立信号，包括下压力、弯矩、主轴扭矩和温度。所提取的信号特征与搅拌摩擦焊所焊材料的类型呈强相关性。特征重要性分析和Shapley加性解释（SHAP）表明，下压力和温度相关特征对分类的贡献最大，其次为扭矩和弯矩相关特征。针对八种常见金属材料的实验结果表明，所有基于机器学习的模型均能在稳定焊接阶段之前准确识别材料类型，总体分类准确率超过89%。反向传播神经网络表现最佳，预测准确率、F1分数和AUC分别为97.31 ± 2.52%、96.48 ± 3.48%和99.56 ± 1.02%。传感器消融实验进一步表明，移除两个弯矩传感器或扭矩传感器均仅导致准确率小幅下降，模型准确率仍保持在96.05%以上，说明简化的传感器配置足以满足实际部署需求。最后，通过成功识别ZL102并随后采用所选FSW参数制备出质量良好的接头，验证了所提方法的实际适用性，接头效率达到94.5%。",
+        "title": "选择性激光熔化制备铝合金构件的焊接研究综述",
+        "abstract": "引言。选择性激光熔化（SLM）制备的铝构件在焊接方面面临重大挑战。该材料具有细晶、非平衡微观组织和显著的性能各向异性，使连接变得复杂。本综述旨在收集并分析采用SLM制备的Al–Si–Mg、Al–Mg–Sc–Zr和Al–Ce–Cu系合金的焊接性数据。材料与方法。分析涵盖70篇文献，主要发表于近五年。考察了熔焊方法（激光焊、电弧焊和电子束焊）以及固相搅拌摩擦焊（FSW）。为比较结果，采用接头强度系数，其定义为焊接接头的抗拉强度与母材抗拉强度之比。结果与讨论。比较表明，电弧焊产生的气孔率最高：气孔尺寸最大可达1.2 mm，强度系数为0.29–0.66（电弧焊方法的总体范围；TIG为0.29–0.58）。激光焊的热影响区较窄；自熔焊接头的强度系数为0.37，使用填充焊丝后提高至0.61–0.62。FSW取得了最佳结果：几乎不存在气孔，强度系数为0.81–0.98（AlSi10Mg；AlSi9Mg〔俄罗斯牌号AK9〕为0.81–0.86），且焊缝中形成细小等轴晶组织。SLM材料表现出显著的各向异性，在延性（差异最高达40%）和疲劳寿命（差异最高达92%）方面尤为明显。焊接过程中气孔的形成主要源于母材中的高氢含量（为固态溶解度的133倍），同时也受粉末状态和焊接参数的影响。通过综合采取填充金属微合金化、粉末真空干燥、热处理和待焊边缘激光清洗等措施，可减少气孔。大多数定量数据涉及Al–Si–Mg系合金。对于Al–Mg–Sc–Zr系合金，仅有零星研究，而Al–Ce–Cu系合金尚无此类数据。结论。基于综述结果，制定了根据合金体系和工件厚度选择适宜焊接方法的工艺图。对于薄壁零件（1–3 mm），推荐采用激光焊；对于较厚构件（3–6 mm），则优先采用FSW。这些结果可为SLM制备铝合金焊接结构的设计与修复提供参考。",
         "infographic": {
-          "key_insight": "多传感器机器学习在稳定焊接之前识别出八种搅拌摩擦焊材料，其中表现最佳的神经网络准确率达到97.31 ± 2.52%。",
-          "engineering_relevance": "早期材料识别可指导焊接参数选择，而减少传感器的配置可能简化实际部署。",
+          "key_insight": "在已报道的SLM铝合金焊接接头中，搅拌摩擦焊接头的强度最高，AlSi10Mg的接头与母材强度比为0.81–0.98，且几乎无气孔。",
+          "engineering_relevance": "在连接增材制造铝构件时，焊接工艺选择和气孔控制对于保持强度至关重要。",
           "method": [
-            "采集下压力、两个弯矩、主轴扭矩和温度信号。",
-            "提取信号特征并训练材料分类模型。",
-            "利用特征重要性、SHAP和传感器消融实验评估各项贡献。"
+            "综述了70篇关于SLM铝合金焊接的文献。",
+            "比较了激光焊、电弧焊、电子束焊和搅拌摩擦焊。",
+            "采用焊接接头与母材的抗拉强度之比评价接头强度。"
           ],
-          "evidence_signal": "所有受评估模型的分类准确率均超过89%；反向传播神经网络的F1分数达到96.48 ± 3.48%，AUC达到99.56 ± 1.02%；ZL102验证实验制备出质量良好的接头，接头效率为94.5%。",
-          "watch_item": "性能已在八种金属材料上得到验证；对未见过的合金及不同焊接条件的泛化能力仍有待确定。"
+          "evidence_signal": "已报道的强度比为：电弧焊0.29–0.66，自熔激光焊0.37，填丝激光焊0.61–0.62。",
+          "watch_item": "大多数定量证据涉及Al–Si–Mg合金；Al–Mg–Sc–Zr合金的数据较少，Al–Ce–Cu合金则缺乏数据，因此限制了结论的推广。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -376,15 +117,15 @@
     "open_access": true,
     "score": 64,
     "infographic": {
-      "key_insight": "D-Gun-sprayed NiCrAlY delivered greater hardness and corrosion resistance, while 80Ni20Cr achieved better erosion resistance on Al 6061-T6.",
-      "engineering_relevance": "Coating selection should match the dominant damage mode: NiCrAlY for hardness and chloride-corrosion resistance, or 80Ni20Cr for erosion resistance under the tested conditions.",
+      "key_insight": "D-Gun-sprayed NiCrAlY delivered greater hardness and corrosion resistance on Al 6061-T6, while 80Ni20Cr provided better solid-particle erosion resistance.",
+      "engineering_relevance": "Coating selection should match the dominant damage mode rather than assume one coating offers the best protection in all environments.",
       "method": [
         "Deposited 80Ni20Cr and NiCrAlY coatings on Al 6061-T6 using detonation gun spraying.",
         "Characterised microstructure, phases, roughness and hardness using SEM-EDS, XRD, AFM and nanoindentation.",
         "Evaluated corrosion in 3.5 wt% NaCl, wettability and solid-particle erosion."
       ],
-      "evidence_signal": "NiCrAlY reached 7895.36 MPa hardness versus 780.11 MPa for 80Ni20Cr, and corrosion rates were 0.00567, 0.01427 and 0.5185 mm/year for NiCrAlY, 80Ni20Cr and bare aluminium, respectively.",
-      "watch_item": "Room-temperature corrosion tests and one erosion condition (90° impact, 40 m/s, 5 min) establish relative laboratory performance, not long-term service life.",
+      "evidence_signal": "NiCrAlY reached 7895.36 MPa hardness versus 780.11 MPa for 80Ni20Cr and a corrosion rate of 0.00567 versus 0.01427 mm/year; 80Ni20Cr had the lowest erosion mass loss.",
+      "watch_item": "Room-temperature corrosion tests and a single erosion condition (90° impact, 40 m/s, 5 min) do not establish long-term service performance.",
       "hashtags": [
         "#DetonationSpray",
         "#ProtectiveCoatings",
@@ -398,23 +139,108 @@
       "paper_title": "Microstructure and surface performance of detonation gun sprayed 80Ni20Cr and NiCrAlY coatings on Al 6061-T6 substrate for structural applications",
       "paper_date": "2026-10-28",
       "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:14",
+      "generated_at": "2026-12-13T02:39:01",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "面向结构应用的Al 6061-T6基体上爆炸喷涂80Ni20Cr和NiCrAlY涂层的微观组织与表面性能",
-        "abstract": "采用爆炸喷涂（D-Gun）热喷涂工艺，在Al 6061-T6合金基体上沉积了80Ni20Cr和NiCrAlY两种防护涂层。研究了所沉积涂层的微观组织、物相组成、表面粗糙度、硬度、腐蚀行为、润湿性和抗固体颗粒冲蚀性能。采用SEM-EDS、XRD、AFM、纳米压痕、动电位极化、接触角测量和冲蚀试验进行表征。SEM-EDS结果表明，两种涂层均与基体结合良好，且厚度均匀。与80Ni20Cr相比，NiCrAlY涂层的微观组织更致密，孔隙率更低。XRD鉴定出80Ni20Cr中存在具有面心立方（FCC）晶体结构的CrNi相，NiCrAlY中存在具有正交晶体结构的Al₂NiY相。两种涂层中均观察到纳米晶粒结构。AFM测量表明，在全部三个样品中，NiCrAlY的表面粗糙度最低。纳米压痕结果表明，NiCrAlY的硬度约为80Ni20Cr的10倍。具体而言，NiCrAlY的硬度为7895.36 MPa（731.2 HV），80Ni20Cr的硬度为780.11 MPa（72.25 HV），未涂覆的Al 6061基体的硬度为708.68 MPa。在3.5 wt% NaCl溶液中进行的动电位极化试验证实，NiCrAlY的腐蚀电流密度最低，为6.625 × 10⁻⁷ A/cm²，腐蚀速率为0.00567 mmpy。80Ni20Cr涂层的腐蚀电流密度为1.585 × 10⁻⁶ A/cm²，腐蚀速率为0.01427 mmpy。两种涂层的腐蚀速率均显著低于裸基体的0.5185 mmpy。接触角测量证实，NiCrAlY具有超疏水性，而80Ni20Cr具有接近超疏水的特性。固体颗粒冲蚀试验结果表明，80Ni20Cr的质量损失最小。在所采用的实验室条件下（室温下的3.5 wt% NaCl溶液；单一冲蚀工况：冲击角90°、速度40 m/s、持续时间5 min），NiCrAlY表现出更高的硬度和更好的耐腐蚀性，而80Ni20Cr表现出更好的抗冲蚀性能。这些结果反映了试验条件下的相对性能，并非对长期服役寿命的预测。",
+        "title": "结构应用中Al 6061-T6基体上爆炸喷涂80Ni20Cr和NiCrAlY涂层的微观组织与表面性能",
+        "abstract": "采用爆炸喷枪（D-Gun）热喷涂工艺，在Al 6061-T6合金基体上沉积了80Ni20Cr和NiCrAlY两种防护涂层。研究了所沉积涂层的微观组织、物相组成、表面粗糙度、硬度、腐蚀行为、润湿性及抗固体颗粒冲蚀性能。采用SEM-EDS、XRD、AFM、纳米压痕、动电位极化、接触角测量和冲蚀试验进行表征。SEM-EDS结果表明，两种涂层均与基体结合良好，且厚度均匀。与80Ni20Cr相比，NiCrAlY涂层的微观组织更致密，孔隙率更低。XRD在80Ni20Cr中鉴定出具有面心立方（FCC）晶体结构的CrNi相，在NiCrAlY中鉴定出具有正交晶体结构的Al₂NiY相。两种涂层中均观察到纳米晶粒结构。AFM测量表明，在全部三个样品中，NiCrAlY的表面粗糙度最低。纳米压痕结果表明，NiCrAlY的硬度约为80Ni20Cr的10倍。具体而言，NiCrAlY的硬度为7895.36 MPa（731.2 HV），而80Ni20Cr的硬度为780.11 MPa（72.25 HV），未涂覆Al 6061基体的硬度为708.68 MPa。在3.5 wt% NaCl溶液中进行的动电位极化试验证实，NiCrAlY的腐蚀电流密度最低，为6.625 × 10⁻⁷ A/cm²，腐蚀速率为0.00567 mmpy。80Ni20Cr涂层的腐蚀电流密度为1.585 × 10⁻⁶ A/cm²，腐蚀速率为0.01427 mmpy。两种涂层的腐蚀速率均显著低于裸基体的0.5185 mmpy。接触角测量证实，NiCrAlY表现出超疏水性，80Ni20Cr表现出接近超疏水的特性。固体颗粒冲蚀试验结果表明，80Ni20Cr的质量损失最低。在所采用的实验室条件下（室温下的3.5 wt% NaCl溶液；冲击角度为90°、速度为40 m/s、持续时间为5 min的单一冲蚀工况），NiCrAlY表现出更高的硬度和更好的耐腐蚀性，而80Ni20Cr表现出更好的抗冲蚀性能。这些结果反映的是试验条件下的相对性能，并非对长期服役寿命的预测。",
         "infographic": {
-          "key_insight": "在Al 6061-T6基体上，D-Gun喷涂的NiCrAlY具有更高的硬度和更好的耐腐蚀性，而80Ni20Cr具有更好的抗冲蚀性能。",
-          "engineering_relevance": "涂层选择应与主导损伤模式相匹配：在所测试的条件下，若注重硬度和耐氯化物腐蚀性能，可选NiCrAlY；若注重抗冲蚀性能，可选80Ni20Cr。",
+          "key_insight": "在Al 6061-T6上，D-Gun喷涂的NiCrAlY具有更高的硬度和更好的耐腐蚀性，而80Ni20Cr具有更好的抗固体颗粒冲蚀性能。",
+          "engineering_relevance": "涂层选择应与主导损伤模式相匹配，而不应假定某一种涂层能在所有环境中提供最佳防护。",
           "method": [
             "采用爆炸喷涂在Al 6061-T6上沉积80Ni20Cr和NiCrAlY涂层。",
-            "采用SEM-EDS、XRD、AFM和纳米压痕表征微观组织、物相、粗糙度和硬度。",
-            "评估在3.5 wt% NaCl中的腐蚀行为、润湿性和固体颗粒冲蚀性能。"
+            "采用SEM-EDS、XRD、AFM和纳米压痕表征微观组织、物相、粗糙度及硬度。",
+            "评估在3.5 wt% NaCl中的腐蚀行为、润湿性及固体颗粒冲蚀性能。"
           ],
-          "evidence_signal": "NiCrAlY的硬度达到7895.36 MPa，而80Ni20Cr为780.11 MPa；NiCrAlY、80Ni20Cr和裸铝的腐蚀速率分别为0.00567、0.01427和0.5185 mm/年。",
-          "watch_item": "室温腐蚀试验和单一冲蚀工况（冲击角90°、速度40 m/s、持续时间5 min）确定的是实验室条件下的相对性能，而非长期服役寿命。"
+          "evidence_signal": "NiCrAlY的硬度达到7895.36 MPa，而80Ni20Cr为780.11 MPa；两者的腐蚀速率分别为0.00567和0.01427 mm/year；80Ni20Cr的冲蚀质量损失最低。",
+          "watch_item": "室温腐蚀试验和单一冲蚀工况（90°冲击角度、40 m/s、5 min）无法确定长期服役性能。"
+        },
+        "model": "gpt-6.1-sol",
+        "service_tier": "ultrafast"
+      },
+      "generator": "openai",
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast"
+    }
+  },
+  {
+    "id": "2026-12-10-openalex-reinforcement_learning_based_control_of_a_pv_integrated_welding_power_supply",
+    "doi": "10.1007/s00170-026-19705-y",
+    "date": "2026-12-10",
+    "title": "Reinforcement learning-based control of a PV-integrated welding power supply",
+    "authors": "Islam Hassan, Khairy Sayed",
+    "abstract": "The integration of photovoltaic (PV) generation with industrial arc welding equipment offers a pathway toward sustainable manufacturing, but the intermittent nature of solar power and the highly dynamic, nonlinear behavior of the welding arc pose significant control challenges. This paper presents the design, hardware implementation, and experimental validation of a PV-integrated, high-frequency welding power supply governed by a hierarchical control architecture: a fast inner-loop proportional-integral (PI) controller regulating arc current, and a slower outer-loop reinforcement learning (RL) policy that performs adaptive gain scheduling in response to time-varying arc length and PV availability. The hardware prototype, built around silicon carbide (SiC) MOSFET conversion stages, was validated on both a laboratory-scale bench and an industrial-scale 5 kW test bed under variable arc lengths, pulsed welding loads, and PV-emulated intermittency. Experimental results show that the proposed system achieves an energy efficiency of approximately 90%, a total harmonic distortion (THD) of approximately 4%, a dynamic response time improvement of up to 33% relative to a conventional PI controller, and reduced energy consumption per weld cycle, outperforming battery-buffered, PI-only, and rule-based baselines across all benchmarked metrics. To complement the hardware results and provide a fully reproducible definition of the RL control methodology, a simulation-based study was additionally conducted, explicitly modeling arc-length-induced process-gain variation as documented in the welding literature. Across multiple independent disturbance realizations, the trained RL policy reduced mean tracking error by approximately 25% relative to a fixed-gain PI baseline, with efficiency comparable to the best baseline and a modest trade-off in switching-related harmonic content. These findings demonstrate that RL-augmented control offers measurable advantages for renewable-energy-powered industrial power electronics under realistic operating uncertainty.",
+    "category": "Welding Processes",
+    "source": "OpenAlex",
+    "venue": "Research Square",
+    "published": "2026-12-10T00:00:00+00:00",
+    "updated": "",
+    "primary_category": "journal-article",
+    "categories": [
+      "journal-article"
+    ],
+    "links": [
+      {
+        "title": "OpenAlex",
+        "url": "https://openalex.org/W7221184274"
+      },
+      {
+        "title": "DOI",
+        "url": "https://doi.org/10.1007/s00170-026-19705-y"
+      },
+      {
+        "title": "Publisher",
+        "url": "https://doi.org/10.21203/rs.3.rs-10845280/v1"
+      },
+      {
+        "title": "Open access PDF",
+        "url": "https://www.researchsquare.com/article/rs-10845280/latest.pdf"
+      }
+    ],
+    "open_access": true,
+    "score": 62,
+    "infographic": {
+      "key_insight": "Reinforcement learning adaptively tunes a PI controller to improve current tracking in a PV-integrated welding power supply under changing arc length and solar availability.",
+      "engineering_relevance": "The approach supports energy-efficient, renewable-powered welding while maintaining control under nonlinear arc dynamics and intermittent PV input.",
+      "method": [
+        "Fast inner PI loop regulates arc current; slower outer RL policy schedules controller gains.",
+        "SiC MOSFET hardware tested on laboratory and industrial-scale 5 kW setups.",
+        "Complementary simulations model arc-length-induced process-gain variation across independent disturbances."
+      ],
+      "evidence_signal": "Hardware tests reported approximately 90% efficiency, 4% THD, and up to 33% faster dynamic response than conventional PI control; simulations showed approximately 25% lower mean tracking error than fixed-gain PI.",
+      "watch_item": "Simulation results indicate a modest switching-related harmonic trade-off, and the abstract does not establish generalization beyond the tested operating conditions.",
+      "hashtags": [
+        "#ReinforcementLearning",
+        "#WeldingControl",
+        "#Photovoltaics",
+        "#PowerElectronics",
+        "#SustainableManufacturing"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-10-openalex-reinforcement_learning_based_control_of_a_pv_integrated_welding_power_supply",
+      "paper_title": "Reinforcement learning-based control of a PV-integrated welding power supply",
+      "paper_date": "2026-12-10",
+      "paper_category": "Welding Processes",
+      "generated_at": "2026-12-13T02:39:03",
+      "generator": "openai"
+    },
+    "translation": {
+      "zh-Hans": {
+        "title": "基于强化学习的光伏集成焊接电源控制",
+        "abstract": "将光伏（PV）发电与工业电弧焊设备集成为可持续制造提供了一条路径，但太阳能发电的间歇性以及焊接电弧的高度动态性和非线性行为带来了显著的控制挑战。本文介绍了一种光伏集成高频焊接电源的设计、硬件实现和实验验证，该电源采用分层控制架构：快速内环比例积分（PI）控制器调节电弧电流，较慢的外环强化学习（RL）策略则根据时变电弧长度和光伏可用性执行自适应增益调度。硬件原型以碳化硅（SiC）MOSFET变换级为核心构建，并在实验室规模平台和工业规模5 kW试验台上，在可变电弧长度、脉冲焊接负载及模拟光伏间歇性的条件下进行了验证。实验结果表明，所提出的系统实现了约90%的能量效率、约4%的总谐波失真（THD），相较于传统PI控制器，动态响应时间最多缩短33%，且每个焊接周期的能耗有所降低，在所有基准评估指标上均优于采用电池缓冲、仅采用PI控制以及采用基于规则控制的基准方案。为补充硬件结果，并对RL控制方法给出可完全复现的定义，还开展了一项基于仿真的研究，显式建模了焊接文献中所记录的由电弧长度引起的过程增益变化。在多个相互独立的扰动实现下，训练后的RL策略相较于固定增益PI基准方案将平均跟踪误差降低了约25%，其效率与最佳基准方案相当，但在开关相关谐波含量方面存在一定程度的权衡。这些发现表明，在实际运行不确定性下，RL增强控制可为可再生能源供电的工业电力电子系统带来可量化的优势。",
+        "infographic": {
+          "key_insight": "强化学习对PI控制器进行自适应调节，以在电弧长度和太阳能可用性变化时改善光伏集成焊接电源的电流跟踪性能。",
+          "engineering_relevance": "该方法支持高能效、可再生能源供电的焊接，并能在非线性电弧动态和间歇性光伏输入条件下维持控制。",
+          "method": [
+            "快速内环PI控制电弧电流；较慢的外环RL策略调度控制器增益。",
+            "SiC MOSFET硬件在实验室平台和工业规模5 kW装置上进行了测试。",
+            "补充仿真在相互独立的扰动下，对电弧长度引起的过程增益变化进行建模。"
+          ],
+          "evidence_signal": "硬件测试报告的效率约为90%，THD约为4%，动态响应时间较传统PI控制最多缩短33%；仿真显示，平均跟踪误差较固定增益PI降低约25%。",
+          "watch_item": "仿真结果表明，在开关相关谐波方面存在一定程度的权衡，且摘要尚未证实该方法可泛化至已测试运行条件之外。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -455,22 +281,22 @@
       }
     ],
     "open_access": true,
-    "score": 62,
+    "score": 57,
     "infographic": {
-      "key_insight": "A unified decision toolkit combines coating feasibility screening with interface-delamination and tribo-corrosion indices to support engineering coating selection.",
-      "engineering_relevance": "The framework helps engineers screen coatings against surface threats, substrate compatibility, geometry, manufacturing constraints, thermal limits, and regulations.",
+      "key_insight": "A unified decision toolkit combines multi-criteria coating screening with delamination and tribo-corrosion indices to assess coating feasibility under competing constraints.",
+      "engineering_relevance": "The framework supports early coating selection by considering surface threats alongside substrate compatibility, geometry, manufacturing route, thermal budget, and regulatory requirements.",
       "method": [
         "Compare nine coating families using a multiplicative Surface Engineering Feasibility Index.",
-        "Estimate delamination risk using simplified strain-energy scaling and practical thermal-barrier thresholds.",
-        "Represent tribo-corrosion synergy and antagonism with a bounded sigmoidal index based on ASTM G119."
+        "Estimate delamination risk through simplified interfacial strain-energy scaling with distinct theoretical and engineering thresholds.",
+        "Model tribo-corrosion synergy and antagonism using a bounded sigmoidal index based on ASTM G119."
       ],
-      "evidence_signal": "Ranking robustness was examined across 10,000 Monte Carlo scenarios, while the delamination model retrospectively classified 12 of 15 published zirconia spallation cases correctly (80%).",
-      "watch_item": "Delamination thresholds depend on service conditions, and retrospective accuracy does not establish prospective reliability near the uncertain threshold region.",
+      "evidence_signal": "The abstract reports 10,000-scenario ranking robustness analysis and retrospective classification of 12 of 15 published zirconia spallation cases (80% accuracy).",
+      "watch_item": "The small retrospective spallation dataset and clustered errors near the engineering threshold warrant caution when applying the model to new coating systems.",
       "hashtags": [
         "#SurfaceEngineering",
         "#CoatingSelection",
         "#ThermalSpray",
-        "#Delamination",
+        "#InterfacialFracture",
         "#TriboCorrosion"
       ],
       "model": "gpt-6.1-sol",
@@ -479,23 +305,23 @@
       "paper_title": "Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management",
       "paper_date": "2026-12-07",
       "paper_category": "Thermal Spray Coatings",
-      "generated_at": "2026-12-12T04:01:16",
+      "generated_at": "2026-12-13T02:39:04",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
         "title": "工程涂层选择：面向表面工程的统一可行性指数框架——从界面断裂力学到数字化全生命周期管理",
-        "abstract": "选择工程涂层意味着在多个相互冲突的约束条件下做出决策。涂层必须抵御主要的表面损伤威胁，同时还须与基体、部件几何形状、制造工艺路线、热预算以及适用的法规框架相容。相关知识体系庞大却分散：电镀、阳极氧化、物理气相沉积、化学气相沉积、热喷涂、冷喷涂、溶胶–凝胶工艺和智能涂层均拥有成熟的专业文献体系，但彼此之间鲜有交叉引用。本综述通过对九类涂层进行结构化比较来弥合这一缺口，并在比较基础上构建一套集成决策工具。表面工程可行性指数将乘法型多准则决策分析用于概念阶段的筛选，并通过包含一万种情景的蒙特卡罗分析检验其排序稳健性。界面分层数采用简化的 Hutchinson–Suo 应变能标度关系。文中区分了适用于理想单次温度变化且无热生长氧化物（TGO）条件的理论阈值，以及适用于实际热障系统的工程阈值 15–25；在实际系统中，热生长氧化物的生长、循环疲劳、模态混合和微观组织不均匀性会使表观抗剥落能力降低约一个数量级。针对十五个已发表的氧化钇稳定氧化锆剥落案例，该模型在回溯分析中正确分类了其中 12 个（12/15，80%）；三个误分类案例集中在略高于阈值上限的位置，彼此差值不超过 0.11，这与临界区确实存在不确定性、而非一条清晰边界的认识一致。摩擦腐蚀协同失效指数将 ASTM G119 协同效应分析方法嵌入有界 S 形函数表达式中，可同时表征协同与拮抗作用；蒙特卡罗不确定性传播分析给出的协同因子 95% 区间为 0.12–2.81，且在临界协同阈值（0.3–0.7）和干摩擦至阴极保护条件转换系数（1.2–2.5）变化时，定性结论仍保持稳健。数字孪生涂层预后架构将物理信息神经网络–卡尔曼方案的物理约束代理模型与基于 dropout 的不确定性量化相结合；在基于仿真的概念验证中，剩余使用寿命误差约为 8%（所报告案例中为 8.3%）。十二项应用案例研究展示了该工具集的使用，并按证据等级进行了分级。文中明确说明了各简化模型的适用范围与局限。",
+        "abstract": "选择工程涂层意味着在多种相互冲突的约束下作出决策。涂层必须抵御主要的表面损伤威胁，同时与基材、构件几何形状、制造工艺路线、热预算以及适用的法规框架相兼容。相关知识体系庞大却较为分散：电镀、阳极氧化、物理气相沉积、化学气相沉积、热喷涂、冷喷涂、溶胶–凝胶加工以及智能涂层均拥有成熟的专业文献体系，但这些文献之间很少相互引用。本综述通过对九类涂层进行结构化比较来弥合这一差距，并在比较基础上构建了一套集成决策工具。表面工程可行性指数将乘法型多准则决策分析用于概念阶段的筛选，并通过包含一万种情景的蒙特卡罗分析检验其排序稳健性。界面分层数采用简化的 Hutchinson–Suo 应变能标度关系。文中区分了适用于理想单次热历程且无热生长氧化物（TGO）条件的理论阈值，以及适用于实际热障系统的 15–25 工程阈值；在实际系统中，热生长氧化物的生长、循环疲劳、断裂模式混合以及微观组织不均匀性使表观抗剥落能力降低约一个数量级。针对十五个已发表的氧化钇稳定氧化锆剥落案例，该模型在回顾性分类中正确识别了其中 12 个（80%）；三个误分类案例聚集在略高于阈值上限的位置，彼此相差不超过 0.11，这与临界区是真正存在不确定性的区域、而非明确分界线的判断一致。摩擦腐蚀协同失效指数将 ASTM G119 协同作用评估方法嵌入有界的 S 形函数形式，同时兼容协同作用与拮抗作用；蒙特卡罗不确定性传播得到的协同因子 95% 区间为 0.12–2.81，且当临界协同阈值（0.3–0.7）和干摩擦至阴极保护条件的换算因子（1.2–2.5）变化时，定性结论仍保持稳健。数字孪生涂层预测架构将物理信息神经网络–卡尔曼方案的物理约束代理模型与基于 dropout 的不确定性量化相结合；在基于仿真的概念验证中，剩余使用寿命误差约为 8%（所报告案例中为 8.3%）。十二个应用案例展示了该工具集的使用，并按证据等级进行了分级。文中明确说明了各简化模型的适用范围与局限性。",
         "infographic": {
-          "key_insight": "统一的决策工具集将涂层可行性筛选与界面分层指数、摩擦腐蚀指数相结合，为工程涂层选择提供支持。",
-          "engineering_relevance": "该框架帮助工程师根据表面损伤威胁、基体相容性、几何形状、制造约束、热限制及法规要求筛选涂层。",
+          "key_insight": "统一决策工具集将多准则涂层筛选与分层指数、摩擦腐蚀指数相结合，用于评估相互竞争的约束下涂层的可行性。",
+          "engineering_relevance": "该框架通过综合考虑表面损伤威胁以及基材兼容性、几何形状、制造工艺路线、热预算和法规要求，为早期涂层选择提供支持。",
           "method": [
             "使用乘法型表面工程可行性指数比较九类涂层。",
-            "利用简化的应变能标度关系和实际热障系统阈值估算分层风险。",
-            "采用基于 ASTM G119 的有界 S 形指数表征摩擦腐蚀中的协同与拮抗作用。"
+            "通过简化的界面应变能标度关系估计分层风险，并区分理论阈值与工程阈值。",
+            "使用基于 ASTM G119 的有界 S 形指数，对摩擦腐蚀协同作用和拮抗作用进行建模。"
           ],
-          "evidence_signal": "通过 10,000 种蒙特卡罗情景检验了排序稳健性；分层模型则在回溯分析中正确分类了十五个已发表氧化锆剥落案例中的 12 个（80%）。",
-          "watch_item": "分层阈值取决于服役条件，而回溯分析的准确率并不能确立模型在不确定阈值区域附近进行前瞻预测的可靠性。"
+          "evidence_signal": "摘要报告了包含 10,000 种情景的排序稳健性分析，并在回顾性分类中正确识别了 15 个已发表氧化锆剥落案例中的 12 个（准确率为 80%）。",
+          "watch_item": "回顾性剥落数据集规模较小，且误分类案例集中在工程阈值附近，因此将该模型应用于新的涂层系统时应保持谨慎。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -542,15 +368,15 @@
     "open_access": true,
     "score": 56,
     "infographic": {
-      "key_insight": "HVAF-sprayed WC-10Co-4Cr offered the best overall wear–corrosion balance, while HVOF achieved the highest measured hardness.",
-      "engineering_relevance": "HVAF is a promising coating route for 304 stainless steel components requiring both wear and corrosion protection.",
+      "key_insight": "HVAF-sprayed WC-10Co-4Cr combined the lowest measured wear rate with the best corrosion resistance, while HVOF produced the highest hardness.",
+      "engineering_relevance": "HVAF is a promising coating process for 304 stainless steel components requiring both wear and corrosion protection.",
       "method": [
         "Deposited WC-10Co-4Cr on 304 stainless steel using APS, detonation spraying, HVOF and HVAF.",
-        "Compared microstructure, Vickers hardness, friction and volume wear rates.",
-        "Evaluated corrosion behavior using electrochemical measurements."
+        "Compared microstructure, Vickers hardness, sliding wear, friction and corrosion behavior.",
+        "Examined wear tracks to identify abrasive and fatigue wear mechanisms."
       ],
-      "evidence_signal": "HVAF reduced volume wear rate from the substrate’s (36.82±0.80)×10⁻⁵ to (1.10±0.01)×10⁻⁵ mm³/(N·m), approximately 33-fold, and showed the best corrosion resistance among the coatings.",
-      "watch_item": "The abstract does not specify wear-test conditions or corrosion medium, limiting direct transfer of these rankings to service environments.",
+      "evidence_signal": "HVAF achieved a wear rate of (1.10±0.01)×10⁻⁵ mm³/(N·m), versus (36.82±0.80)×10⁻⁵ for uncoated steel, and the lowest coating corrosion current density at 1.75±0.02 µA/cm².",
+      "watch_item": "The abstract does not specify wear-test conditions or corrosion medium, limiting extrapolation to service environments.",
       "hashtags": [
         "#ThermalSpray",
         "#WC10Co4Cr",
@@ -564,23 +390,23 @@
       "paper_title": "Microstructure, Wear and Corrosion Resistances of Atmospheric Plasma, Detonation, High Velocity Oxy-fuel and High Velocity Air-fuel Sprayed WC-10Co-4Cr Cemented Carbide Coatings",
       "paper_date": "2026-09-01",
       "paper_category": "Thermal Spray Coatings",
-      "generated_at": "2026-12-12T04:01:17",
+      "generated_at": "2026-12-13T02:39:06",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "大气等离子喷涂、爆炸喷涂、超音速火焰喷涂及超音速空气燃料喷涂WC-10Co-4Cr硬质合金涂层的微观组织、耐磨性与耐腐蚀性",
-        "abstract": "WC-10Co-4Cr硬质合金涂层具有优异的耐磨性和耐腐蚀性。采用大气等离子喷涂（APS）、爆炸喷涂（DS）、超音速火焰喷涂（HVOFS）和超音速空气燃料喷涂（HVAFS）等不同热喷涂技术，分别在304不锈钢基体上制备了WC-10Co-4Cr涂层，并系统研究和比较了这些涂层的微观组织、摩擦学性能及耐腐蚀性。结果表明，APS、DS、HVOF和HVAF制备的硬质合金涂层的维氏硬度分别为771.4 HV、954.2 HV、1166.2 HV和1162.2 HV，均高于304不锈钢。304不锈钢的体积磨损率约为(36.82±0.80)×10⁻⁵ mm³/(N·m)。APS、DS、HVOF和HVAF涂层的体积磨损率分别约为(7.93±0.30)×10⁻⁵、(1.51±0.20)×10⁻⁵、(1.17±0.10)×10⁻⁵和(1.10±0.01)×10⁻⁵ mm³/(N·m)，均低于304不锈钢。此外，304不锈钢基体、APS涂层、DS涂层、HVOF涂层和HVAF涂层的平均摩擦系数分别约为(0.68±0.03)、(0.56±0.02)、(0.48±0.01)、(0.44±0.01)和(0.43±0.01)。在WC-10Co-4Cr涂层的磨痕中可观察到剥落、垂直于摩擦方向的微裂纹以及平行于摩擦方向的沟槽。磨粒磨损和疲劳磨损是这些硬质合金涂层的主要磨损机制。在磨损试验过程中，DS、HVOF和HVAF涂层中的碳化物颗粒逐渐成为承受摩擦载荷的主体，因此这三种涂层的耐磨性均优于APS涂层，其中HVOF和HVAF涂层的耐磨性能更好。各涂层的耐腐蚀性由高到低依次为HVAF涂层、DS涂层、HVOF涂层和APS涂层。在本研究中，HVAF涂层表现出最高的腐蚀电位(-0.37±0.01 V_SCE)、最小的腐蚀电流密度(1.75±0.02 μA/cm²)和最大的腐蚀电阻(20438.5 Ω)。APS涂层在这四种涂层中的耐腐蚀性最差。",
+        "title": "大气等离子喷涂、爆炸喷涂、超音速氧燃料喷涂和超音速空气燃料喷涂WC-10Co-4Cr硬质合金涂层的微观组织、耐磨性与耐腐蚀性",
+        "abstract": "WC-10Co-4Cr硬质合金涂层具有优异的耐磨性和耐腐蚀性。分别采用大气等离子喷涂（APS）、爆炸喷涂（DS）、超音速氧燃料喷涂（HVOFS）和超音速空气燃料喷涂（HVAFS）等不同热喷涂技术，在304不锈钢基体上制备了WC-10Co-4Cr涂层。系统研究并比较了WC-10Co-4Cr涂层的微观组织、摩擦学性能和耐腐蚀性。结果表明，采用APS、DS、HVOF和HVAF制备的硬质合金涂层的维氏硬度分别为771.4 HV、954.2 HV、1166.2 HV和1162.2 HV，均高于304不锈钢。304不锈钢的体积磨损率约为(36.82±0.80)×10⁻⁵ mm³/(N·m)。APS、DS、HVOF和HVAF涂层的体积磨损率分别约为(7.93±0.30)×10⁻⁵、(1.51±0.20)×10⁻⁵、(1.17±0.10)×10⁻⁵和(1.10±0.01)×10⁻⁵ mm³/(N·m)，均低于304不锈钢。此外，304不锈钢基体、APS涂层、DS涂层、HVOF涂层和HVAF涂层的平均摩擦系数分别约为(0.68±0.03)、(0.56±0.02)、(0.48±0.01)、(0.44±0.01)和(0.43±0.01)。在WC-10Co-4Cr涂层的磨痕中可观察到剥落、垂直于摩擦方向的微裂纹以及平行于摩擦方向的沟槽。磨粒磨损和疲劳磨损是这些硬质合金涂层的主要磨损机制。在磨损试验过程中，DS、HVOF和HVAF涂层中的碳化物颗粒逐渐成为承受摩擦载荷的主体。因此，后三种涂层的耐磨性均优于APS涂层，其中HVOF和HVAF涂层的耐磨表现更佳。耐腐蚀性由高到低依次为HVAF涂层、DS涂层、HVOF涂层和APS涂层。在本研究中，HVAF涂层表现出最高的腐蚀电位(-0.37±0.01 VSCE)、最小的腐蚀电流密度(1.75±0.02 μA/cm²)和最大的腐蚀电阻(20438.5 Ω)。APS涂层在这四种涂层中的耐腐蚀性最差。",
         "infographic": {
-          "key_insight": "HVAF喷涂的WC-10Co-4Cr涂层在耐磨性与耐腐蚀性之间表现出最佳的综合平衡，而HVOF涂层的实测硬度最高。",
-          "engineering_relevance": "对于同时需要耐磨和防腐蚀保护的304不锈钢部件，HVAF是一种有前景的涂层制备工艺。",
+          "key_insight": "HVAF喷涂WC-10Co-4Cr涂层兼具最低的实测磨损率和最佳的耐腐蚀性，而HVOF制备的涂层硬度最高。",
+          "engineering_relevance": "对于同时需要耐磨和防腐蚀保护的304不锈钢部件，HVAF是一种具有应用前景的涂层制备工艺。",
           "method": [
             "采用APS、爆炸喷涂、HVOF和HVAF在304不锈钢上沉积WC-10Co-4Cr涂层。",
-            "比较微观组织、维氏硬度、摩擦系数和体积磨损率。",
-            "采用电化学测量评估腐蚀行为。"
+            "比较微观组织、维氏硬度、滑动磨损、摩擦和腐蚀行为。",
+            "观察磨痕，以识别磨粒磨损和疲劳磨损机制。"
           ],
-          "evidence_signal": "HVAF涂层将体积磨损率从基体的(36.82±0.80)×10⁻⁵ mm³/(N·m)降至(1.10±0.01)×10⁻⁵ mm³/(N·m)，约为基体的1/33，并在这些涂层中表现出最佳的耐腐蚀性。",
-          "watch_item": "摘要未说明磨损试验条件或腐蚀介质，因此这些性能排序直接用于实际服役环境时存在局限。"
+          "evidence_signal": "HVAF涂层的磨损率为(1.10±0.01)×10⁻⁵ mm³/(N·m)，而未涂覆不锈钢的磨损率为(36.82±0.80)×10⁻⁵ mm³/(N·m)；HVAF涂层的腐蚀电流密度也最低，为1.75±0.02 µA/cm²。",
+          "watch_item": "摘要未说明磨损试验条件或腐蚀介质，因此限制了将结果外推至服役环境。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -623,21 +449,21 @@
     "open_access": true,
     "score": 50,
     "infographic": {
-      "key_insight": "In laser–TIG hybrid welding of Invar steel, increasing laser power deepens penetration, increasing welding speed reduces penetration and width, and increasing current widens the weld while stabilizing the arc.",
-      "engineering_relevance": "These parameter–response relationships can guide weld geometry and arc stability control when fabricating Invar molds for aerospace composites.",
+      "key_insight": "In laser–TIG hybrid welding of Invar steel, laser power primarily increases penetration, welding current broadens the weld and stabilizes the arc, and welding speed reduces weld dimensions.",
+      "engineering_relevance": "These parameter–response relationships can guide welding-process optimization for low-thermal-expansion Invar molds used in aerospace composite manufacturing.",
       "method": [
-        "Numerical simulation of molten-pool fluid dynamics and morphology evolution.",
-        "High-speed photography to examine arc characteristics.",
-        "Parameter comparisons across laser power, welding speed, and welding current."
+        "Numerical simulation of molten-pool dynamics.",
+        "High-speed photography of welding behavior.",
+        "Analysis of laser power, welding speed, and current effects."
       ],
-      "evidence_signal": "Across 5–6 kW, 0.5–0.8 m/min, and 150–170 A, the study reports stronger pool flow at higher power, faster flow and cooling at higher speed, and stronger convection with greater arc stability at higher current.",
-      "watch_item": "The abstract provides parameter trends but no quantitative validation errors or mechanical-property results, limiting assessment of predictive accuracy and final weld performance.",
+      "evidence_signal": "Across 5–6 kW, 0.5–0.8 m/min, and 150–170 A, the abstract reports trends in penetration, weld width, molten-pool flow, and arc behavior, but provides no quantitative validation metrics.",
+      "watch_item": "Apply the reported trends cautiously outside the studied parameter ranges; higher power or speed can promote arc deflection or deformation.",
       "hashtags": [
         "#InvarSteel",
-        "#LaserTIGWelding",
+        "#LaserTIGHybridWelding",
         "#MoltenPoolDynamics",
-        "#ArcStability",
-        "#WeldingSimulation"
+        "#WeldingSimulation",
+        "#ArcStability"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -645,23 +471,104 @@
       "paper_title": "Molten pool dynamic behavior and arc characteristics in laser-TIG hybrid welding of Invar steel",
       "paper_date": "2026-09-01",
       "paper_category": "Welding Processes",
-      "generated_at": "2026-12-12T04:01:19",
+      "generated_at": "2026-12-13T02:39:08",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "Invar钢激光-TIG复合焊接中的熔池动态行为与电弧特性",
-        "abstract": "Invar钢具有极低的热膨胀系数，广泛用于航空航天复合材料成型模具的制造。现有研究大多侧重于工艺方面，缺乏对熔池流体动力学行为的深入分析。因此，本研究采用数值模拟和高速摄影，分析了不同工艺参数对Invar钢激光-TIG复合焊接过程中熔池形貌演变与电弧特性的影响，为Invar钢焊接工艺优化提供了重要的理论支持。结果表明，在5 ~ 6 kW的激光功率范围内，功率增大使反冲压力增大，促进熔深和小孔尺寸增大，强化熔池整体流动，且在高功率下电弧易受激光吸引而发生偏转。在0.5 ~ 0.8 m/min的焊接速度范围内，焊接速度增大使热输入减少，导致熔深和焊缝宽度减小，熔池流速和冷却速率增大；此外，高速下电弧易发生变形。在150 ~ 170 A的焊接电流范围内，电流增大使电弧力增强，促进焊缝宽度增大并强化熔池对流；此外，高电流下电弧更加稳定。",
+        "title": "因瓦钢激光-TIG复合焊接中的熔池动态行为与电弧特性",
+        "abstract": "因瓦钢具有极低的热膨胀系数，因此广泛用于航空航天复合材料成型模具的制造。现有研究大多侧重于工艺方面，缺乏对熔池流体动力学行为的深入分析。因此，采用数值模拟和高速摄影，分析了不同工艺参数对因瓦钢激光-TIG复合焊接过程中熔池形态演变及电弧特性的影响，为因瓦钢焊接工艺优化提供了重要的理论支持。结果表明，在5 ~ 6 kW的激光功率范围内，功率增大会产生更大的反冲压力，从而增大熔深和小孔尺寸，增强熔池整体流动，且在高功率下电弧易受激光吸引而发生偏转。在0.5 ~ 0.8 m/min的焊接速度范围内，提高焊接速度会降低热输入，导致熔深和焊缝宽度减小，熔池流速和冷却速率增大；此外，高速下电弧易发生变形。在150 ~ 170 A的焊接电流范围内，电流增大会增强电弧力，促使焊缝宽度增大并强化熔池对流；此外，高电流下电弧更加稳定。",
         "infographic": {
-          "key_insight": "在Invar钢激光–TIG复合焊接中，提高激光功率可增大熔深，提高焊接速度会减小熔深和焊缝宽度，而增大电流可增大焊缝宽度并提高电弧稳定性。",
-          "engineering_relevance": "这些参数–响应关系可为航空航天复合材料用Invar钢模具制造中的焊缝几何形状与电弧稳定性控制提供指导。",
+          "key_insight": "在因瓦钢激光–TIG复合焊接中，提高激光功率主要增大熔深，提高焊接电流会增大焊缝宽度并稳定电弧，而提高焊接速度会减小焊缝尺寸。",
+          "engineering_relevance": "这些参数–响应关系可为航空航天复合材料制造用低热膨胀因瓦钢模具的焊接工艺优化提供指导。",
           "method": [
-            "对熔池流体动力学与形貌演变进行数值模拟。",
-            "采用高速摄影研究电弧特性。",
-            "对不同激光功率、焊接速度和焊接电流进行参数对比。"
+            "熔池动力学数值模拟。",
+            "焊接行为高速摄影。",
+            "激光功率、焊接速度及电流的影响分析。"
           ],
-          "evidence_signal": "在5–6 kW、0.5–0.8 m/min和150–170 A的参数范围内，研究报告指出，较高激光功率下熔池流动更强，较高焊接速度下熔池流动和冷却更快，较高电流下熔池对流更强且电弧更稳定。",
-          "watch_item": "摘要提供了参数变化趋势，但未给出定量验证误差或力学性能结果，因此对预测准确性和最终焊缝性能的评估受到限制。"
+          "evidence_signal": "摘要报告了在5–6 kW、0.5–0.8 m/min和150–170 A范围内，熔深、焊缝宽度、熔池流动及电弧行为的变化趋势，但未提供定量验证指标。",
+          "watch_item": "在所研究参数范围之外应用这些趋势时应保持谨慎；较高的功率或速度可能促使电弧发生偏转或变形。"
+        },
+        "model": "gpt-6.1-sol",
+        "service_tier": "ultrafast"
+      },
+      "generator": "openai",
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast"
+    }
+  },
+  {
+    "id": "2026-12-11-openalex-changes_in_the_structure_microhardness_and_surface_roughness_of_a_zro2_based_thermal_barri",
+    "doi": "10.17212/1994-6309-2026-28.4-319-332",
+    "date": "2026-12-11",
+    "title": "Changes in the structure, microhardness, and surface roughness of a ZrO2-based thermal barrier coating under laser treatment",
+    "authors": "Н. Б. Пугачева, A.E. Trokhacheva, И. Ш. Бахтеев",
+    "abstract": "Introduction. Plasma-sprayed thermal barrier coatings (TBCs) based on yttria-stabilized zirconia exhibit high porosity and surface roughness, which limit their service life. Laser melting is a promising method for densifying the surface layer; however, the effect of pulsed laser treatment conditions on such coatings remains insufficiently studied. The aim of this work is to establish the effect of laser treatment on the structure, microhardness, and surface roughness of a ZrO2 + 6 % Y2O3 TBC with a Ni-Cr-Al bond coat on high-quality 0.2% C–1% Cr–4% Ni–0.1% V steel. Materials and methods. Laser treatment was performed using a repetitively pulsed “BULAT HTF-150” system (λ = 1.06 µm, pulse energy 15 J, spot diameter 0.6 mm) at source voltages of 320–420 V. The structure and composition were examined by scanning electron microscopy with energy-dispersive X-ray spectroscopy (EDS), microhardness by the Vickers method (0.49 N), surface roughness by optical profilometry, and porosity by image analysis of micrographs. Results and discussion. The as-sprayed coating (ceramic layer thickness 195 µm) had Ra = 9.2 µm, porosity of 31 %, and microhardness of 800 HV0.05. Laser treatment formed a melted layer 32–64 µm thick with a network of microcracks, microhardness of 1,320–1,533 HV0.05 (maximum at 320 V), and porosity of 0.2–2.4 %; in the unmelted part of the layer, microhardness decreased to 416–739 HV0.05 at a porosity of 0.7–1.8 %, while the bond coat thickness remained unchanged. At 320–360 V, the roughness decreased to Ra ≈ 5 µm owing to thermocapillary smoothing of the melt; at 380 V it increased to 42 µm, and at 420 V to 163 µm due to cracking and erosion. With increasing voltage, Ni, Cr, and Fe were redistributed toward the surface through pores and cracks, whereas at 320–340 V they did not penetrate into the dense melted layer. Increasing the voltage above 400 V does not improve the surface quality; a dense, hard, and smooth melted layer is formed at 320–360 V. The results are applicable to selecting laser post-treatment conditions for TBCs on gas turbine components.",
+    "category": "Coating Microstructure",
+    "source": "OpenAlex",
+    "venue": "Metal Working and Material Science",
+    "published": "2026-12-11T00:00:00+00:00",
+    "updated": "",
+    "primary_category": "journal-article",
+    "categories": [
+      "journal-article"
+    ],
+    "links": [
+      {
+        "title": "OpenAlex",
+        "url": "https://openalex.org/W7250355465"
+      },
+      {
+        "title": "DOI",
+        "url": "https://doi.org/10.17212/1994-6309-2026-28.4-319-332"
+      },
+      {
+        "title": "Publisher",
+        "url": "https://doi.org/10.17212/1994-6309-2026-28.4-319-332"
+      }
+    ],
+    "open_access": false,
+    "score": 49,
+    "infographic": {
+      "key_insight": "Pulsed laser treatment at 320–360 V produced a dense, harder surface layer on the zirconia-based thermal barrier coating while reducing roughness from Ra 9.2 µm to approximately 5 µm.",
+      "engineering_relevance": "The results guide laser post-treatment settings for thermal barrier coatings on gas turbine components, balancing surface densification against cracking and erosion.",
+      "method": [
+        "Treated plasma-sprayed ZrO2 + 6% Y2O3 over a Ni–Cr–Al bond coat using a pulsed laser at 320–420 V.",
+        "Examined microstructure and composition using SEM/EDS and quantified porosity by image analysis.",
+        "Measured Vickers microhardness at 0.49 N and surface roughness by optical profilometry."
+      ],
+      "evidence_signal": "Across the tested conditions, melted layers were 32–64 µm thick, with 0.2–2.4% porosity and 1,320–1,533 HV0.05 hardness versus 31% and 800 HV0.05 as sprayed; roughness reached Ra 163 µm at 420 V.",
+      "watch_item": "Laser melting introduced microcrack networks, and the abstract reports no thermal-cycling or service-life validation.",
+      "hashtags": [
+        "#ThermalBarrierCoatings",
+        "#LaserSurfaceTreatment",
+        "#Zirconia",
+        "#CoatingMicrostructure",
+        "#GasTurbines"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-11-openalex-changes_in_the_structure_microhardness_and_surface_roughness_of_a_zro2_based_thermal_barri",
+      "paper_title": "Changes in the structure, microhardness, and surface roughness of a ZrO2-based thermal barrier coating under laser treatment",
+      "paper_date": "2026-12-11",
+      "paper_category": "Coating Microstructure",
+      "generated_at": "2026-12-13T02:39:10",
+      "generator": "openai"
+    },
+    "translation": {
+      "zh-Hans": {
+        "title": "激光处理下ZrO2基热障涂层的结构、显微硬度和表面粗糙度变化",
+        "abstract": "引言。基于氧化钇稳定氧化锆的等离子喷涂热障涂层（TBCs）具有较高的孔隙率和表面粗糙度，这限制了其使用寿命。激光熔融是一种有望使表层致密化的方法；然而，脉冲激光处理条件对此类涂层的影响仍缺乏充分研究。本研究旨在确定激光处理对优质0.2% C–1% Cr–4% Ni–0.1% V钢上具有Ni-Cr-Al粘结层的ZrO2 + 6 % Y2O3热障涂层的结构、显微硬度和表面粗糙度的影响。材料与方法。采用重复脉冲式“BULAT HTF-150”系统（λ = 1.06 µm，脉冲能量15 J，光斑直径0.6 mm），在320–420 V的电源电压下进行激光处理。采用配备能量色散X射线能谱（EDS）的扫描电子显微镜分析结构和成分，采用维氏法（0.49 N）测量显微硬度，采用光学轮廓测量法测量表面粗糙度，并通过显微图像分析测定孔隙率。结果与讨论。喷涂态涂层（陶瓷层厚度195 µm）的Ra = 9.2 µm，孔隙率为31 %，显微硬度为800 HV0.05。激光处理形成了厚度为32–64 µm、具有微裂纹网络的熔融层，其显微硬度为1,320–1,533 HV0.05（在320 V时达到最大值），孔隙率为0.2–2.4 %；涂层未熔融部分的显微硬度降至416–739 HV0.05，孔隙率为0.7–1.8 %，而粘结层厚度保持不变。在320–360 V下，由于熔体的热毛细平滑作用，粗糙度降至Ra ≈ 5 µm；在380 V时，粗糙度增至42 µm，在420 V时因开裂和侵蚀增至163 µm。随着电压升高，Ni、Cr和Fe通过孔隙和裂纹向表面重新分布，而在320–340 V下，它们未渗入致密的熔融层。将电压提高至400 V以上并不能改善表面质量；在320–360 V下可形成致密、坚硬且平滑的熔融层。这些结果可用于选择燃气轮机部件热障涂层的激光后处理条件。",
+        "infographic": {
+          "key_insight": "在320–360 V下进行脉冲激光处理，可在氧化锆基热障涂层上形成致密且硬度更高的表层，同时将粗糙度从Ra 9.2 µm降至约5 µm。",
+          "engineering_relevance": "这些结果可指导燃气轮机部件热障涂层的激光后处理参数设置，在表面致密化与开裂和侵蚀之间取得平衡。",
+          "method": [
+            "采用脉冲激光，在320–420 V下处理Ni–Cr–Al粘结层上的等离子喷涂ZrO2 + 6% Y2O3涂层。",
+            "采用SEM/EDS分析微观结构和成分，并通过图像分析量化孔隙率。",
+            "在0.49 N载荷下测量维氏显微硬度，并采用光学轮廓测量法测量表面粗糙度。"
+          ],
+          "evidence_signal": "在所测试的条件下，熔融层厚度为32–64 µm，孔隙率为0.2–2.4%，硬度为1,320–1,533 HV0.05，而喷涂态的孔隙率和硬度分别为31%和800 HV0.05；在420 V下，粗糙度达到Ra 163 µm。",
+          "watch_item": "激光熔融引入了微裂纹网络，且摘要未报告热循环或使用寿命验证。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -704,17 +611,17 @@
     "open_access": true,
     "score": 47,
     "infographic": {
-      "key_insight": "Thermal cycling of APS Ni–5 wt.% Al coatings promoted intersplat oxidation and phase changes while reducing lattice strain, consistent with stress relaxation and partial recrystallization.",
-      "engineering_relevance": "Oxide-enriched splat boundaries are important targets for improving coating adhesion–cohesion and resistance to thermally driven delamination.",
+      "key_insight": "Thermal cycling of APS Ni–5 wt.% Al coatings promoted oxidation at intersplat boundaries and reduced lattice strain, indicating stress relaxation and partial recrystallization.",
+      "engineering_relevance": "Controlling oxide-enriched splat boundaries is relevant to coating integrity because these interfaces were associated with delamination during adhesive–cohesive testing.",
       "method": [
-        "Measured adhesive–cohesive strength using ASTM C633.",
-        "Applied 100 thermal cycles with 10 min heating and 5 min cooling per cycle.",
-        "Characterized coatings using optical microscopy, SEM, XRD, and digital image analysis."
+        "Evaluate adhesive–cohesive strength using ASTM C633.",
+        "Apply 100 thermal cycles with 10 min heating and 5 min cooling.",
+        "Characterize coatings using optical microscopy, SEM, XRD, and digital image analysis."
       ],
-      "evidence_signal": "As-sprayed coatings had 2.2 ± 0.3% porosity, 5.2 ± 0.7% oxide content, and 62.8 ± 5 MPa adhesive–cohesive strength; cycling increased oxide formation by a reported 3.5%.",
-      "watch_item": "The abstract does not specify cycling temperatures or post-cycling strength, limiting assessment of service relevance and retained mechanical performance.",
+      "evidence_signal": "As-sprayed coatings showed 2.2 ± 0.3% porosity, 5.2 ± 0.7% oxide content, and 62.8 ± 5 MPa adhesive–cohesive strength; thermal cycling increased oxide formation by a reported 3.5%.",
+      "watch_item": "The abstract does not specify cycling temperatures or post-cycling adhesive–cohesive strength, limiting service-life interpretation.",
       "hashtags": [
-        "#AtmosphericPlasmaSpraying",
+        "#AtmosphericPlasmaSpray",
         "#NiAlCoatings",
         "#ThermalFatigue",
         "#CoatingMicrostructure",
@@ -726,23 +633,23 @@
       "paper_title": "Thermal Fatigue and Adhesion–Cohesion Performance of Atmospheric Plasma-Sprayed Ni–5 wt.% Al Coatings",
       "paper_date": "2026-12-02",
       "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:21",
+      "generated_at": "2026-12-13T02:39:12",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "大气等离子喷涂 Ni–5 wt.% Al 涂层的热疲劳与黏附–内聚性能",
-        "abstract": "引言：采用大气等离子喷涂（APS）沉积的 Ni–5 wt.% Al 涂层，其微观组织与黏附–内聚强度及热疲劳行为有关。目的：研究涂层微观组织、黏附–内聚强度与热疲劳行为之间的关系。方法：依据 ASTM C633 评估黏附–内聚强度，并通过 100 次循环（加热 10 min、冷却 5 min）评估抗热疲劳性能。采用光学显微镜、扫描电子显微镜、X 射线衍射和数字图像分析对涂层进行表征。结果：喷涂态涂层呈层片状微观组织，孔隙率为 2.2 ± 0.3%，氧化物含量为 5.2 ± 0.7%，平均黏附–内聚强度为 62.8 ± 5 MPa。断口分析表明，涂层发生了与残余拉应力及氧化物富集的扁平粒子边界处界面分层有关的混合模式失效。热循环使氧化物生成量增加了 3.5%，氧化主要沿扁平粒子间边界发生。XRD 显示，涂层主要物相减少，而 NiO 和 Al₂O₃ 增多。热疲劳试验后，晶格应变也有所降低。结论：热疲劳促进了氧化驱动的相变和应力松弛，并伴有部分再结晶，晶格应变的降低为此提供了证据。",
+        "title": "大气等离子喷涂Ni–5 wt.% Al涂层的热疲劳与黏附–内聚性能",
+        "abstract": "引言：采用大气等离子喷涂（APS）沉积的Ni–5 wt.% Al涂层，其微观组织与黏附–内聚强度及热疲劳行为相关。目的：研究涂层微观组织、黏附–内聚强度与热疲劳行为之间的关系。方法：依据ASTM C633评估黏附–内聚强度，并通过100次循环（加热10 min、冷却5 min）评估抗热疲劳性能。采用光学显微镜、扫描电子显微镜、X射线衍射和数字图像分析对涂层进行表征。结果：喷涂态涂层呈层片状微观组织，孔隙率为2.2 ± 0.3%，氧化物含量为5.2 ± 0.7%，平均黏附–内聚强度为62.8 ± 5 MPa。断口分析揭示了混合模式失效，该失效与残余拉应力以及富氧化物层片边界处的界面分层有关。热循环使氧化物生成量增加了3.5%，主要发生在层片间边界处。XRD显示，涂层主要物相减少，NiO和Al₂O₃增加。热疲劳试验后，晶格应变也有所降低。结论：热疲劳促进了氧化驱动的相变和应力松弛，并伴随部分再结晶，晶格应变的降低为此提供了证据。",
         "infographic": {
-          "key_insight": "APS Ni–5 wt.% Al 涂层的热循环促进了扁平粒子间的氧化和物相变化，同时降低了晶格应变，这与应力松弛和部分再结晶相一致。",
-          "engineering_relevance": "氧化物富集的扁平粒子边界是提高涂层黏附–内聚性能及抵抗热致分层能力的重要改进对象。",
+          "key_insight": "APS Ni–5 wt.% Al涂层的热循环促进了层片间边界处的氧化，并降低了晶格应变，表明发生了应力松弛和部分再结晶。",
+          "engineering_relevance": "控制富氧化物层片边界与涂层完整性密切相关，因为这些界面与黏附–内聚试验中的分层现象有关。",
           "method": [
-            "依据 ASTM C633 测量黏附–内聚强度。",
-            "进行 100 次热循环，每次循环加热 10 min、冷却 5 min。",
-            "采用光学显微镜、SEM、XRD 和数字图像分析对涂层进行表征。"
+            "依据ASTM C633评估黏附–内聚强度。",
+            "进行100次热循环，每次加热10 min、冷却5 min。",
+            "采用光学显微镜、SEM、XRD和数字图像分析对涂层进行表征。"
           ],
-          "evidence_signal": "喷涂态涂层的孔隙率为 2.2 ± 0.3%，氧化物含量为 5.2 ± 0.7%，黏附–内聚强度为 62.8 ± 5 MPa；据报告，热循环使氧化物生成量增加了 3.5%。",
-          "watch_item": "摘要未说明热循环温度或循环后的强度，因此限制了对其服役相关性和力学性能保持情况的评估。"
+          "evidence_signal": "喷涂态涂层的孔隙率为2.2 ± 0.3%，氧化物含量为5.2 ± 0.7%，黏附–内聚强度为62.8 ± 5 MPa；据报告，热循环使氧化物生成量增加了3.5%。",
+          "watch_item": "摘要未说明热循环温度或循环后的黏附–内聚强度，因此限制了对服役寿命的解读。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -789,21 +696,21 @@
     "open_access": true,
     "score": 45,
     "infographic": {
-      "key_insight": "Adding 1 wt.% CeO2 or La2O3 to HVOF-sprayed WC–12Co refined the microstructure, reduced porosity, and improved hardness and wear performance without affecting bond strength.",
-      "engineering_relevance": "Rare-earth oxide additions offer a route to denser, wear-resistant WC–12Co coatings while retaining adhesion.",
+      "key_insight": "Adding 1 wt.% CeO₂ or La₂O₃ to HVOF-sprayed WC–12Co refined the microstructure, reduced porosity, and improved hardness and wear performance without affecting bond strength.",
+      "engineering_relevance": "Rare-earth oxide reinforcement offers a route to denser, more wear-resistant WC–12Co coatings for components exposed to abrasive contact.",
       "method": [
-        "Deposit unreinforced and CeO2- or La2O3-reinforced WC–12Co coatings using HVOF.",
+        "Deposit unreinforced and CeO₂- or La₂O₃-reinforced WC–12Co coatings using HVOF.",
         "Compare microstructure, phase composition, microhardness, bond strength, abrasive wear, and friction.",
         "Examine worn surfaces by SEM to identify wear mechanisms."
       ],
-      "evidence_signal": "At 1 wt.% addition, CeO2 and La2O3 increased microhardness by 6% and 4%, respectively; La2O3 yielded the minimum wear rate of 3.5 × 10⁻⁵ mm³/(N·m), while CeO2 yielded the lowest friction coefficient of 0.4.",
-      "watch_item": "The abstract does not specify wear-test conditions or long-term durability, limiting extrapolation to service environments.",
+      "evidence_signal": "At 1 wt.% reinforcement, CeO₂ and La₂O₃ increased microhardness by 6% and 4%, respectively; La₂O₃ achieved the lowest wear rate of 3.5 × 10⁻⁵ mm³/(N·m), while CeO₂ achieved the lowest friction coefficient of 0.4.",
+      "watch_item": "The abstract does not specify wear-test conditions or quantify decarburization reduction, limiting assessment of service transferability.",
       "hashtags": [
         "#HVOF",
         "#WC12Co",
         "#RareEarthOxides",
-        "#WearResistance",
-        "#CoatingMicrostructure"
+        "#CoatingMicrostructure",
+        "#WearResistance"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -811,23 +718,23 @@
       "paper_title": "EFFECT OF CEO2 AND LA2O3 REINFORCEMENTS ON MECHANICAL, TRIBOLOGICAL AND MICROSTRUCTURAL PROPERTIES OF WC–12CO COATING BY HIGH-VELOCITY OXYGEN FUEL DEPOSITION TECHNIQUE",
       "paper_date": "2026-11-03",
       "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:23",
+      "generated_at": "2026-12-13T02:39:14",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "CeO2和La2O3增强相对超音速火焰喷涂WC–12Co涂层力学、摩擦学及微观组织性能的影响",
-        "abstract": "超音速火焰喷涂（HVOF）沉积过程中的脱碳会降低碳化钨-12%钴（WC-12Co）涂层的加工性能。本研究考察了CeO2和La2O3增强相对HVOF喷涂WC-12Co涂层力学、摩擦学及微观组织特征的影响。以未增强涂层为参照，对微观组织、物相组成、结合强度、磨粒磨损、摩擦系数和显微硬度进行了评估。添加CeO2或La2O3降低了孔隙率并细化了晶粒，同时未影响结合强度。与未增强的WC-12Co涂层相比，分别添加1 wt.% CeO2和La2O3的涂层显微硬度提高了6%和4%；未增强涂层的附着结合强度为73.60 ± 5 MPa。两种改性涂层的结构稳定性、晶粒细化程度和致密化程度均有所改善。WC-12Co-1La2O3的磨损率最低，为3.5 × 10⁻⁵ mm³/N·m，而WC-12Co-1CeO2的摩擦系数最低，为0.4。增强相形成的氧化物层提高了耐磨性。对磨损表面的扫描电子显微镜（SEM）观察显示，主要磨损过程表现为磨屑、脱落的碳化物颗粒、SiC晶粒、微裂纹和沟槽。",
+        "title": "CeO2和La2O3增强相对高速氧燃料喷涂技术制备的WC–12Co涂层力学、摩擦学及微观组织性能的影响",
+        "abstract": "高速氧燃料（HVOF）喷涂过程中的脱碳会降低碳化钨-12%钴（WC-12Co）涂层的加工性能。本研究考察了CeO2和La2O3增强相对HVOF喷涂WC-12Co涂层力学、摩擦学及微观组织特征的影响。以未增强涂层为参照，对微观组织、物相组成、结合强度、磨粒磨损、摩擦系数和显微硬度进行了评估。CeO2或La2O3降低了孔隙率并细化了晶粒，同时未影响结合强度。与未增强的WC-12Co涂层相比，添加1 wt.% CeO2和La2O3的涂层显微硬度分别提高了6%和4%；未增强涂层的黏附结合强度为73.60 ± 5 MPa。两种改性涂层均表现出更好的结构稳定性、晶粒细化效果和致密化程度。WC-12Co-1La2O3的磨损率最低，为3.5 × 10⁻⁵ mm³/N·m，而WC-12Co-1CeO2的摩擦系数最低，为0.4。增强相形成的氧化物层提高了耐磨性。对磨损表面的扫描电子显微镜（SEM）观察显示，主要磨损过程表现为磨屑、脱落的碳化物颗粒、SiC晶粒、微裂纹和犁沟。",
         "infographic": {
-          "key_insight": "向HVOF喷涂WC–12Co涂层中添加1 wt.% CeO2或La2O3，可细化微观组织、降低孔隙率，并提高硬度和耐磨性能，同时不影响结合强度。",
-          "engineering_relevance": "添加稀土氧化物为制备更致密、耐磨且保持附着力的WC–12Co涂层提供了一条途径。",
+          "key_insight": "向HVOF喷涂的WC–12Co中添加1 wt.% CeO₂或La₂O₃，可细化微观组织、降低孔隙率，并提高硬度和耐磨性能，同时不影响结合强度。",
+          "engineering_relevance": "稀土氧化物增强为承受磨粒接触的部件提供了一种获得更致密、更耐磨的WC–12Co涂层的途径。",
           "method": [
-            "采用HVOF沉积未增强以及CeO2或La2O3增强的WC–12Co涂层。",
+            "采用HVOF喷涂制备未增强以及CeO₂或La₂O₃增强的WC–12Co涂层。",
             "比较微观组织、物相组成、显微硬度、结合强度、磨粒磨损和摩擦性能。",
             "采用SEM观察磨损表面，以识别磨损机制。"
           ],
-          "evidence_signal": "添加量为1 wt.%时，CeO2和La2O3分别使显微硬度提高了6%和4%；添加La2O3时获得最低磨损率，为3.5 × 10⁻⁵ mm³/(N·m)，而添加CeO2时获得最低摩擦系数，为0.4。",
-          "watch_item": "摘要未说明磨损试验条件或长期耐久性，因此限制了将结果外推至服役环境。"
+          "evidence_signal": "当增强相添加量为1 wt.%时，CeO₂和La₂O₃使显微硬度分别提高了6%和4%；La₂O₃增强涂层的磨损率最低，为3.5 × 10⁻⁵ mm³/(N·m)，而CeO₂增强涂层的摩擦系数最低，为0.4。",
+          "watch_item": "摘要未说明磨损试验条件，也未量化脱碳程度的降低幅度，因此对结果能否适用于实际服役条件的评估受到限制。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -874,21 +781,21 @@
     "open_access": true,
     "score": 45,
     "infographic": {
-      "key_insight": "WC–Co–Cr coating properties depend on powder morphology and spraying method: detonation spraying favors hardness, while HVOF provides a dense, uniform coating with low friction.",
-      "engineering_relevance": "Matching powder morphology and deposition method to service requirements can improve coating performance on machine parts exposed to intensive friction and high loads.",
+      "key_insight": "WC–Co–Cr coating properties depend on powder morphology and spray method: detonation spraying favors hardness, while HVOF yields a dense, uniform coating with low friction.",
+      "engineering_relevance": "Selecting the powder and spray process can improve wear resistance and durability of machine parts exposed to intensive friction and high loads.",
       "method": [
-        "Compared detonation-sprayed and HVOF-deposited WC–Co–Cr coatings.",
+        "Compared detonation-sprayed and HVOF WC–Co–Cr coatings.",
         "Examined powder morphology and coating microstructure using SEM and EDS.",
-        "Evaluated microhardness and tribological behavior."
+        "Evaluated coating microhardness and tribological behavior."
       ],
-      "evidence_signal": "The abstract reports average microhardness of 1449 HV for detonation spraying and a friction coefficient of Kt = 0.143 for HVOF.",
-      "watch_item": "The abstract does not provide test conditions, variability, or comparative wear-rate data, limiting assessment of service-life gains.",
+      "evidence_signal": "The abstract reports average microhardness of 1449 HV for detonation-sprayed coatings and a friction coefficient of Kt = 0.143 for HVOF coatings.",
+      "watch_item": "The abstract omits test conditions, variability, and quantitative wear rates, limiting direct transfer of these results to service applications.",
       "hashtags": [
         "#WCCoCr",
         "#DetonationSpraying",
         "#HVOF",
-        "#CoatingMicrostructure",
-        "#WearResistance"
+        "#WearResistantCoatings",
+        "#CoatingMicrostructure"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -896,23 +803,23 @@
       "paper_title": "INVESTIGATION OF THE FORMATION OF STRUCTURE AND WEAR-RESISTANT PROPERTIES OF WC–CO–CR COATINGS PRODUCED BY HVOF AND DETONATION SPRAYING",
       "paper_date": "2026-09-30",
       "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:25",
+      "generated_at": "2026-12-13T02:39:16",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
         "title": "HVOF与爆炸喷涂制备WC–Co–Cr涂层的组织形成及耐磨性能研究",
-        "abstract": "本文对采用爆炸喷涂（DS）和超音速火焰喷涂（HVOF）方法沉积的WC–Co–Cr金属陶瓷涂层进行了对比分析。研究分析了原始粉末的形貌，并采用扫描电子显微镜（SEM）和能量色散谱（EDS）分析了涂层的微观组织与相组成。结果表明，使用均匀、完全合金化的WC–Co–Cr粉末可确保形成致密的层状组织，且碳化物相在金属基体内均匀分布。爆炸喷涂制备的涂层硬度更高（平均显微硬度为1449 HV），而HVOF制备的涂层具有高致密度、均匀的微观组织和低摩擦系数（Kt = 0.143）。对比分析证实，涂层的力学性能和摩擦学性能在很大程度上取决于粉末形貌和喷涂方法。这些研究结果有助于确定WC–Co–Cr涂层的最佳工艺条件，提高机械零件的耐磨性和耐久性，对剧烈摩擦和高载荷条件下的运行尤为重要。",
+        "abstract": "本文对采用爆炸喷涂（DS）和超音速火焰喷涂（HVOF）方法沉积的WC–Co–Cr金属陶瓷涂层进行了对比分析。研究采用扫描电子显微镜（SEM）和能量色散谱（EDS），分析了原始粉末的形貌以及涂层的微观组织和相组成。结果表明，使用均匀、完全合金化的WC–Co–Cr粉末可确保形成致密的层状组织，且碳化物相在金属基体内均匀分布。爆炸喷涂制备的涂层硬度更高（平均显微硬度为1449 HV），而HVOF制备的涂层则具有高致密度、均匀的微观组织和较低的摩擦系数（Kt = 0.143）。对比分析证实，涂层的力学性能和摩擦学性能在很大程度上取决于粉末形貌和喷涂方法。这些发现有助于确定WC–Co–Cr涂层的最佳工艺条件，从而提高机械零件的耐磨性和耐久性，这对于在强烈摩擦和高载荷条件下运行的零件尤为重要。",
         "infographic": {
-          "key_insight": "WC–Co–Cr涂层的性能取决于粉末形貌和喷涂方法：爆炸喷涂有利于提高硬度，而HVOF可制备致密、均匀且摩擦系数低的涂层。",
-          "engineering_relevance": "根据服役要求匹配粉末形貌与沉积方法，可改善承受剧烈摩擦和高载荷的机械零件的涂层性能。",
+          "key_insight": "WC–Co–Cr涂层的性能取决于粉末形貌和喷涂方法：爆炸喷涂有利于提高硬度，而HVOF可获得致密、均匀且摩擦系数较低的涂层。",
+          "engineering_relevance": "选择合适的粉末和喷涂工艺可提高承受强烈摩擦和高载荷的机械零件的耐磨性和耐久性。",
           "method": [
-            "对比爆炸喷涂与HVOF沉积的WC–Co–Cr涂层。",
+            "对爆炸喷涂和HVOF制备的WC–Co–Cr涂层进行对比。",
             "采用SEM和EDS研究粉末形貌及涂层微观组织。",
-            "评估显微硬度和摩擦学行为。"
+            "评估涂层的显微硬度和摩擦学行为。"
           ],
           "evidence_signal": "摘要报告，爆炸喷涂涂层的平均显微硬度为1449 HV，HVOF涂层的摩擦系数为Kt = 0.143。",
-          "watch_item": "摘要未提供试验条件、变异性或磨损率对比数据，因此对使用寿命提升的评估受到限制。"
+          "watch_item": "摘要未提供试验条件、变异性及定量磨损率，这限制了将这些结果直接应用于实际服役场景。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -959,19 +866,19 @@
     "open_access": true,
     "score": 44,
     "infographic": {
-      "key_insight": "Tuned gradient boosting predicted friction stir-welded 7N01 aluminum joint strength with R² = 0.978 and identified a process window targeting at least 90% joint efficiency.",
+      "key_insight": "Optimized gradient boosting predicted friction stir-welded 7N01 aluminum joint strength with R² = 0.978 and identified a process window targeting at least 90% joint efficiency.",
       "engineering_relevance": "The model provides a quantitative basis for selecting welding parameters, with shoulder plunge depth helping refine the high-strength process window.",
       "method": [
         "Predict ultimate tensile strength from rotational speed, welding speed, and shoulder plunge depth.",
-        "Compare baseline models, then tune gradient boosting decision trees using grid search.",
+        "Compare baseline models, then optimize gradient boosting hyperparameters using grid search.",
         "Use SHAP to interpret parameter effects and map the predicted high-strength process window."
       ],
-      "evidence_signal": "On 27 experimental samples evaluated by leave-one-out cross-validation, reported R² increased from 0.905 for a decision tree to 0.966 for gradient boosting and 0.978 after tuning.",
-      "watch_item": "The small dataset and absence of reported independent validation warrant experimental confirmation of the predicted process window before production use.",
+      "evidence_signal": "Using 27 experimental samples and leave-one-out cross-validation, reported R² increased from 0.905 for a decision tree to 0.966 for gradient boosting and 0.978 after tuning.",
+      "watch_item": "The small dataset and lack of reported independent validation warrant experimental confirmation before applying the predicted process window beyond the studied conditions.",
       "hashtags": [
         "#FrictionStirWelding",
         "#AluminumAlloys",
-        "#GradientBoosting",
+        "#MachineLearning",
         "#ExplainableAI",
         "#ProcessOptimization"
       ],
@@ -981,108 +888,23 @@
       "paper_title": "Interpretable ensemble learning for tensile strength prediction and welding process window optimization of friction stir-welded 7N01 aluminum alloy",
       "paper_date": "2026-11-01",
       "paper_category": "AI Process Optimization",
-      "generated_at": "2026-12-12T04:01:26",
+      "generated_at": "2026-12-13T02:39:17",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
         "title": "用于搅拌摩擦焊7N01铝合金抗拉强度预测与焊接工艺窗口优化的可解释集成学习",
-        "abstract": "本研究旨在高精度预测搅拌摩擦焊A7N01P-T4铝合金接头的极限抗拉强度（UTS），阐明焊接参数对UTS的影响，并优化焊接工艺窗口。以旋转速度、焊接速度和轴肩压入深度为输入变量，以UTS为输出变量。利用27个实验样本建立机器学习模型，并通过留一交叉验证进行评估。对决策树、K近邻和高斯过程回归进行比较，确定决策树为最佳基线模型，其R²为0.905。随后引入集成学习策略，构建梯度提升决策树，将R²提高至0.966，并通过网格搜索优化其关键超参数，进一步将R²提高至0.978。SHapley Additive exPlanations分析表明，焊接参数的重要性由高到低依次为焊接速度、旋转速度和轴肩压入深度，且所识别的参数影响与实验结果及观察到的微观组织演变吻合良好。优化后的模型预测了接头效率不低于90%时各焊接参数的完整可行范围，而轴肩压入深度是进一步细化高强度焊接工艺窗口的关键参数。这些结果表明，所提出的方法不仅提高了UTS的预测精度，还揭示了焊接参数的影响，并实现了焊接工艺窗口优化，为搅拌摩擦焊（FSW）参数的选择提供了定量依据。",
+        "abstract": "本研究旨在高精度预测搅拌摩擦焊A7N01P-T4铝合金接头的极限抗拉强度（UTS），阐明焊接参数对UTS的影响，并优化焊接工艺窗口。以旋转速度、焊接速度和轴肩下压量为输入变量，以UTS为输出。利用27个实验样本构建机器学习模型，并通过留一交叉验证进行评估。对决策树、K近邻和高斯过程回归进行比较后，确定决策树为最佳基线模型，其R²为0.905。随后引入集成学习策略，构建梯度提升决策树，将R²提高至0.966；通过网格搜索优化其关键超参数后，R²进一步提高至0.978。SHapley Additive exPlanations（SHAP）分析表明，焊接参数的重要性由高到低依次为焊接速度、旋转速度和轴肩下压量，且所识别的参数影响与实验结果及观察到的微观组织演变吻合良好。优化后的模型预测了接头效率至少达到90%时所有焊接参数的完整可行范围，其中轴肩下压量是进一步细化高强度焊接工艺窗口的关键参数。这些结果表明，所提出的方法不仅提高了UTS预测精度，还揭示了焊接参数的影响，并实现了焊接工艺窗口优化，为搅拌摩擦焊（FSW）参数选择提供了定量依据。",
         "infographic": {
-          "key_insight": "经调优的梯度提升模型预测搅拌摩擦焊7N01铝合金接头强度的R²达到0.978，并确定了以接头效率不低于90%为目标的工艺窗口。",
-          "engineering_relevance": "该模型为焊接参数的选择提供了定量依据，其中轴肩压入深度有助于细化高强度工艺窗口。",
+          "key_insight": "优化后的梯度提升模型对搅拌摩擦焊7N01铝合金接头强度的预测达到R² = 0.978，并确定了以接头效率至少达到90%为目标的工艺窗口。",
+          "engineering_relevance": "该模型为焊接参数选择提供了定量依据，其中轴肩下压量有助于细化高强度工艺窗口。",
           "method": [
-            "根据旋转速度、焊接速度和轴肩压入深度预测极限抗拉强度。",
-            "比较基线模型，然后利用网格搜索对梯度提升决策树进行调优。",
+            "根据旋转速度、焊接速度和轴肩下压量预测极限抗拉强度。",
+            "比较基线模型，然后利用网格搜索优化梯度提升模型的超参数。",
             "利用SHAP解释参数影响，并绘制预测的高强度工艺窗口。"
           ],
-          "evidence_signal": "基于27个实验样本进行留一交叉验证，报告的R²从决策树的0.905提高至梯度提升模型的0.966，并在调优后达到0.978。",
-          "watch_item": "鉴于数据集较小且未报告独立验证，在投入生产使用之前，应通过实验确认预测的工艺窗口。"
-        },
-        "model": "gpt-6.1-sol",
-        "service_tier": "ultrafast"
-      },
-      "generator": "openai",
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast"
-    }
-  },
-  {
-    "id": "2026-11-14-openalex-effect_of_laser_post_treatment_on_the_microstructure_mechanical_and_tribological_propertie",
-    "doi": "10.3390/coatings16111356",
-    "date": "2026-11-14",
-    "title": "Effect of Laser Post-Treatment on the Microstructure, Mechanical and Tribological Properties of Detonation- and Flame-Sprayed Ni–Cr–Fe–Si–B–C Coatings",
-    "authors": "Dastan Buitkenov, Nurmakhanbet Raisov, Aiym Nabioldina, D. Yerbolatuly, Nurkhat Bimakhan",
-    "abstract": "This study investigates the effect of laser post-treatment on the microstructure, phase composition, mechanical, and tribological properties of self-fluxing Ni–Cr–Fe–Si–B–C coatings deposited by detonation spraying (DS) and gas-flame spraying (GFS) onto AISI 321 stainless steel substrates. The coatings before and after laser treatment (LT) were examined using scanning electron microscopy, energy-dispersive X-ray spectroscopy, X-ray diffraction, instrumented indentation, and ball-on-disk tribological testing. The as-deposited coatings were characterized by a dense structure and low porosity, amounting to 0.306 ± 0.014% for the DS coatings and 0.433 ± 0.011% for the GFS coatings. Phase analysis revealed a multiphase structure consisting predominantly of a γ-(Ni,Fe) matrix reinforced by Cr7C3 carbide, CrB and Ni3B borides, as well as Ni31Si12 silicide. After laser treatment, the main crystalline phases were preserved; however, changes in the relative intensities of the diffraction peaks were observed, suggesting microstructural modifications during rapid melting and subsequent solidification. The mechanical response to laser treatment depended on the coating deposition method. For the DS coating, Vickers hardness increased from 1049.1 ± 43.4 to 1206.1 ± 63.1 HV, while the elastic modulus increased from 233.6 ± 6.2 to 258.4 ± 5.3 GPa. For the GFS coating, hardness increased from 1096.2 ± 58.8 to 1121.3 ± 49.1 HV, whereas the elastic modulus decreased from 228.0 ± 5.9 to 187.0 ± 8.8 GPa. Laser treatment also improved the wear resistance of both coating types. The wear rate of the DS coating decreased from 1.939 × 10−4 to 1.465 × 10−4 mm3/(N × m), while that of the GFS coating decreased from 2.419 × 10−4 to 1.476 × 10−4 mm3/(N × m), corresponding to reductions of approximately 24% and 39%, respectively. Under dry sliding conditions, the coefficient of friction of the DS coating remained nearly unchanged after laser treatment, decreasing slightly from 0.627 to 0.620, whereas that of the GFS coating decreased from 0.623 to 0.582. These findings demonstrate that laser post-treatment can improve the mechanical and tribological performance of self-fluxing Ni–Cr–Fe–Si–B–C coatings, with the magnitude and nature of these improvements depending on the initial microstructure formed by the respective spraying method.",
-    "category": "Coating Microstructure",
-    "source": "OpenAlex",
-    "venue": "Coatings",
-    "published": "2026-11-14T00:00:00+00:00",
-    "updated": "",
-    "primary_category": "journal-article",
-    "categories": [
-      "journal-article"
-    ],
-    "links": [
-      {
-        "title": "OpenAlex",
-        "url": "https://openalex.org/W7234048100"
-      },
-      {
-        "title": "DOI",
-        "url": "https://doi.org/10.3390/coatings16111356"
-      },
-      {
-        "title": "Publisher",
-        "url": "https://doi.org/10.3390/coatings16111356"
-      },
-      {
-        "title": "Open access copy",
-        "url": "https://doi.org/10.3390/coatings16111356"
-      }
-    ],
-    "open_access": true,
-    "score": 40,
-    "infographic": {
-      "key_insight": "Laser post-treatment reduced wear rates of Ni–Cr–Fe–Si–B–C coatings by approximately 24% for detonation spraying and 39% for gas-flame spraying, with deposition-dependent mechanical changes.",
-      "engineering_relevance": "Laser post-treatment offers a route to improve coating wear resistance on AISI 321 stainless steel, but stiffness requirements should guide the deposition choice.",
-      "method": [
-        "Deposit coatings by detonation spraying and gas-flame spraying, then apply laser post-treatment.",
-        "Compare microstructure and phases using SEM, EDS, and X-ray diffraction.",
-        "Measure hardness, elastic modulus, and dry-sliding behavior using indentation and ball-on-disk tests."
-      ],
-      "evidence_signal": "After treatment, DS hardness increased from 1049.1 to 1206.1 HV, while wear rates fell from 1.939 to 1.465 × 10⁻⁴ mm³/(N·m) for DS and from 2.419 to 1.476 × 10⁻⁴ mm³/(N·m) for GFS.",
-      "watch_item": "GFS elastic modulus decreased from 228.0 to 187.0 GPa after laser treatment, so improved wear resistance should not be interpreted as improvement in every mechanical property.",
-      "hashtags": [
-        "#LaserPostTreatment",
-        "#DetonationSpraying",
-        "#FlameSpraying",
-        "#WearResistance",
-        "#SurfaceEngineering"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-14-openalex-effect_of_laser_post_treatment_on_the_microstructure_mechanical_and_tribological_propertie",
-      "paper_title": "Effect of Laser Post-Treatment on the Microstructure, Mechanical and Tribological Properties of Detonation- and Flame-Sprayed Ni–Cr–Fe–Si–B–C Coatings",
-      "paper_date": "2026-11-14",
-      "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:29",
-      "generator": "openai"
-    },
-    "translation": {
-      "zh-Hans": {
-        "title": "激光后处理对爆炸喷涂和火焰喷涂Ni–Cr–Fe–Si–B–C涂层微观组织、力学性能及摩擦学性能的影响",
-        "abstract": "本研究考察了激光后处理对采用爆炸喷涂（DS）和气体火焰喷涂（GFS）在AISI 321不锈钢基体上制备的自熔性Ni–Cr–Fe–Si–B–C涂层的微观组织、相组成、力学性能及摩擦学性能的影响。采用扫描电子显微镜、能量色散X射线光谱、X射线衍射、仪器化压入测试和球盘式摩擦学测试，对激光处理（LT）前后的涂层进行了表征。沉积态涂层具有致密的组织和较低的孔隙率，其中DS涂层和GFS涂层的孔隙率分别为0.306 ± 0.014%和0.433 ± 0.011%。物相分析表明，涂层具有多相结构，主要由γ-(Ni,Fe)基体以及起强化作用的Cr7C3碳化物、CrB和Ni3B硼化物及Ni31Si12硅化物组成。激光处理后，主要晶相得以保留；但观察到衍射峰的相对强度发生变化，表明快速熔化及随后凝固过程中可能发生了微观组织变化。涂层对激光处理的力学响应取决于其沉积方法。对于DS涂层，维氏硬度从1049.1 ± 43.4 HV增至1206.1 ± 63.1 HV，弹性模量从233.6 ± 6.2 GPa增至258.4 ± 5.3 GPa。对于GFS涂层，硬度从1096.2 ± 58.8 HV增至1121.3 ± 49.1 HV，而弹性模量从228.0 ± 5.9 GPa降至187.0 ± 8.8 GPa。激光处理还提高了两类涂层的耐磨性。DS涂层的磨损率从1.939 × 10−4 mm3/(N × m)降至1.465 × 10−4 mm3/(N × m)，GFS涂层的磨损率则从2.419 × 10−4 mm3/(N × m)降至1.476 × 10−4 mm3/(N × m)，降幅分别约为24%和39%。在干滑动条件下，DS涂层的摩擦系数在激光处理后基本保持不变，仅从0.627略降至0.620，而GFS涂层的摩擦系数从0.623降至0.582。这些结果表明，激光后处理能够改善自熔性Ni–Cr–Fe–Si–B–C涂层的力学性能和摩擦学性能，而改善的幅度及具体表现取决于相应喷涂方法所形成的初始微观组织。",
-        "infographic": {
-          "key_insight": "激光后处理使爆炸喷涂和气体火焰喷涂Ni–Cr–Fe–Si–B–C涂层的磨损率分别降低约24%和39%，其力学性能变化则取决于沉积方法。",
-          "engineering_relevance": "激光后处理为提高AISI 321不锈钢上涂层的耐磨性提供了一种途径，但应根据刚度要求选择沉积方法。",
-          "method": [
-            "采用爆炸喷涂和气体火焰喷涂制备涂层，随后进行激光后处理。",
-            "采用SEM、EDS和X射线衍射对比微观组织和物相。",
-            "采用压入测试和球盘试验测量硬度、弹性模量及干滑动行为。"
-          ],
-          "evidence_signal": "处理后，DS涂层的硬度从1049.1 HV增至1206.1 HV；DS涂层的磨损率从1.939 × 10⁻⁴ mm³/(N·m)降至1.465 × 10⁻⁴ mm³/(N·m)，GFS涂层的磨损率从2.419 × 10⁻⁴ mm³/(N·m)降至1.476 × 10⁻⁴ mm³/(N·m)。",
-          "watch_item": "激光处理后，GFS涂层的弹性模量从228.0 GPa降至187.0 GPa，因此不应将耐磨性的提高解读为所有力学性能均得到改善。"
+          "evidence_signal": "基于27个实验样本和留一交叉验证，所报告的R²从决策树的0.905提高至梯度提升模型的0.966，并在调参后达到0.978。",
+          "watch_item": "由于数据集较小，且未报告独立验证，在将预测的工艺窗口应用于所研究条件之外的情形前，需要进行实验确认。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -1125,21 +947,21 @@
     "open_access": true,
     "score": 38,
     "infographic": {
-      "key_insight": "A vision-guided automatic centering system aligns hollow-sphere weld seams with the welding gun within 55 seconds while reducing alignment error.",
-      "engineering_relevance": "Retrofitting semi-automatic welding equipment with controlled rotation and camera feedback could improve alignment consistency and support fully automated hollow-sphere welding.",
+      "key_insight": "A vision-guided automatic centering system aligns hollow-sphere weld seams with the welding gun within 55 seconds while improving alignment accuracy.",
+      "engineering_relevance": "Retrofitting semi-automatic welding equipment with controlled rotation and camera feedback could reduce manual alignment variability and support welding automation.",
       "method": [
-        "Add a rotational mechanism with drive and control systems to orient the weld seam plane.",
-        "Use front-view images, Hough circle detection, masking, and least-squares fitting for coarse alignment.",
-        "Process line-laser images with filtering, threshold truncation, cropping, thinning, and convolution for precise seam localization."
+        "Add a rotational mechanism with drive and control systems to adjust the weld seam plane.",
+        "Use front-view imaging, Hough circle detection, masking, and least-squares fitting for coarse alignment.",
+        "Process line-laser images with filtering, thresholding, cropping, thinning, and convolution for precise seam localization."
       ],
-      "evidence_signal": "Experiments report 68.1% better maximum-deviation accuracy than manual alignment and 12% better average-deviation accuracy than machine-learning recognition; a reported 275% adjustment-time improvement on Raspberry Pi requires clarification of the metric.",
-      "watch_item": "The abstract does not specify sample size, absolute alignment errors, or robustness across surface conditions and lighting.",
+      "evidence_signal": "Experiments report a 68.1% improvement in maximum-deviation accuracy versus manual alignment, a 12% improvement in average-deviation accuracy versus machine-learning recognition, and a reported 275% adjustment-time improvement on Raspberry Pi.",
+      "watch_item": "The abstract does not specify test-set size, absolute seam deviations, or how the reported 275% time improvement is calculated.",
       "hashtags": [
-        "#AutomatedWelding",
+        "#WeldingAutomation",
         "#MachineVision",
-        "#SeamTracking",
+        "#SeamAlignment",
         "#EdgeComputing",
-        "#ProcessOptimization"
+        "#ManufacturingEngineering"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1147,108 +969,23 @@
       "paper_title": "Automatic Centering System and Algorithm Design for Hollow Welding Ball Seam Welding",
       "paper_date": "2026-11-01",
       "paper_category": "AI Process Optimization",
-      "generated_at": "2026-12-12T04:01:30",
+      "generated_at": "2026-12-13T02:39:19",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "空心焊接球焊缝焊接自动对中系统与算法设计",
-        "abstract": "[目的]针对空心球半自动焊接系统中手动将焊缝中心平面对准焊枪时存在误差大、精度不一致的问题，提出并实现了一种用于空心球焊接的新型自动对中结构与控制方法，为全自动焊接工艺奠定基础。[方法]在现有半自动焊接系统中增设旋转运动机构及相应的驱动与控制系统，实现对焊缝中心平面的精确旋转控制。对正视相机图像应用霍夫圆检测、掩膜处理和最小二乘拟合等一系列图像处理技术，完成空心球焊缝中心提取与位置粗调。对线激光相机图像进行灰度转换、高斯模糊和阈值截断，以消除图像干扰。去除干扰后，通过图像裁剪、细化和卷积精确定位焊缝中心坐标，实现精确调整。[结果]实验结果表明，该方法能够在55 s内自动将焊缝中心平面对准焊枪。与手动调整相比，焊缝最大偏差精度提高了68.1%。与基于机器学习的图像识别算法相比，所提方法的焊缝平均偏差精度提高了12%。值得注意的是，在Raspberry Pi等边缘计算设备上，所提方法在调整时间方面提升了275%。这些结果表明，所提方法显著提高了空心球焊接的生产效率，相较于现有技术具有明显优势。",
+        "title": "空心焊接球焊缝焊接自动对中系统及算法设计",
+        "abstract": "［目的］针对空心球半自动焊接系统中人工将焊缝中心平面对准焊枪时存在误差较大、精度不稳定的问题，提出并实现了一种用于空心球焊接的新型自动对中结构及控制方法，为实现全自动焊接工艺奠定基础。［方法］在现有半自动焊接系统中增设旋转运动机构及相应的驱动与控制系统，实现对焊缝中心平面旋转运动的精确控制。对正视相机图像采用霍夫圆检测、掩膜处理和最小二乘拟合等一系列图像处理技术，提取空心球焊缝中心并完成位置粗调。为消除图像干扰，对线激光相机图像进行灰度转换、高斯模糊和阈值截断处理。去除干扰后，通过图像裁剪、细化和卷积精确定位焊缝中心坐标，实现精确调整。［结果］实验结果表明，该方法可在55 s内自动将焊缝中心平面对准焊枪。与人工调整相比，焊缝最大偏差精度提高了68.1%。与基于机器学习的图像识别算法相比，所提方法的焊缝平均偏差精度提高了12%。值得注意的是，在Raspberry Pi等边缘计算设备上，所提方法在调整时间方面实现了275%的改善。这些结果表明，所提方法显著提升了空心球焊接的生产效率，相较于现有技术具有显著优势。",
         "infographic": {
-          "key_insight": "视觉引导的自动对中系统可在55秒内将空心球焊缝对准焊枪，同时减小对中误差。",
-          "engineering_relevance": "通过为半自动焊接设备加装受控旋转机构和相机反馈系统，有望提高对中一致性，并为空心球全自动焊接提供支持。",
+          "key_insight": "视觉引导的自动对中系统可在55秒内将空心球焊缝对准焊枪，同时提高对中精度。",
+          "engineering_relevance": "通过为半自动焊接设备加装可控旋转机构和相机反馈系统，有望减少人工对中的波动性，并支持焊接自动化。",
           "method": [
-            "增设旋转机构及驱动与控制系统，以调整焊缝平面的朝向。",
-            "利用正视图像、霍夫圆检测、掩膜处理和最小二乘拟合进行粗对中。",
-            "通过滤波、阈值截断、裁剪、细化和卷积处理线激光图像，实现焊缝精确定位。"
+            "增设旋转机构及驱动与控制系统，以调整焊缝平面。",
+            "利用正视成像、霍夫圆检测、掩膜处理和最小二乘拟合进行粗对中。",
+            "通过滤波、阈值处理、裁剪、细化和卷积处理线激光图像，实现焊缝的精确定位。"
           ],
-          "evidence_signal": "实验报告称，相较于手动对中，最大偏差精度提高了68.1%；相较于机器学习识别，平均偏差精度提高了12%；在Raspberry Pi上报告的调整时间提升275%这一结果，其指标含义仍需澄清。",
-          "watch_item": "摘要未说明样本量、绝对对中误差，以及在不同表面条件和光照条件下的鲁棒性。"
-        },
-        "model": "gpt-6.1-sol",
-        "service_tier": "ultrafast"
-      },
-      "generator": "openai",
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast"
-    }
-  },
-  {
-    "id": "2026-10-27-openalex-investigation_of_the_effect_of_hvof_spray_parameters_on_the_quality_properties_of_cr3c2_20",
-    "doi": "10.14429/dsj.21852",
-    "date": "2026-10-27",
-    "title": "Investigation of the Effect of HVOF Spray Parameters on the Quality Properties of Cr3C2-20(Ni20Cr) Coating on Ti6Al4V Substrate",
-    "authors": "Hariharan Venkataraman, Vishal Uttamrao Bagade, V.M. Biju",
-    "abstract": "Systematic optimization of high-velocity oxy-fuel (HVOF) spray parameters, such as spray distance, powder feed rate, and fuel gas flow rates, requires numerous experiments to determine the conditions that maximize coating quality. In this study, full factorial design (FFD), a more robust and efficient methodology than the traditional one-factor-at-a-time (OFAT) methodology, was employed to investigate the influence of HVOF spray parameters of Cr₃C₂-20(Ni20Cr) coating deposited onto a Ti6Al4V substrate. The design of experiments (DOE) approach using an FFD with 24 experimental runs was employed to evaluate all input factors at two levels. The coating response properties were measured for each experimental run. Analysis of variance (ANOVA) was used to quantify the contribution of each spray parameter to the output responses. The effect of the interaction between spray parameters, such as spray distance, powder feed rate, and fuel gas flow rates, on the coating properties for this substrate-coating combination has scarcely been reported. Hence, a Pareto chart was also utilized to analyze the interaction effects of the spray parameters on coating properties. Finally, acceptable quality attributes such as hardness, porosity, and oxides were established with the spraying parameters, namely, standoff distance, powder feed rate, hydrogen flow rate, and oxygen flow rate, respectively, at the values of 150 mm, 25 g/min, 475 NLPM, and 205 NLPM.",
-    "category": "Thermal Spray Coatings",
-    "source": "OpenAlex",
-    "venue": "Defence Science Journal",
-    "published": "2026-10-27T00:00:00+00:00",
-    "updated": "",
-    "primary_category": "journal-article",
-    "categories": [
-      "journal-article"
-    ],
-    "links": [
-      {
-        "title": "OpenAlex",
-        "url": "https://openalex.org/W7225391609"
-      },
-      {
-        "title": "DOI",
-        "url": "https://doi.org/10.14429/dsj.21852"
-      },
-      {
-        "title": "Publisher",
-        "url": "https://doi.org/10.14429/dsj.21852"
-      },
-      {
-        "title": "Open access PDF",
-        "url": "https://publicationsdrdo.in/index.php/dsj/article/download/21852/8938"
-      }
-    ],
-    "open_access": true,
-    "score": 38,
-    "infographic": {
-      "key_insight": "Factorial analysis identified HVOF settings associated with acceptable hardness, porosity, and oxide attributes for Cr₃C₂-20(Ni20Cr) coatings on Ti6Al4V.",
-      "engineering_relevance": "The reported settings provide a starting point for coating-process development: 150 mm standoff, 25 g/min powder feed, 475 NLPM hydrogen, and 205 NLPM oxygen.",
-      "method": [
-        "Use a two-level full factorial design reported as 24 experimental runs.",
-        "Measure coating quality and quantify spray-parameter contributions using ANOVA.",
-        "Assess parameter interaction effects using Pareto charts."
-      ],
-      "evidence_signal": "Coating responses were measured for each run, but the abstract provides no numerical quality results, uncertainty estimates, or validation data.",
-      "watch_item": "Confirm the factorial run structure and validate the reported settings on the intended equipment before production use.",
-      "hashtags": [
-        "#HVOF",
-        "#ThermalSpray",
-        "#CoatingOptimization",
-        "#DesignOfExperiments",
-        "#Ti6Al4V"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-10-27-openalex-investigation_of_the_effect_of_hvof_spray_parameters_on_the_quality_properties_of_cr3c2_20",
-      "paper_title": "Investigation of the Effect of HVOF Spray Parameters on the Quality Properties of Cr3C2-20(Ni20Cr) Coating on Ti6Al4V Substrate",
-      "paper_date": "2026-10-27",
-      "paper_category": "Thermal Spray Coatings",
-      "generated_at": "2026-12-12T04:01:32",
-      "generator": "openai"
-    },
-    "translation": {
-      "zh-Hans": {
-        "title": "HVOF喷涂参数对Ti6Al4V基体上Cr3C2-20(Ni20Cr)涂层质量特性的影响研究",
-        "abstract": "对喷涂距离、送粉速率和燃气流量等高速氧燃料（HVOF）喷涂参数进行系统优化，需要开展大量实验，以确定使涂层质量达到最优的条件。本研究采用比传统单因素逐次变化（OFAT）方法更稳健、更高效的全因子设计（FFD），考察HVOF喷涂参数对沉积于Ti6Al4V基体上的Cr₃C₂-20(Ni20Cr)涂层的影响。采用包含24次实验的两水平FFD实验设计（DOE）方法，对所有输入因素进行评估。每次实验均测量涂层的响应特性。采用方差分析（ANOVA）量化各喷涂参数对输出响应的贡献。对于这一基体与涂层组合，喷涂距离、送粉速率和燃气流量等喷涂参数之间的交互作用对涂层性能的影响鲜有报道。因此，还利用帕累托图分析喷涂参数对涂层性能的交互作用效应。最终，当喷涂距离、送粉速率、氢气流量和氧气流量分别为150 mm、25 g/min、475 NLPM和205 NLPM时，获得了硬度、孔隙率和氧化物等方面可接受的质量特性。",
-        "infographic": {
-          "key_insight": "因子分析确定了与Ti6Al4V基体上Cr₃C₂-20(Ni20Cr)涂层可接受的硬度、孔隙率和氧化物特性相关的HVOF工艺参数。",
-          "engineering_relevance": "所报告的参数可作为涂层工艺开发的起点：喷涂距离150 mm、送粉速率25 g/min、氢气流量475 NLPM、氧气流量205 NLPM。",
-          "method": [
-            "采用两水平全因子设计，报告的实验次数为24次。",
-            "测量涂层质量，并使用ANOVA量化喷涂参数的贡献。",
-            "使用帕累托图评估参数间的交互作用效应。"
-          ],
-          "evidence_signal": "每次实验均测量了涂层响应，但摘要未提供质量结果的具体数值、不确定性估计或验证数据。",
-          "watch_item": "在投入生产使用前，应确认全因子实验的运行安排，并在拟使用的设备上验证所报告的参数。"
+          "evidence_signal": "实验报告显示，与人工对中相比，最大偏差精度提高了68.1%；与机器学习识别相比，平均偏差精度提高了12%；在Raspberry Pi上，报告的调整时间改善幅度为275%。",
+          "watch_item": "摘要未说明测试集规模、焊缝偏差的绝对值，也未说明所报告的275%时间改善幅度的计算方式。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -1295,15 +1032,15 @@
     "open_access": true,
     "score": 23,
     "infographic": {
-      "key_insight": "Fiber interlayers alter explosive-welded aluminum/steel interfaces and improve penetration resistance through fiber deformation, fracture, and stress-wave regulation.",
-      "engineering_relevance": "Fiber-reinforced LY12/304L laminates offer a route to lighter protective structures, but reinforcement benefits must be balanced against welding-induced interface defects.",
+      "key_insight": "Fiber interlayers reshape the explosive-welded LY12 aluminum/304L steel interface and improve penetration resistance through fiber deformation, fracture, and stress-wave regulation.",
+      "engineering_relevance": "Fiber-reinforced aluminum–steel laminates offer a route to lightweight protective structures with improved ballistic performance.",
       "method": [
-        "Fabricate fiber-reinforced LY12 aluminum/304L steel laminates by explosive welding.",
+        "Fabricate fiber-reinforced LY12/304L laminates by explosive welding.",
         "Characterize welded interfaces and impact damage using optical and scanning electron microscopy.",
         "Model welding with S-ALE and penetration with Lagrangian finite elements."
       ],
-      "evidence_signal": "The abstract reports an 11.53% increase in ballistic limit velocity and a 9.9%–49.5% reduction in projectile residual velocity.",
-      "watch_item": "Fiber blockage creates local vortices and severe material stirring that can initiate interface defects; the abstract does not specify the impact conditions governing the reported gains.",
+      "evidence_signal": "The abstract reports an 11.53% increase in ballistic limit velocity and a 9.9%–49.5% reduction in projectile residual velocity with fiber reinforcement.",
+      "watch_item": "Fiber blockage generates local vortices and intense material stirring that can initiate interfacial defects, making weld-interface quality a key implementation concern.",
       "hashtags": [
         "#ExplosiveWelding",
         "#AluminumSteelComposites",
@@ -1317,23 +1054,23 @@
       "paper_title": "Interface formation and anti-penetration mechanism of fiber-reinforced aluminum-steel composites prepared by explosive welding",
       "paper_date": "2026-11-26",
       "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:34",
+      "generated_at": "2026-12-13T02:39:20",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "爆炸焊接制备纤维增强铝/钢复合材料的界面形成与抗侵彻机制",
-        "abstract": "铝/钢层状复合材料兼具高比强度和良好的耐腐蚀性，是轻量化防护结构的潜在材料；然而，爆炸焊接过程中纤维夹层引起的界面演化及其对抗侵彻性能的影响仍不明确。本研究采用爆炸焊接制备纤维增强LY12/304L复合材料，并通过实验和数值模拟研究其界面形成与弹道响应。采用光学显微镜和扫描电子显微镜表征焊接界面及冲击后损伤，同时采用S-ALE方法和拉格朗日有限元模型分别再现焊接与侵彻过程。结果表明，纤维增强改变了碰撞模式，形成了更加不规则的波状界面。纤维阻挡区附近形成旋转涡流，该区域剧烈的局部材料搅动促进了界面缺陷的萌生，最大速度约为2600 m/s。在弹道载荷作用下，纤维通过弯曲、拉伸和断裂增强能量耗散，同时调控应力波传播并降低局部应力集中。因此，弹道极限速度提高了11.53%，弹丸剩余速度降低了9.9%–49.5%。",
+        "title": "爆炸焊接制备纤维增强铝钢复合材料的界面形成与抗侵彻机制",
+        "abstract": "铝/钢层状复合材料兼具高比强度和良好的耐腐蚀性，是轻量化防护结构的潜在候选材料；然而，爆炸焊接过程中纤维夹层引起的界面演化及其对抗侵彻性能的影响仍不明确。本研究采用爆炸焊接制备了纤维增强LY12/304L复合材料，并通过实验和数值模拟研究了其界面形成与弹道响应。采用光学显微镜和扫描电子显微镜表征焊接界面及冲击后损伤，同时采用S-ALE方法和拉格朗日有限元模型分别复现焊接与侵彻过程。结果表明，纤维增强改变了碰撞模式，形成了更不规则的波状界面。纤维阻挡区附近形成旋转涡流，局部材料发生剧烈搅动，最大速度约为2600 m/s，促进了界面缺陷的萌生。在弹道载荷作用下，纤维通过弯曲、拉伸和断裂增强能量耗散，同时调控应力波传播并降低局部应力集中。因此，弹道极限速度提高了11.53%，弹丸剩余速度降低了9.9%–49.5%。",
         "infographic": {
-          "key_insight": "纤维夹层改变了爆炸焊接铝/钢界面，并通过纤维变形、断裂和应力波调控提高抗侵彻性能。",
-          "engineering_relevance": "纤维增强LY12/304L层状复合材料为实现更轻量化的防护结构提供了一条途径，但需要在增强收益与焊接引起的界面缺陷之间进行权衡。",
+          "key_insight": "纤维夹层改变了爆炸焊接LY12铝/304L钢的界面形貌，并通过纤维变形、断裂及应力波调控提高抗侵彻性能。",
+          "engineering_relevance": "纤维增强铝钢层合材料为开发具有更高抗弹性能的轻量化防护结构提供了一条途径。",
           "method": [
-            "采用爆炸焊接制备纤维增强LY12铝/304L钢层状复合材料。",
+            "采用爆炸焊接制备纤维增强LY12/304L层合材料。",
             "采用光学显微镜和扫描电子显微镜表征焊接界面及冲击损伤。",
             "采用S-ALE方法模拟焊接过程，采用拉格朗日有限元方法模拟侵彻过程。"
           ],
-          "evidence_signal": "摘要报告，弹道极限速度提高了11.53%，弹丸剩余速度降低了9.9%–49.5%。",
-          "watch_item": "纤维阻挡会产生局部涡流和剧烈的材料搅动，可能引发界面缺陷；摘要未说明所报告性能提升对应的冲击条件。"
+          "evidence_signal": "摘要报告，纤维增强使弹道极限速度提高了11.53%，弹丸剩余速度降低了9.9%–49.5%。",
+          "watch_item": "纤维阻挡会产生局部涡流和剧烈的材料搅动，可能诱发界面缺陷，因此焊接界面质量是工程应用中的关键关注点。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -1381,14 +1118,14 @@
     "score": 22,
     "infographic": {
       "key_insight": "Pulsating detonation jets produced coating-surface heat fluxes at least twice those of conventional jets while also hardening the forming porous coatings.",
-      "engineering_relevance": "Detonation spraying could enable metallic surfaces with porous coatings that tolerate higher thermal loads and remain controllable near limiting operating conditions.",
+      "engineering_relevance": "Detonation spraying offers a route to capillary-porous coatings on metallic surfaces with higher critical thermal loads and controllable limiting regimes.",
       "method": [
-        "Evaluated 26 combustion chambers and nozzles and selected a spraying device.",
-        "Developed powder-and-thermite feeding for deposition at oxidizer excess coefficient α < 1.",
+        "Evaluated 26 combustion chambers and nozzles to select a spraying device.",
+        "Developed powder-and-thermite feeding with oxidizer excess coefficient α < 1 and fuel afterburning at the coating surface.",
         "Modeled detonation-wave interaction with the coating and determined coating temperature."
       ],
-      "evidence_signal": "The abstract reports approximately 200 Hz surface-pressure oscillations, seven-zone spinning detonation, and thermotechnical advantages over conventional systems.",
-      "watch_item": "The abstract does not quantify coating durability or define a reproducible operating window for managing high heat flux and pressure pulsations.",
+      "evidence_signal": "The abstract reports approximately 200 Hz surface-pressure oscillations, seven-zone spinning detonation, and thermotechnical evaluation favoring porous surfaces over conventional systems.",
+      "watch_item": "The abstract does not specify coating compositions, absolute temperature limits, or long-term durability under repeated thermal and pressure loading.",
       "hashtags": [
         "#DetonationSpraying",
         "#PorousCoatings",
@@ -1402,108 +1139,23 @@
       "paper_title": "INVESTIGATION OF THERMAL PROCESSES DURING DETONATION SPRAYING OF CAPILLARYPOROUS COATINGS",
       "paper_date": "2026-11-20",
       "paper_category": "Detonation Spray Process",
-      "generated_at": "2026-12-12T04:01:36",
+      "generated_at": "2026-12-13T02:39:22",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
         "title": "毛细多孔涂层爆轰喷涂过程中的热过程研究",
-        "abstract": "研究了天然材料多孔涂层的热负荷与其性能之间的关系。从所考察的26种燃烧室和喷嘴中选定了一种装置，并开发了用于金属表面喷涂的粉末与铝热剂供料方案。涂层沉积时的氧化剂过量系数为α < 1，从燃烧室和喷嘴喷出的超声速脉动高温爆轰射流使燃料在涂层表面发生后燃。涂层表面的热流密度至少为常规射流的两倍。爆轰现象同时在涂层形成过程中起到硬化作用。观察到了由七个区域组成的旋转爆轰结构；横向速度倾角接近45°，速度大小接近爆轰速度。涂层表面的压力振荡频率约为200 Hz。多孔表面表现出更高的临界负荷，并且在极限工况下具有良好的可控性。热工评价证实了其相对于常规系统的优势。建立了爆轰波与涂层相互作用的模型，并确定了涂层温度。",
+        "abstract": "研究了天然材料多孔涂层的热负荷与其性能之间的关系。从所研究的26种燃烧室和喷嘴中选定了一种装置，并开发了用于金属表面喷涂的粉末与铝热剂供给方案。涂层在氧化剂过量系数α < 1的条件下沉积，由燃烧室和喷嘴喷出的超声速脉动高温爆轰射流使燃料在涂层表面发生补燃。涂层表面的热流密度至少为常规射流所产生热流密度的两倍。爆轰现象同时起到涂层形成过程中的强化作用。观察到了由七个区域组成的结构性旋转爆轰；横向速度倾角接近45°，速度大小接近爆轰速度。涂层表面的压力振荡频率约为200 Hz。多孔表面表现出更高的临界负荷，且在极限工况下具有良好的可控性。热工评价证实了其相对于常规系统的优势。建立了爆轰波与涂层相互作用的模型，并确定了涂层温度。",
         "infographic": {
-          "key_insight": "脉动爆轰射流产生的涂层表面热流密度至少为常规射流的两倍，同时还能使正在形成的多孔涂层硬化。",
-          "engineering_relevance": "爆轰喷涂有望在金属表面形成能够承受更高热负荷、且在接近极限运行条件时仍保持可控的多孔涂层。",
+          "key_insight": "脉动爆轰射流在涂层表面产生的热流密度至少为常规射流的两倍，同时还能强化正在形成的多孔涂层。",
+          "engineering_relevance": "爆轰喷涂为在金属表面制备毛细多孔涂层提供了一种途径，这类涂层具有更高的临界热负荷，且极限工况可控。",
           "method": [
-            "评估了26种燃烧室和喷嘴，并选定了一种喷涂装置。",
-            "开发了用于在氧化剂过量系数α < 1条件下进行沉积的粉末与铝热剂供料方案。",
-            "对爆轰波与涂层的相互作用进行了建模，并确定了涂层温度。"
+            "评估了26种燃烧室和喷嘴，以选择喷涂装置。",
+            "开发了粉末与铝热剂供给方案，采用氧化剂过量系数α < 1的条件，并使燃料在涂层表面补燃。",
+            "对爆轰波与涂层的相互作用进行建模，并确定涂层温度。"
           ],
-          "evidence_signal": "摘要报告了约200 Hz的表面压力振荡、七区旋转爆轰结构，以及相对于常规系统的热工优势。",
-          "watch_item": "摘要未量化涂层的耐久性，也未界定可重复实现的运行窗口，以控制高热流密度和压力脉动。"
-        },
-        "model": "gpt-6.1-sol",
-        "service_tier": "ultrafast"
-      },
-      "generator": "openai",
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast"
-    }
-  },
-  {
-    "id": "2026-11-17-openalex-influence_of_fe_ion_induced_displacement_damage_on_deuterium_retention_and_plasma_induced",
-    "doi": "10.1016/j.nme.2026.102263",
-    "date": "2026-11-17",
-    "title": "Influence of Fe-Ion-induced displacement damage on deuterium retention and plasma-induced surface degradation of detonation-sprayed tungsten coating",
-    "authors": "Hamna Rasheed, Xingli Wang, Yi-Ming Lyu, Zifeng Deng, Zhilu Liu, Jieyao He",
-    "abstract": "Tungsten-based materials are considered leading candidates for plasma-facing components in future fusion reactors, where irradiation-induced defects can significantly affect hydrogen isotope retention and surface stability. In this work, the influence of 3.5 MeV Fe-ion pre-damage on deuterium (D) plasma-induced surface modification and D retention was investigated in detonation-sprayed tungsten (DS-W) coatings. The effects of exposure temperature (500, 650, and 800 K) and D fluence (1 × 10 24 , 5 × 10 24 , 1 × 10 25 D/m 2 ) were systematically investigated for DS-W. A comparative assessment of atmospheric plasma-sprayed tungsten (APS-W) and pure tungsten (PW) was also conducted at 500 K and a D fluence of 1 × 10 25 D/m 2 . The samples were pre-irradiated with 3.5 MeV Fe-ions to a maximum damage level of approximately 0.9 dpa and subsequently exposed to 40 eV/D plasma. The results showed that Fe-ion pre-damage enhanced D retention in DS-W by introducing additional irradiation-induced trapping sites. Surface degradation in DS-W increased with increasing D fluence but decreased with increasing exposure temperature, owing to enhanced D diffusion and thermal release. Correspondingly, D retention decreased progressively from 500 to 800 K, while Fe-ion pre-damaged samples consistently retained more D than un-damaged samples. At 500 K, APS-W exhibited the most severe surface degradation and the highest D retention, followed by DS-W, whereas PW exhibited slightly lower D retention and better resistance to plasma-induced surface damage. These results demonstrated that both irradiation-induced defects and intrinsic microstructural characteristics played key roles in governing D trapping and retention in tungsten-based plasma-facing materials.",
-    "category": "Detonation Spray Process",
-    "source": "OpenAlex",
-    "venue": "Nuclear Materials and Energy",
-    "published": "2026-11-17T00:00:00+00:00",
-    "updated": "",
-    "primary_category": "journal-article",
-    "categories": [
-      "journal-article"
-    ],
-    "links": [
-      {
-        "title": "OpenAlex",
-        "url": "https://openalex.org/W7235211765"
-      },
-      {
-        "title": "DOI",
-        "url": "https://doi.org/10.1016/j.nme.2026.102263"
-      },
-      {
-        "title": "Publisher",
-        "url": "https://doi.org/10.1016/j.nme.2026.102263"
-      },
-      {
-        "title": "Open access copy",
-        "url": "https://doi.org/10.1016/j.nme.2026.102263"
-      }
-    ],
-    "open_access": true,
-    "score": 16,
-    "infographic": {
-      "key_insight": "Fe-ion pre-damage increased deuterium retention in detonation-sprayed tungsten, while higher plasma exposure temperatures reduced retention and surface degradation.",
-      "engineering_relevance": "Fusion plasma-facing coating design must account for both irradiation-induced trapping sites and intrinsic microstructure to limit fuel retention and surface damage.",
-      "method": [
-        "Pre-irradiated tungsten with 3.5 MeV Fe ions to a maximum damage level of approximately 0.9 dpa.",
-        "Exposed detonation-sprayed tungsten to 40 eV/D plasma at 500–800 K and fluences of 1 × 10²⁴–1 × 10²⁵ D/m².",
-        "Compared detonation-sprayed, atmospheric plasma-sprayed, and pure tungsten at 500 K and 1 × 10²⁵ D/m²."
-      ],
-      "evidence_signal": "Pre-damaged coatings consistently retained more deuterium; at the shared comparison condition, atmospheric plasma-sprayed tungsten showed the highest retention and worst surface degradation, followed by detonation-sprayed tungsten and pure tungsten.",
-      "watch_item": "Fe-ion pre-damage is a surrogate for irradiation damage, so these results alone do not establish coating performance under fusion-neutron exposure.",
-      "hashtags": [
-        "#DetonationSpray",
-        "#TungstenCoatings",
-        "#DeuteriumRetention",
-        "#IrradiationDamage",
-        "#FusionMaterials"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-17-openalex-influence_of_fe_ion_induced_displacement_damage_on_deuterium_retention_and_plasma_induced",
-      "paper_title": "Influence of Fe-Ion-induced displacement damage on deuterium retention and plasma-induced surface degradation of detonation-sprayed tungsten coating",
-      "paper_date": "2026-11-17",
-      "paper_category": "Detonation Spray Process",
-      "generated_at": "2026-12-12T04:01:38",
-      "generator": "openai"
-    },
-    "translation": {
-      "zh-Hans": {
-        "title": "Fe离子诱导的位移损伤对爆炸喷涂钨涂层氘滞留及等离子体诱导表面退化的影响",
-        "abstract": "钨基材料被认为是未来聚变反应堆面向等离子体部件的主要候选材料，其中辐照诱导缺陷会显著影响氢同位素滞留和表面稳定性。本研究考察了3.5 MeV Fe离子预损伤对爆炸喷涂钨（DS-W）涂层中氘（D）等离子体诱导的表面改性及D滞留的影响。针对DS-W，系统研究了暴露温度（500、650和800 K）及D注量（1 × 10²⁴、5 × 10²⁴、1 × 10²⁵ D/m²）的影响。此外，在500 K和1 × 10²⁵ D/m²的D注量下，对大气等离子喷涂钨（APS-W）和纯钨（PW）进行了对比评估。样品先经3.5 MeV Fe离子预辐照，最大损伤水平约为0.9 dpa，随后暴露于40 eV/D的等离子体。结果表明，Fe离子预损伤通过引入额外的辐照诱导俘获位点，提高了DS-W中的D滞留。DS-W的表面退化随D注量增加而加剧，但随暴露温度升高而减轻，这是由于D扩散和热释放增强。相应地，D滞留量从500 K到800 K逐渐降低，而Fe离子预损伤样品的D滞留量始终高于未损伤样品。在500 K下，APS-W的表面退化最严重，D滞留量最高，其次为DS-W，而PW的D滞留量略低，且对等离子体诱导表面损伤的抵抗能力更强。这些结果表明，辐照诱导缺陷和固有微观结构特征在控制钨基面向等离子体材料中的D俘获与滞留方面均发挥关键作用。",
-        "infographic": {
-          "key_insight": "Fe离子预损伤增加了爆炸喷涂钨中的氘滞留，而较高的等离子体暴露温度降低了滞留量并减轻了表面退化。",
-          "engineering_relevance": "聚变装置面向等离子体涂层的设计必须同时考虑辐照诱导俘获位点和固有微观结构，以限制燃料滞留和表面损伤。",
-          "method": [
-            "使用3.5 MeV Fe离子对钨进行预辐照，使最大损伤水平达到约0.9 dpa。",
-            "在500–800 K下，将爆炸喷涂钨暴露于40 eV/D的等离子体，注量为1 × 10²⁴–1 × 10²⁵ D/m²。",
-            "在500 K和1 × 10²⁵ D/m²条件下，对爆炸喷涂钨、大气等离子喷涂钨和纯钨进行比较。"
-          ],
-          "evidence_signal": "预损伤涂层的氘滞留量始终更高；在相同的对比条件下，大气等离子喷涂钨的滞留量最高、表面退化最严重，其次为爆炸喷涂钨，纯钨最低。",
-          "watch_item": "Fe离子预损伤用于模拟辐照损伤，因此仅凭这些结果尚不能确定涂层在聚变中子辐照下的性能。"
+          "evidence_signal": "摘要报告了约200 Hz的表面压力振荡、七区旋转爆轰，以及表明多孔表面优于常规系统的热工评价结果。",
+          "watch_item": "摘要未说明涂层成分、绝对温度极限，或在反复热负荷和压力负荷作用下的长期耐久性。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -1550,15 +1202,15 @@
     "open_access": true,
     "score": 16,
     "infographic": {
-      "key_insight": "A detonation-sprayed FeNiCoMoW coating increased AISI 321 stainless steel indentation hardness from 2.3 to 8.65 GPa while reducing the retained-depth fraction, indicating greater depth recovery during unloading.",
-      "engineering_relevance": "The coating offers a harder surface, while depth-based indentation descriptors help distinguish its deformation response from that of untreated steel.",
+      "key_insight": "The detonation-sprayed FeNiCoMoW coating increased indentation hardness and reduced the retained-depth fraction on AISI 321 stainless steel, indicating a greater recovered-depth contribution during unloading.",
+      "engineering_relevance": "The coating offers a route to a harder stainless-steel surface, while depth-based descriptors help distinguish its indentation response from that of the untreated substrate.",
       "method": [
-        "Instrumented Vickers indentation measured maximum and residual depths.",
-        "Calculated Martens hardness HM, residual-depth-based Hpl, and their ratio.",
-        "Optical microscopy assessed morphology; X-ray diffraction identified phases."
+        "Instrumented Vickers indentation measured maximum and residual depths on untreated steel and the coating.",
+        "Depth-based Martens hardness HM, residual-depth quantity Hpl, and Hpl/HM were evaluated.",
+        "Optical microscopy assessed coating morphology; X-ray diffraction identified crystalline phases."
       ],
-      "evidence_signal": "The continuous 145 ± 8 μm coating reduced the retained-depth fraction from 0.906 to 0.788 and increased Hpl/HM from 1.22 to 1.61; indentation hardness rose from 2.3 ± 0.17 to 8.65 ± 1 GPa.",
-      "watch_item": "Indentation results alone do not establish coating adhesion, wear resistance, or service durability, and Hpl should not be equated with conventional contact-depth-based hardness.",
+      "evidence_signal": "The 145 ± 8 µm coating increased indentation hardness from 2.3 ± 0.17 to 8.65 ± 1 GPa, reduced the retained-depth fraction from 0.906 to 0.788, and increased Hpl/HM from 1.22 to 1.61.",
+      "watch_item": "Indentation results alone do not establish coating adhesion, wear resistance, or service durability; Hpl should not be conflated with conventional contact-depth-based hardness.",
       "hashtags": [
         "#DetonationSpray",
         "#FeNiCoMoW",
@@ -1572,23 +1224,23 @@
       "paper_title": "Indentation Evaluation of Elastic–Plastic Response and Surface Modifications in Stainless Steel",
       "paper_date": "2026-11-09",
       "paper_category": "Detonation Spray Process",
-      "generated_at": "2026-12-12T04:01:40",
+      "generated_at": "2026-12-13T02:39:24",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "不锈钢弹塑性响应与表面改性的压痕评价",
-        "abstract": "本研究采用基于深度的压痕响应描述方法，对 AISI 321 不锈钢及爆炸喷涂 FeNiCoMoW 涂层进行评价。根据最大压入深度评估马氏硬度 HM，并利用残余深度计算基于残余深度的量 Hpl。考察了相应硬度比 Hpl/HM 与残余深度分数的关系。对未经处理的 AISI 321 不锈钢和 FeNiCoMoW 涂层进行了仪器化维氏压痕试验。从载荷–位移曲线中获得最大压入深度和残余压入深度。采用光学显微镜观察涂层形貌，并通过 X 射线衍射分析物相组成。FeNiCoMoW 涂层形成了厚度为 145 ± 8 μm 的连续层。与基体相比，涂层使残余深度分数从 0.906 降至 0.788，并使硬度比从 1.22 增至 1.61。压痕硬度由基体的 2.3 ± 0.17 GPa 增至涂层的 8.65 ± 1 GPa。X 射线衍射鉴定出 (Mo,W)2C 碳化物晶相、fcc (Co,Ni,Fe) 固溶体以及 σ 型和 μ 型金属间化合物。所提出的描述参数可简明表征压痕响应，并将残余深度行为与传统的基于接触深度的硬度测量区分开来。对于所研究的涂层，较低的残余深度分数和较高的硬度表明，卸载过程中深度恢复的贡献更大。",
+        "title": "不锈钢弹塑性响应与表面改性的压入评价",
+        "abstract": "本研究采用基于深度的压入响应描述方法，研究了 AISI 321 不锈钢和爆炸喷涂 FeNiCoMoW 涂层。根据最大压入深度评估马氏硬度 HM，并利用保留深度计算基于残余深度的量 Hpl。考察了相应硬度比 Hpl/HM 与保留深度占比之间的关系。对未经处理的 AISI 321 不锈钢和 FeNiCoMoW 涂层进行了仪器化维氏压入试验。从载荷–位移曲线中获取最大压入深度和残余压入深度。采用光学显微镜观察涂层形貌，并通过 X 射线衍射分析物相组成。FeNiCoMoW 涂层形成了厚度为 145 ± 8 μm 的连续层。与基体相比，涂层使保留深度占比从 0.906 降至 0.788，并使硬度比从 1.22 增至 1.61。压入硬度从基体的 2.3 ± 0.17 GPa 增至涂层的 8.65 ± 1 GPa。X 射线衍射鉴定出 (Mo,W)2C 碳化物晶相，以及面心立方（fcc）(Co,Ni,Fe) 固溶体和 σ 型、μ 型金属间化合物。所提出的描述参数可简明地表征压入响应，并将保留深度行为与传统的基于接触深度的硬度测量区分开来。对于所研究的涂层，较低的保留深度占比和较高的硬度表明，卸载过程中恢复深度的贡献更大。",
         "infographic": {
-          "key_insight": "爆炸喷涂 FeNiCoMoW 涂层使 AISI 321 不锈钢的压痕硬度从 2.3 GPa 提高至 8.65 GPa，同时降低了残余深度分数，表明卸载过程中的深度恢复更大。",
-          "engineering_relevance": "该涂层提供了更硬的表面，而基于深度的压痕描述参数有助于区分其变形响应与未经处理钢的变形响应。",
+          "key_insight": "爆炸喷涂 FeNiCoMoW 涂层提高了 AISI 321 不锈钢表面的压入硬度，并降低了保留深度占比，表明卸载过程中恢复深度的贡献更大。",
+          "engineering_relevance": "该涂层为获得更硬的不锈钢表面提供了一种途径，而基于深度的描述参数有助于区分涂层与未经处理基体的压入响应。",
           "method": [
-            "采用仪器化维氏压痕测量最大深度和残余深度。",
-            "计算马氏硬度 HM、基于残余深度的 Hpl 及二者的比值。",
-            "采用光学显微镜评估形貌；通过 X 射线衍射鉴定物相。"
+            "通过仪器化维氏压入试验测量未经处理钢材和涂层的最大深度及残余深度。",
+            "评估基于深度的马氏硬度 HM、残余深度量 Hpl 以及 Hpl/HM。",
+            "采用光学显微镜评估涂层形貌；通过 X 射线衍射鉴定晶相。"
           ],
-          "evidence_signal": "厚度为 145 ± 8 μm 的连续涂层使残余深度分数从 0.906 降至 0.788，使 Hpl/HM 从 1.22 增至 1.61；压痕硬度从 2.3 ± 0.17 GPa 升至 8.65 ± 1 GPa。",
-          "watch_item": "仅凭压痕结果无法确定涂层的附着力、耐磨性或服役耐久性，且不应将 Hpl 等同于传统的基于接触深度的硬度。"
+          "evidence_signal": "厚度为 145 ± 8 µm 的涂层使压入硬度从 2.3 ± 0.17 GPa 增至 8.65 ± 1 GPa，使保留深度占比从 0.906 降至 0.788，并使 Hpl/HM 从 1.22 增至 1.61。",
+          "watch_item": "仅凭压入试验结果无法确定涂层的附着力、耐磨性或服役耐久性；不应将 Hpl 与传统的基于接触深度的硬度混为一谈。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
@@ -1635,21 +1287,21 @@
     "open_access": true,
     "score": 16,
     "infographic": {
-      "key_insight": "Vacuum annealing progressively transforms detonation-sprayed NiCrAl coatings from a predominantly β-NiAl lamellar structure toward greater homogenization, followed by oxide formation and interfacial heterogeneity at higher temperatures.",
-      "engineering_relevance": "Heat-treatment temperature must balance coating homogenization and surface smoothing against oxide formation, substrate interdiffusion, and local microvoid development.",
+      "key_insight": "Vacuum annealing transforms detonation-sprayed NiCrAl coatings from a predominantly β-NiAl lamellar structure toward greater homogenization, with oxide formation and interfacial heterogeneity emerging at higher temperatures.",
+      "engineering_relevance": "Annealing temperature is a key process variable for balancing coating homogenization and surface smoothing against oxide formation, substrate interdiffusion, and local microvoids.",
       "method": [
         "Produce NiCrAl coatings by detonation spraying.",
-        "Vacuum anneal at 800, 900, 1000, and 1100 °C for 4 h.",
-        "Evaluate phase evolution, microstructure, interface changes, and surface roughness."
+        "Vacuum-anneal at 800, 900, 1000, and 1100 °C for 4 h.",
+        "Evaluate phase evolution, morphology, interface changes, and surface roughness."
       ],
-      "evidence_signal": "Ra values were 6.0, 5.3, 5.3, and 5.9 µm at 800–1100 °C, respectively; oxides appeared at 1000 °C, while 1100 °C produced a chemically heterogeneous transition zone with local microvoids.",
-      "watch_item": "The abstract reports no mechanical or service-performance testing, so structural changes alone do not establish an optimal treatment temperature.",
+      "evidence_signal": "Ra values were 6.0, 5.3, 5.3, and 5.9 µm at 800–1100 °C, respectively; Cr2O3 and NiO appeared at 1000 °C, with additional Al2O3 and NiAl2O4 reported at 1100 °C.",
+      "watch_item": "The abstract does not establish mechanical or service-performance gains; interfacial heterogeneity and local microvoids at 1100 °C warrant validation before implementation.",
       "hashtags": [
         "#NiCrAl",
         "#DetonationSpraying",
         "#VacuumHeatTreatment",
         "#CoatingMicrostructure",
-        "#SurfaceEngineering"
+        "#PhaseTransformations"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1657,23 +1309,193 @@
       "paper_title": "Effect of Vacuum Heat Treatment on the Structural-Phase State of Detonation-Sprayed NiCrAl Coatings",
       "paper_date": "2026-09-21",
       "paper_category": "Coating Microstructure",
-      "generated_at": "2026-12-12T04:01:42",
+      "generated_at": "2026-12-13T02:39:25",
       "generator": "openai"
     },
     "translation": {
       "zh-Hans": {
-        "title": "真空热处理对爆轰喷涂NiCrAl涂层组织与相状态的影响",
-        "abstract": "研究了真空热处理对爆轰喷涂NiCrAl涂层组织与相状态的影响。试样分别在800、900、1000和1100 °C下进行真空退火，保温时间为4 h。研究表明，喷涂态涂层的主要特征是以β-NiAl相为主，并具有在高速爆轰沉积和颗粒快速冷却条件下形成的非平衡层片状组织。在800 °C下，扩散过程被激活，形成了涉及含Ni-Al及含Cr金属间化合物相的更复杂多相状态。温度升至900 °C可促进涂层组织和化学成分进一步均匀化，同时β-NiAl仍为主要相之一。在1000 °C下，随着均匀化的持续进行，出现了Cr2O3和NiO，同时涂层与含Fe基体之间的互扩散在界面附近更加明显。经1100 °C处理后，观察到最为显著的相变，形成了Al2O3、Cr2O3、NiO和NiAl2O4，Ni-Al金属间化合物组分发生显著再分布，并形成了具有局部微孔洞的化学成分不均匀过渡区。温度升高还伴随着表面形貌变化和粗糙度的适度降低。表面粗糙度随温度呈非单调变化，经800、900、1000和1100 °C热处理后的Ra值分别为6、5.3、5.3和5.9 μm；在900 °C下获得了最低粗糙度。",
+        "title": "真空热处理对爆炸喷涂 NiCrAl 涂层组织与相态的影响",
+        "abstract": "研究了真空热处理对爆炸喷涂 NiCrAl 涂层组织与相态的影响。样品分别在 800、900、1000 和 1100 °C 下进行真空退火，保温时间为 4 h。结果表明，喷涂态涂层主要以 β-NiAl 相和在高速爆炸沉积及颗粒快速冷却条件下形成的非平衡层片状组织为特征。在 800 °C 下，扩散过程被激活，形成了包含 Ni-Al 系及含 Cr 金属间化合物相的更复杂多相状态。温度升至 900 °C 时，涂层的组织和化学成分进一步均匀化，同时 β-NiAl 仍为主要相之一。在 1000 °C 下，除均匀化持续进行外，还出现了 Cr2O3 和 NiO，且涂层与含 Fe 基体之间的相互扩散在界面附近变得更加明显。经 1100 °C 处理后，观察到最显著的相变，形成了 Al2O3、Cr2O3、NiO 和 NiAl2O4，Ni-Al 金属间化合物组分发生显著再分布，并形成了具有局部微孔洞的化学成分不均匀过渡区。温度升高还伴随着表面形貌变化和粗糙度的适度降低。表面粗糙度随温度呈非单调变化，在 800、900、1000 和 1100 °C 热处理后，Ra 值分别为 6、5.3、5.3 和 5.9 μm；在 900 °C 下获得了最低粗糙度。",
         "infographic": {
-          "key_insight": "真空退火使爆轰喷涂NiCrAl涂层由以β-NiAl为主的层片状组织逐步向更均匀的状态转变，随后在更高温度下出现氧化物形成和界面不均匀性。",
-          "engineering_relevance": "热处理温度的选择必须在涂层均匀化和表面平滑化的收益与氧化物形成、基体互扩散及局部微孔洞产生的影响之间取得平衡。",
+          "key_insight": "真空退火使爆炸喷涂 NiCrAl 涂层由以 β-NiAl 为主的层片状组织向更均匀的状态转变，而在较高温度下则出现氧化物形成和界面不均匀性。",
+          "engineering_relevance": "退火温度是关键工艺变量，用于在涂层均匀化、表面平滑化与氧化物形成、基体相互扩散及局部微孔洞之间取得平衡。",
           "method": [
-            "采用爆轰喷涂制备NiCrAl涂层。",
-            "分别在800、900、1000和1100 °C下真空退火4 h。",
-            "评估相演变、微观组织、界面变化和表面粗糙度。"
+            "采用爆炸喷涂制备 NiCrAl 涂层。",
+            "分别在 800、900、1000 和 1100 °C 下真空退火 4 h。",
+            "评估相演变、形貌、界面变化和表面粗糙度。"
           ],
-          "evidence_signal": "在800–1100 °C的各处理温度下，Ra值依次为6.0、5.3、5.3和5.9 µm；1000 °C下出现氧化物，而1100 °C下形成了具有局部微孔洞的化学成分不均匀过渡区。",
-          "watch_item": "摘要未报告力学性能或服役性能测试，因此仅凭组织变化无法确定最佳处理温度。"
+          "evidence_signal": "在 800–1100 °C 的各处理温度下，Ra 值依次为 6.0、5.3、5.3 和 5.9 µm；在 1000 °C 下出现了 Cr2O3 和 NiO，并报告在 1100 °C 下还出现了 Al2O3 和 NiAl2O4。",
+          "watch_item": "该摘要并未证实力学性能或服役性能得到提升；在实际应用前，需要对 1100 °C 下出现的界面不均匀性和局部微孔洞进行验证。"
+        },
+        "model": "gpt-6.1-sol",
+        "service_tier": "ultrafast"
+      },
+      "generator": "openai",
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast"
+    }
+  },
+  {
+    "id": "2026-11-20-openalex-holographic_investigation_of_thermal_stability_of_coatings_from_natural_materials_produced",
+    "doi": "10.53360/2788-7995-2026-3(23)-73",
+    "date": "2026-11-20",
+    "title": "HOLOGRAPHIC INVESTIGATION OF THERMAL STABILITY OF COATINGS FROM NATURAL MATERIALS PRODUCED BY THE DETONATION METHOD",
+    "authors": "A.N. Genbach, David Yu. Bondartsev, M. D. Yerbolatov",
+    "abstract": "The limiting heat loads for a cooling system with natural material coatings were studied as a function of oxidizer excess ratio, thermal tool characteristics, and material properties. The study is applicable to materials operating with and without surface melting (tuff, marble). The thermal tool and powder deposition conditions were selected, and a displacement-type fuel supply scheme with corresponding experimental conditions was developed. Coating deformation and failure processes were analyzed by holography. The detonation jet flame structure was recorded; the oxidizer excess coefficient at the obstacle was below unity, causing fuel afterburning and up to 6-fold intensification of particle deposition. Specific heat fluxes at the coating surface reached (5÷12) MW/m² along the jet axis at 4×10⁻² m from the nozzle exit. Protective screens against hightemperature detonation jets were developed to prevent coating failure. Equal-deformation interference fringes revealed differing deflections for tuff and marble coatings. Failure was demonstrated in a coating where a cavity of 2.5×10⁻³ m formed within 2.2 s at a limiting heat flux of 1.2×10⁶ W/m². Holographic studies simulate the potential coating degradation process and enable service life prediction.",
+    "category": "Detonation Spray Process",
+    "source": "OpenAlex",
+    "venue": "Bulletin of Shakarim University Technical Sciences",
+    "published": "2026-11-20T00:00:00+00:00",
+    "updated": "",
+    "primary_category": "journal-article",
+    "categories": [
+      "journal-article"
+    ],
+    "links": [
+      {
+        "title": "OpenAlex",
+        "url": "https://openalex.org/W7238788289"
+      },
+      {
+        "title": "DOI",
+        "url": "https://doi.org/10.53360/2788-7995-2026-3(23)-73"
+      },
+      {
+        "title": "Publisher",
+        "url": "https://doi.org/10.53360/2788-7995-2026-3(23)-73"
+      },
+      {
+        "title": "Open access PDF",
+        "url": "https://tech.vestnik.shakarim.kz/jour/article/download/2708/1091"
+      }
+    ],
+    "open_access": true,
+    "score": 14,
+    "infographic": {
+      "key_insight": "Holographic measurements revealed deformation and failure in detonation-sprayed natural-material coatings under high heat loads, supporting thermal-stability assessment.",
+      "engineering_relevance": "The findings inform coating selection and protective-screen design for components exposed to high-temperature detonation jets.",
+      "method": [
+        "Selected thermal-tool and powder-deposition conditions for tuff and marble coatings.",
+        "Recorded detonation-jet flame structure and evaluated oxidizer conditions.",
+        "Used holographic interference fringes to analyze coating deformation and failure."
+      ],
+      "evidence_signal": "The abstract reports surface heat fluxes of 5–12 MW/m² at 0.04 m from the nozzle and coating failure involving a 2.5 mm cavity formed within 2.2 s at 1.2 MW/m².",
+      "watch_item": "Service-life prediction requires further validation because the abstract does not report long-duration testing or prediction accuracy.",
+      "hashtags": [
+        "#DetonationSpray",
+        "#ThermalStability",
+        "#NaturalMaterialCoatings",
+        "#Holography",
+        "#SurfaceEngineering"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-20-openalex-holographic_investigation_of_thermal_stability_of_coatings_from_natural_materials_produced",
+      "paper_title": "HOLOGRAPHIC INVESTIGATION OF THERMAL STABILITY OF COATINGS FROM NATURAL MATERIALS PRODUCED BY THE DETONATION METHOD",
+      "paper_date": "2026-11-20",
+      "paper_category": "Detonation Spray Process",
+      "generated_at": "2026-12-13T02:39:27",
+      "generator": "openai"
+    },
+    "translation": {
+      "zh-Hans": {
+        "title": "爆轰法制备的天然材料涂层热稳定性的全息研究",
+        "abstract": "研究了带有天然材料涂层的冷却系统的极限热负荷随氧化剂过量系数、热工具特性和材料性能的变化关系。该研究适用于工作时表面发生熔化或不发生熔化的材料（凝灰岩、大理石）。选定了热工具和粉末沉积条件，并制定了挤压式燃料供给方案及相应的实验条件。采用全息技术分析了涂层的变形和失效过程。记录了爆轰射流的火焰结构；障碍物处的氧化剂过量系数小于1，导致燃料后燃，使颗粒沉积强化至多6倍。在距喷嘴出口4×10⁻² m处，沿射流轴线的涂层表面热流密度达到(5÷12) MW/m²。研制了用于抵御高温爆轰射流的防护屏，以防止涂层失效。等变形干涉条纹显示，凝灰岩涂层和大理石涂层的挠度不同。展示了涂层的失效过程：在1.2×10⁶ W/m²的极限热流密度下，涂层在2.2 s内形成了一个尺寸为2.5×10⁻³ m的空腔。全息研究可模拟涂层潜在的退化过程，并实现使用寿命预测。",
+        "infographic": {
+          "key_insight": "全息测量揭示了爆轰喷涂天然材料涂层在高热负荷下的变形和失效，为热稳定性评估提供了支持。",
+          "engineering_relevance": "研究结果可为暴露于高温爆轰射流的部件提供涂层选择和防护屏设计依据。",
+          "method": [
+            "选定凝灰岩和大理石涂层的热工具条件及粉末沉积条件。",
+            "记录爆轰射流的火焰结构，并评估氧化剂条件。",
+            "利用全息干涉条纹分析涂层的变形和失效。"
+          ],
+          "evidence_signal": "摘要报告，在距喷嘴0.04 m处，表面热流密度为5–12 MW/m²；在1.2 MW/m²下，涂层在2.2 s内形成了一个尺寸为2.5 mm的空腔并发生失效。",
+          "watch_item": "使用寿命预测仍需进一步验证，因为摘要未报告长时间试验或预测精度。"
+        },
+        "model": "gpt-6.1-sol",
+        "service_tier": "ultrafast"
+      },
+      "generator": "openai",
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast"
+    }
+  },
+  {
+    "id": "2026-12-01-openalex-ti_3al",
+    "doi": "10.25712/astu.2072-8921.2026.03.045",
+    "date": "2026-12-01",
+    "title": "ЭКСТРЕМАЛЬНОЕ ТЕРМИЧЕСКОЕ ВОЗДЕЙСТВИЕ НА МЕХАНОАКТИВИРОВАННУЮ ПОРОШКОВУЮ СМЕСЬ Ti+3Al",
+    "authors": "Филимонов Валерий Юрьевич, Марина Владимировна Логинова, Алексей Викторович Собачкин, Александр Андреевич Ситников, Яковлев Владимир Иванович, A. Yu. Myasnikov",
+    "abstract": "The paper investigates the effects of extreme thermal exposure on the process of structure formation in a pre-mechanically activated Ti + 3Al powder mixture. Extreme thermal exposure was created using a modified detonation gas spraying com-plex, which allows minimizing the influence of the gas phase on the structure formation process in the system by supplying a counterflow of inert gas. The developed complex allows for rapid hardening of the material, using a liquid nitrogen supply. Both the individual particles and the composition and structure of the coatings, deposited on the cooled substrate, were ex-ami¬ned. It was found that the previously synthesized TiAl3 powder materials are unaffected by extreme thermal exposure and retain their original composition. When exposed to extreme thermal impact, the initial mechanocomposite undergoes complex processes of rearrangement of its initial heterostructure, leading to the formation of an amorphous crystalline phase.",
+    "category": "Detonation Spray Process",
+    "source": "OpenAlex",
+    "venue": "Ползуновский вестник",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": "",
+    "primary_category": "journal-article",
+    "categories": [
+      "journal-article"
+    ],
+    "links": [
+      {
+        "title": "OpenAlex",
+        "url": "https://openalex.org/W7242518171"
+      },
+      {
+        "title": "DOI",
+        "url": "https://doi.org/10.25712/astu.2072-8921.2026.03.045"
+      },
+      {
+        "title": "Publisher",
+        "url": "https://cyberleninka.ru/article/n/ekstremalnoe-termicheskoe-vozdeystvie-na-mehanoaktivirovannuyu-poroshkovuyu-smes-ti-3al"
+      },
+      {
+        "title": "Open access PDF",
+        "url": "https://cyberleninka.ru/article/n/ekstremalnoe-termicheskoe-vozdeystvie-na-mehanoaktivirovannuyu-poroshkovuyu-smes-ti-3al/pdf"
+      }
+    ],
+    "open_access": true,
+    "score": 12,
+    "infographic": {
+      "key_insight": "Extreme thermal exposure preserves previously synthesized TiAl3 but reorganizes mechanically activated Ti + 3Al into an amorphous–crystalline structure.",
+      "engineering_relevance": "Feedstock phase state can influence whether detonation spraying preserves an existing intermetallic or produces a transformed coating structure.",
+      "method": [
+        "Expose pre-mechanically activated Ti + 3Al using a modified detonation gas spraying system.",
+        "Supply an inert-gas counterflow to minimize gas-phase effects and liquid nitrogen for rapid quenching.",
+        "Examine individual particles and the composition and structure of coatings deposited on a cooled substrate."
+      ],
+      "evidence_signal": "Particle and coating examinations indicated retained composition in previously synthesized TiAl3 and heterostructure rearrangement with amorphous–crystalline phase formation in the initial mechanocomposite.",
+      "watch_item": "The abstract provides no quantitative thermal histories, phase fractions, or coating performance measurements, limiting process optimization and application assessment.",
+      "hashtags": [
+        "#DetonationSpraying",
+        "#MechanicalActivation",
+        "#TitaniumAluminides",
+        "#RapidQuenching",
+        "#CoatingMicrostructure"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-01-openalex-ti_3al",
+      "paper_title": "ЭКСТРЕМАЛЬНОЕ ТЕРМИЧЕСКОЕ ВОЗДЕЙСТВИЕ НА МЕХАНОАКТИВИРОВАННУЮ ПОРОШКОВУЮ СМЕСЬ Ti+3Al",
+      "paper_date": "2026-12-01",
+      "paper_category": "Detonation Spray Process",
+      "generated_at": "2026-12-13T02:39:29",
+      "generator": "openai"
+    },
+    "translation": {
+      "zh-Hans": {
+        "title": "极端热作用对机械活化 Ti+3Al 粉末混合物的影响",
+        "abstract": "本文研究了极端热作用对预先机械活化的 Ti + 3Al 粉末混合物组织形成过程的影响。采用改进的爆轰气体喷涂装置实现极端热作用，该装置通过通入逆向惰性气流，可最大限度地减小气相对体系组织形成过程的影响。所开发的装置通过供应液氮，可实现材料的快速淬硬。研究考察了单个颗粒以及沉积在冷却基体上的涂层的成分和组织。结果发现，预先合成的 TiAl3 粉末材料不受极端热作用的影响，并保持其原始成分。在极端热冲击下，初始机械复合材料的原始异质组织发生复杂的重排过程，形成非晶–晶体相。",
+        "infographic": {
+          "key_insight": "极端热作用使预先合成的 TiAl3 保持不变，但使机械活化的 Ti + 3Al 重组为非晶–晶体组织。",
+          "engineering_relevance": "原料的相态可能影响爆轰喷涂是保留已有金属间化合物，还是形成组织发生转变的涂层。",
+          "method": [
+            "使用改进的爆轰气体喷涂系统，对预先机械活化的 Ti + 3Al 施加极端热作用。",
+            "通入逆向惰性气流以最大限度地减小气相影响，并供应液氮以实现快速淬冷。",
+            "考察单个颗粒以及沉积在冷却基体上的涂层的成分和组织。"
+          ],
+          "evidence_signal": "对颗粒和涂层的考察表明，预先合成的 TiAl3 保持了原有成分，而初始机械复合材料发生了异质组织重排，并形成非晶–晶体相。",
+          "watch_item": "摘要未提供定量的热历程、相含量或涂层性能测量结果，限制了工艺优化和应用评估。"
         },
         "model": "gpt-6.1-sol",
         "service_tier": "ultrafast"
