@@ -1,0 +1,26 @@
+{
+  "key_insight": "An ANN–genetic algorithm framework identified Al-6061 friction stir welding settings that produced a quasi-steady state within machine limits.",
+  "engineering_relevance": "The approach supports more stable process control for challenging corner joints and small workpieces.",
+  "method": [
+    "Generate training data using validated numerical simulations.",
+    "Train an ANN to predict maximum temperature and its gradient from force, spindle speed, and welding velocity.",
+    "Use a genetic algorithm to optimize settings: 4570 N, 1922 RPM, and 4.99 mm/s."
+  ],
+  "evidence_signal": "The abstract reports average simulation error below 10%, ANN MSE of approximately 1×10⁻⁵, and temperature predictions within 1 °C of new data.",
+  "watch_item": "Temperature-based optimization does not directly establish weld strength or defect reduction; experimental joint-quality validation remains important.",
+  "hashtags": [
+    "#FrictionStirWelding",
+    "#Al6061",
+    "#NeuralNetworks",
+    "#GeneticAlgorithm",
+    "#ProcessOptimization"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-11-openalex-artificial_intelligence_numerical_simulation_driven_optimization_for_quasi_steady_state_of",
+  "paper_title": "Artificial Intelligence-Numerical Simulation-Driven Optimization for Quasi-Steady State of Friction Stir Welding with Al-6061 Materials",
+  "paper_date": "2026-12-11",
+  "paper_category": "Coating Quality Prediction",
+  "generated_at": "2026-12-15T08:24:21",
+  "generator": "openai"
+}

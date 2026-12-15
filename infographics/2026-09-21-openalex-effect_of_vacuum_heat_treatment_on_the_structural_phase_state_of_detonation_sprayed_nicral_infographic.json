@@ -1,19 +1,19 @@
 {
-  "key_insight": "Vacuum annealing transforms detonation-sprayed NiCrAl coatings from a predominantly β-NiAl lamellar structure toward greater homogenization, with oxide formation and interfacial heterogeneity emerging at higher temperatures.",
-  "engineering_relevance": "Annealing temperature is a key process variable for balancing coating homogenization and surface smoothing against oxide formation, substrate interdiffusion, and local microvoids.",
+  "key_insight": "Vacuum annealing progressively transforms detonation-sprayed NiCrAl coatings from a β-NiAl-dominated lamellar structure toward homogenized phases, then oxide-rich structures with interfacial microvoids at 1100 °C.",
+  "engineering_relevance": "Annealing temperature can tune coating uniformity and surface roughness, but higher temperatures introduce oxidation and coating–substrate interdiffusion concerns.",
   "method": [
     "Produce NiCrAl coatings by detonation spraying.",
-    "Vacuum-anneal at 800, 900, 1000, and 1100 °C for 4 h.",
-    "Evaluate phase evolution, morphology, interface changes, and surface roughness."
+    "Vacuum anneal at 800, 900, 1000, and 1100 °C for 4 h.",
+    "Evaluate phase evolution, morphology, interfacial changes, and surface roughness."
   ],
-  "evidence_signal": "Ra values were 6.0, 5.3, 5.3, and 5.9 µm at 800–1100 °C, respectively; Cr2O3 and NiO appeared at 1000 °C, with additional Al2O3 and NiAl2O4 reported at 1100 °C.",
-  "watch_item": "The abstract does not establish mechanical or service-performance gains; interfacial heterogeneity and local microvoids at 1100 °C warrant validation before implementation.",
+  "evidence_signal": "Ra was 6.0, 5.3, 5.3, and 5.9 μm at 800–1100 °C, respectively, with the lowest reported roughness shared by 900 and 1000 °C; oxides appeared at 1000 °C and local microvoids at 1100 °C.",
+  "watch_item": "The abstract reports structural changes but no mechanical or service-performance testing, so improved coating durability cannot be inferred.",
   "hashtags": [
-    "#NiCrAl",
     "#DetonationSpraying",
-    "#VacuumHeatTreatment",
+    "#NiCrAl",
+    "#VacuumAnnealing",
     "#CoatingMicrostructure",
-    "#PhaseTransformations"
+    "#SurfaceEngineering"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Effect of Vacuum Heat Treatment on the Structural-Phase State of Detonation-Sprayed NiCrAl Coatings",
   "paper_date": "2026-09-21",
   "paper_category": "Coating Microstructure",
-  "generated_at": "2026-12-13T02:39:25",
+  "generated_at": "2026-12-15T08:24:43",
   "generator": "openai"
 }
