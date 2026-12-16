@@ -1,18 +1,18 @@
 {
-  "key_insight": "A unified decision toolkit combines coating feasibility screening with interface-delamination and tribo-corrosion assessments across nine coating families.",
-  "engineering_relevance": "The framework helps engineers screen coatings against surface threats, substrate compatibility, geometry, manufacturing constraints, thermal limits, and regulations.",
+  "key_insight": "A unified feasibility framework combines coating selection with interface-delamination and tribo-corrosion screening across nine coating families.",
+  "engineering_relevance": "The toolkit supports concept-stage coating choices under competing substrate, geometry, manufacturing, thermal-budget, and regulatory constraints.",
   "method": [
-    "Surface Engineering Feasibility Index: multiplicative multi-criteria screening with 10,000-scenario Monte Carlo robustness analysis.",
-    "Interface Delamination Number: simplified strain-energy scaling with separate ideal and practical thermal-barrier thresholds.",
-    "Tribo-Corrosion Synergistic Failure Index: bounded sigmoidal formulation incorporating ASTM G119 synergy and antagonism."
+    "Apply multiplicative multi-criteria analysis through the Surface Engineering Feasibility Index.",
+    "Estimate delamination risk using simplified Hutchinson–Suo strain-energy scaling.",
+    "Represent tribo-corrosion synergy and antagonism with a bounded ASTM G119-based formulation."
   ],
-  "evidence_signal": "Retrospective evaluation correctly classified 12 of 15 published yttria-stabilized zirconia spallation cases (80%); Monte Carlo propagation yielded a 95% interval of 0.12–2.81 for the tribo-corrosion synergy factor.",
-  "watch_item": "The delamination thresholds are screening guides rather than sharp failure boundaries, and retrospective agreement does not establish prospective reliability.",
+  "evidence_signal": "Ranking robustness was examined across 10,000 Monte Carlo scenarios, while the delamination model retrospectively classified 12 of 15 published YSZ spallation cases correctly (80%).",
+  "watch_item": "Delamination thresholds depend on service conditions; the limited retrospective validation and uncertain marginal zone warrant application-specific verification.",
   "hashtags": [
     "#SurfaceEngineering",
     "#CoatingSelection",
     "#ThermalSpray",
-    "#InterfaceFracture",
+    "#InterfacialFracture",
     "#TriboCorrosion"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management",
   "paper_date": "2026-12-07",
   "paper_category": "Thermal Spray Coatings",
-  "generated_at": "2026-12-15T08:24:23",
+  "generated_at": "2026-12-16T04:59:02",
   "generator": "openai"
 }

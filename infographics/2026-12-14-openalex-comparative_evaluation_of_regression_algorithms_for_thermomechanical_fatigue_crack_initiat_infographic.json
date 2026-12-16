@@ -1,0 +1,26 @@
+{
+  "key_insight": "GPR best predicted weld-toe fatigue damage, while physics constraints guaranteed monotonicity and non-negativity without improving reported accuracy.",
+  "engineering_relevance": "Regression surrogates could reduce repeated thermomechanical FEA for early-stage EV battery-pack busbar welded-joint design.",
+  "method": [
+    "Compare six regression algorithms using 180 parametric FEA samples across six input variables.",
+    "Constrain GPR damage predictions to be non-negative and monotonic in thermal cycle amplitude.",
+    "Evaluate held-out accuracy, physics consistency, and Shapley-value feature attribution."
+  ],
+  "evidence_signal": "Across 10 randomized splits with 36 held-out samples each, GPR achieved MAE 0.0266, RMSE 0.0400, and R² 0.917; thermal amplitude accounted for 57.4% of mean absolute Shapley attribution.",
+  "watch_item": "Results are based on small-sample FEA data; transfer across heterogeneous welding processes requires attention to the study’s applicability boundary.",
+  "hashtags": [
+    "#WeldFatigue",
+    "#EVBatteryPacks",
+    "#GaussianProcessRegression",
+    "#PhysicsConstrainedML",
+    "#FEASurrogates"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-14-openalex-comparative_evaluation_of_regression_algorithms_for_thermomechanical_fatigue_crack_initiat",
+  "paper_title": "Comparative Evaluation of Regression Algorithms for Thermomechanical Fatigue Crack-Initiation Prediction of EV Battery-Pack Busbar Welded Joints: An Empirical Study on Small-Sample Parametric FEA Data with Physics-Consistency Constraints",
+  "paper_date": "2026-12-14",
+  "paper_category": "Welding Processes",
+  "generated_at": "2026-12-16T04:58:53",
+  "generator": "openai"
+}

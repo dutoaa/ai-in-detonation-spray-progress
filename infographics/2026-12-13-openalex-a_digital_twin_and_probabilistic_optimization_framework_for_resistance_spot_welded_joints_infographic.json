@@ -1,18 +1,18 @@
 {
-  "key_insight": "A digital twin combining regression, finite element analysis and probabilistic simulation predicts resistance spot-welded joint strength, with sheet thickness and weld count driving strength and larger weld radius reducing it.",
-  "engineering_relevance": "The framework supports weld-layout and process optimization for lightweight automotive steel structures.",
+  "key_insight": "A digital twin combining regression, finite element analysis and probabilistic simulation predicted spot-welded joint strength, with sheet thickness and weld count emerging as key strength drivers.",
+  "engineering_relevance": "The framework could support more reliable weld design and performance assessment for lightweight automotive steel structures.",
   "method": [
-    "Taguchi L27 experiments varying current, sheet thickness, electrode force, weld count and radial distance.",
-    "Linear regression coupled with finite element analysis to predict strength and interpret stress concentrations.",
-    "Monte Carlo uncertainty analysis using 170 Latin Hypercube samples and global sensitivity analysis."
+    "Taguchi L27 experiments varied current, sheet thickness, electrode force, weld count and radial distance.",
+    "Regression and finite element analysis linked tensile capacity to process settings and stress concentrations.",
+    "Monte Carlo simulation with Latin Hypercube Sampling used 170 runs to assess uncertainty and global sensitivity."
   ],
-  "evidence_signal": "The abstract reports ±5% regression prediction accuracy across 4.08–150.91 kgf and 3.7% FEA error at one unseen parameter set.",
-  "watch_item": "Broader validation is needed before extrapolating beyond the tested thin-sheet geometries, process ranges and tensile loading conditions.",
+  "evidence_signal": "The abstract reports ±5% regression prediction accuracy over 4.08–150.91 kgf and an unseen-setting FEA prediction of 145.2 kgf versus 150.9 kgf measured, a 3.7% error.",
+  "watch_item": "Validation is limited to the reported galvanized-steel specimens and parameter ranges; broader materials, geometries and production conditions require further testing.",
   "hashtags": [
     "#DigitalTwin",
     "#ResistanceSpotWelding",
-    "#ProbabilisticModeling",
     "#FiniteElementAnalysis",
+    "#UncertaintyQuantification",
     "#AutomotiveEngineering"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "A Digital Twin and Probabilistic Optimization Framework for Resistance Spot-Welded Joints in Automotive Applications",
   "paper_date": "2026-12-13",
   "paper_category": "Welding Processes",
-  "generated_at": "2026-12-15T08:24:16",
+  "generated_at": "2026-12-16T04:58:51",
   "generator": "openai"
 }
