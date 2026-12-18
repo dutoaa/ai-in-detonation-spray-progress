@@ -1,13 +1,13 @@
 {
-  "key_insight": "A unified decision toolkit combines coating feasibility screening with interfacial fracture and tribo-corrosion models to support selection across nine coating families.",
-  "engineering_relevance": "The framework helps engineers balance surface protection against substrate compatibility, geometry, manufacturing constraints, thermal limits, and regulatory requirements.",
+  "key_insight": "A unified coating-selection toolkit combines feasibility screening with interface-delamination and tribo-corrosion indices to compare nine coating families under competing constraints.",
+  "engineering_relevance": "The framework supports early coating selection by considering surface threats alongside substrate compatibility, geometry, manufacturing route, thermal budget, and regulation.",
   "method": [
-    "Screen coating candidates using the multiplicative Surface Engineering Feasibility Index.",
-    "Estimate delamination risk using simplified strain-energy scaling and engineering thresholds for thermal barrier systems.",
-    "Model tribo-corrosion synergy and antagonism using a bounded sigmoid formulation based on ASTM G119."
+    "Adapt multiplicative multi-criteria analysis into a Surface Engineering Feasibility Index.",
+    "Estimate delamination risk using simplified Hutchinson–Suo strain-energy scaling.",
+    "Represent ASTM G119 tribo-corrosion synergy and antagonism with a bounded sigmoidal index."
   ],
-  "evidence_signal": "The abstract reports 10,000 Monte Carlo scenarios for ranking robustness and correct retrospective classification of 12 of 15 published yttria-stabilized zirconia spallation cases.",
-  "watch_item": "Delamination thresholds depend on service conditions, and the small retrospective dataset does not establish broad predictive validity.",
+  "evidence_signal": "Evaluation includes 10,000 Monte Carlo scenarios for ranking robustness and retrospective classification of 12 of 15 published zirconia spallation cases correctly (80%).",
+  "watch_item": "Delamination thresholds depend on service conditions; the retrospective result does not establish prospective accuracy, particularly near the uncertain threshold region.",
   "hashtags": [
     "#SurfaceEngineering",
     "#CoatingSelection",
@@ -21,6 +21,6 @@
   "paper_title": "Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management",
   "paper_date": "2026-12-07",
   "paper_category": "Thermal Spray Coatings",
-  "generated_at": "2026-12-17T17:09:47",
+  "generated_at": "2026-12-18T16:39:54",
   "generator": "openai"
 }

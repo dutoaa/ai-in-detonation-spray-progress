@@ -1,0 +1,26 @@
+{
+  "key_insight": "At constant average heat input, dual-pulse MIG welding of 7075 aluminum showed stronger temporal persistence and generally shorter optimal embedding delays than single-pulse welding.",
+  "engineering_relevance": "Reconstructed dynamical features could support welding-process monitoring and future models linking process behavior to microstructure and performance.",
+  "method": [
+    "Range-standardize 1 Hz steady-state time series and check stationarity with the ADF test.",
+    "Quantify temporal persistence using R/S analysis and Hurst exponents.",
+    "Reconstruct phase space using mutual information for delay selection and Cao’s method for embedding dimension."
+  ],
+  "evidence_signal": "The abstract reports ADF p < 0.05, Hurst exponents above 0.5, dual-pulse increases of 40.38% for average current and 34.56% for arc characteristics, and embedding dimensions of 3–4.",
+  "watch_item": "Persistence and low embedding dimension alone do not establish chaos; downstream neural-network accuracy and microstructure–performance prediction remain unvalidated in the abstract.",
+  "hashtags": [
+    "#MIGWelding",
+    "#7075Aluminum",
+    "#DualPulseWelding",
+    "#NonlinearDynamics",
+    "#PhaseSpaceReconstruction"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-17-openalex-characterization_of_the_mig_welding_dynamics_of_7075_aluminum_alloy_based_on_phase_space_r",
+  "paper_title": "Characterization of the MIG welding dynamics of 7075 aluminum alloy based on phase space reconstruction: A comparative study of single-pulse and dual-pulse welding",
+  "paper_date": "2026-12-17",
+  "paper_category": "Coating Microstructure",
+  "generated_at": "2026-12-18T16:39:47",
+  "generator": "openai"
+}
