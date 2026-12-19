@@ -1,18 +1,18 @@
 {
-  "key_insight": "Publication-wise validation reveals substantially lower fatigue-life prediction accuracy than random splitting, highlighting limited cross-study generalization.",
-  "engineering_relevance": "Reliable welded-joint assessment requires validation across independent studies, with stress range, thickness, yield strength, and load ratio as key predictors.",
+  "key_insight": "Publication-wise validation reveals substantially lower fatigue-life prediction accuracy than random splitting, highlighting the challenge of generalizing across welded-joint studies.",
+  "engineering_relevance": "Study-aware validation can help engineers assess whether fatigue-life models will transfer reliably to independent experimental datasets.",
   "method": [
-    "Compare Random Forest, Gradient Boosting, and Multilayer Perceptron models.",
-    "Evaluate random splits and publication-wise five-fold validation; interpret predictions with SHAP.",
-    "Characterize fatigue trends and variability using Basquin regression and Weibull analysis."
+    "Trained Random Forest, Gradient Boosting, and Multilayer Perceptron models on compiled welded-joint fatigue data.",
+    "Compared random splitting with publication-wise five-fold validation for RF and GB.",
+    "Used SHAP for interpretability and Basquin regression and Weibull analysis to characterize fatigue trends and variability."
   ],
-  "evidence_signal": "Using 12,982 retained records from 1,502 publications, Random Forest achieved R² = 0.7013 under random splitting versus 0.4302 ± 0.0674 under publication-wise validation.",
-  "watch_item": "Do not treat random-split accuracy as evidence of reliability on new experimental studies; HFMI/UIT benefits are reported associations, not causal estimates.",
+  "evidence_signal": "Analysis retained 12,982 records from 1,502 publications; RF R² fell from 0.7013 with random splitting to 0.4302 ± 0.0674 with publication-wise validation.",
+  "watch_item": "Publication-wise validation was reported for RF and GB, so MLP’s leading random-split score does not establish superior cross-study generalization.",
   "hashtags": [
     "#WeldedJoints",
     "#FatigueLife",
     "#InterpretableAI",
-    "#MaterialsInformatics",
+    "#MaterialsEngineering",
     "#CrossStudyValidation"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Interpretable machine learning for fatigue life prediction of welded joints: cross-study generalization and materials effects",
   "paper_date": "2026-12-17",
   "paper_category": "Welding Processes",
-  "generated_at": "2026-12-18T16:39:45",
+  "generated_at": "2026-12-19T15:44:27",
   "generator": "openai"
 }

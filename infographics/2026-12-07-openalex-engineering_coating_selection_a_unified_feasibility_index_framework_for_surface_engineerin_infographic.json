@@ -1,13 +1,13 @@
 {
-  "key_insight": "A unified coating-selection toolkit combines feasibility screening with interface-delamination and tribo-corrosion indices to compare nine coating families under competing constraints.",
-  "engineering_relevance": "The framework supports early coating selection by considering surface threats alongside substrate compatibility, geometry, manufacturing route, thermal budget, and regulation.",
+  "key_insight": "A unified coating-selection toolkit combines multi-criteria feasibility screening with interfacial delamination and tribo-corrosion failure indicators.",
+  "engineering_relevance": "The framework helps engineers balance surface protection against substrate compatibility, geometry, manufacturing constraints, thermal limits, and regulations.",
   "method": [
-    "Adapt multiplicative multi-criteria analysis into a Surface Engineering Feasibility Index.",
-    "Estimate delamination risk using simplified Hutchinson–Suo strain-energy scaling.",
-    "Represent ASTM G119 tribo-corrosion synergy and antagonism with a bounded sigmoidal index."
+    "Compare nine coating families using a multiplicative Surface Engineering Feasibility Index.",
+    "Estimate delamination risk using simplified strain-energy scaling and application-specific thresholds.",
+    "Represent tribo-corrosion synergy and antagonism with a bounded sigmoid based on ASTM G119 methodology."
   ],
-  "evidence_signal": "Evaluation includes 10,000 Monte Carlo scenarios for ranking robustness and retrospective classification of 12 of 15 published zirconia spallation cases correctly (80%).",
-  "watch_item": "Delamination thresholds depend on service conditions; the retrospective result does not establish prospective accuracy, particularly near the uncertain threshold region.",
+  "evidence_signal": "Evaluation includes 10,000 Monte Carlo ranking scenarios and retrospective classification of 12 of 15 published zirconia spallation cases, with a reported 95% synergy-factor interval of 0.12–2.81.",
+  "watch_item": "Delamination thresholds depend on service conditions; the small retrospective dataset and uncertain marginal zone warrant application-specific validation.",
   "hashtags": [
     "#SurfaceEngineering",
     "#CoatingSelection",
@@ -21,6 +21,6 @@
   "paper_title": "Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management",
   "paper_date": "2026-12-07",
   "paper_category": "Thermal Spray Coatings",
-  "generated_at": "2026-12-18T16:39:54",
+  "generated_at": "2026-12-19T15:44:36",
   "generator": "openai"
 }
