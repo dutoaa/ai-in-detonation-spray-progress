@@ -1,19 +1,19 @@
 {
-  "key_insight": "Regression-based optimization identified flame-spraying and milling settings for NiCrBSi coatings, while roughness–erosion correlations were not significant after adjustment.",
-  "engineering_relevance": "Coordinating spraying distance and finish-milling parameters can guide process selection for erosion-exposed NiCrBSi coatings.",
+  "key_insight": "Multi-objective regression optimization identified spray and milling settings for NiCrBSi coatings, with local verification in a three-replicate confirmation experiment.",
+  "engineering_relevance": "Coordinating flame-spraying distance and subsequent milling offers a process-planning approach for managing coating roughness and erosive mass loss.",
   "method": [
-    "Deposit coatings by flame spraying with simultaneous fusing; vary spraying distance and milling parameters.",
-    "Use sequential factorial and response-surface experiments to model roughness and dry-particle erosion at 30°.",
-    "Optimize regression-model desirability and confirm selected settings with three replicates."
+    "Deposit NiCrBSi coatings by flame spraying with simultaneous fusing; vary spraying distance and milling parameters.",
+    "Use sequential factorial and response-surface experiments to model roughness and erosion after 5 and 10 min at 30° impact.",
+    "Optimize regression models jointly; select approximately 6 mm spraying distance, 0.419 mm cut depth, 100.022 mm/min feed and 3193.726 rpm."
   ],
-  "evidence_signal": "Roughness correlated with mass loss at 5 min (r = 0.767) and 10 min (r = 0.728), but neither association remained significant after process/block adjustment with HC3 robust standard errors.",
-  "watch_item": "The three-replicate confirmation provides only local verification; the selected settings are not established as optimal beyond the tested conditions.",
+  "evidence_signal": "Roughness correlated with mass loss at 5 min (r = 0.767) and 10 min (r = 0.728), but neither adjusted association was statistically significant using HC3 robust standard errors.",
+  "watch_item": "Three confirmation replicates provide only local verification; performance under other erosion angles, durations or production conditions remains unestablished.",
   "hashtags": [
     "#NiCrBSi",
     "#FlameSpraying",
     "#ErosiveWear",
-    "#SurfaceEngineering",
-    "#ProcessOptimization"
+    "#ProcessOptimization",
+    "#SurfaceEngineering"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Modeling and Optimization of Erosive Wear of NiCrBSi Coatings Deposited by Flame Spraying with Simultaneous Fusing",
   "paper_date": "2026-12-15",
   "paper_category": "Wear and Corrosion",
-  "generated_at": "2026-12-20T16:01:27",
+  "generated_at": "2026-12-21T20:08:27",
   "generator": "openai"
 }

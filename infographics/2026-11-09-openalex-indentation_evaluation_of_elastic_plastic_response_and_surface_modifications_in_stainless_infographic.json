@@ -1,19 +1,19 @@
 {
-  "key_insight": "A detonation-sprayed FeNiCoMoW coating increased indentation hardness and reduced the retained-depth fraction relative to untreated AISI 321 stainless steel.",
-  "engineering_relevance": "The coating offers a harder surface with greater depth recovery during indentation unloading, relevant to surface-engineering evaluations.",
+  "key_insight": "A detonation-sprayed FeNiCoMoW coating increased AISI 321 indentation hardness from 2.3 to 8.65 GPa while reducing the retained-depth fraction, indicating greater depth recovery during unloading.",
+  "engineering_relevance": "The coating offers a harder stainless-steel surface, while depth-based descriptors help distinguish retained deformation from conventional contact-depth-based hardness.",
   "method": [
-    "Instrumented Vickers indentation measured maximum and residual depths.",
-    "Depth-based hardness descriptors compared substrate and coating responses.",
-    "Optical microscopy and X-ray diffraction characterized coating morphology and phases."
+    "Instrumented Vickers indentation measured maximum and residual depths in the substrate and coating.",
+    "Depth measurements yielded Martens hardness HM, residual-depth-based Hpl, and the Hpl/HM ratio.",
+    "Optical microscopy assessed coating morphology; X-ray diffraction identified crystalline phases."
   ],
-  "evidence_signal": "The 145 ± 8 μm coating increased indentation hardness from 2.3 ± 0.17 to 8.65 ± 1 GPa, reduced retained-depth fraction from 0.906 to 0.788, and increased Hpl/HM from 1.22 to 1.61.",
-  "watch_item": "Indentation results alone do not establish coating adhesion, wear resistance, or service durability; residual-depth-based Hpl should remain distinct from conventional contact-depth-based hardness.",
+  "evidence_signal": "The continuous coating was 145 ± 8 μm thick; relative to the substrate, its retained-depth fraction decreased from 0.906 to 0.788 and Hpl/HM increased from 1.22 to 1.61.",
+  "watch_item": "The abstract does not report indentation loads or penetration depth relative to coating thickness, limiting assessment of substrate influence on coating hardness.",
   "hashtags": [
     "#DetonationSpray",
     "#FeNiCoMoW",
-    "#SurfaceEngineering",
+    "#StainlessSteel",
     "#InstrumentedIndentation",
-    "#StainlessSteel"
+    "#SurfaceEngineering"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Indentation Evaluation of Elastic–Plastic Response and Surface Modifications in Stainless Steel",
   "paper_date": "2026-11-09",
   "paper_category": "Detonation Spray Process",
-  "generated_at": "2026-12-20T16:01:32",
+  "generated_at": "2026-12-21T20:08:31",
   "generator": "openai"
 }
