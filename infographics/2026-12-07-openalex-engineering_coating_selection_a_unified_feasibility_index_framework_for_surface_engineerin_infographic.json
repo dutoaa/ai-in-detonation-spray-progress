@@ -1,18 +1,18 @@
 {
-  "key_insight": "A unified decision toolkit combines coating feasibility screening with interface-delamination and tribo-corrosion indices to support coating selection under competing constraints.",
-  "engineering_relevance": "The framework helps engineers weigh surface protection against substrate compatibility, component geometry, manufacturing route, thermal budget, and regulatory requirements.",
+  "key_insight": "A unified decision toolkit combines coating feasibility screening with interface-delamination and tribo-corrosion indices to support engineering coating selection.",
+  "engineering_relevance": "The framework helps engineers balance surface protection against substrate compatibility, geometry, manufacturing constraints, thermal limits, and regulatory requirements.",
   "method": [
     "Compare nine coating families using a multiplicative Surface Engineering Feasibility Index.",
-    "Estimate delamination risk using simplified strain-energy scaling and distinguish ideal from practical thermal-barrier thresholds.",
-    "Model tribo-corrosion synergy and antagonism with a bounded sigmoid formulation based on ASTM G119."
+    "Estimate delamination risk using simplified strain-energy scaling and distinguish ideal from engineering thresholds.",
+    "Model tribo-corrosion synergy and antagonism with a bounded sigmoidal index and propagate uncertainty."
   ],
-  "evidence_signal": "The study reports 10,000 Monte Carlo scenarios for ranking robustness and retrospective classification of 12 of 15 published zirconia spallation cases (80%).",
-  "watch_item": "The small retrospective spallation dataset and threshold-adjacent misclassifications warrant application-specific validation before design-critical use.",
+  "evidence_signal": "The abstract reports 10,000 Monte Carlo scenarios for ranking robustness and correct retrospective classification of 12 of 15 published zirconia spallation cases (80%).",
+  "watch_item": "The small retrospective spallation dataset and threshold-adjacent errors warrant caution when transferring the delamination model to new coating systems.",
   "hashtags": [
     "#SurfaceEngineering",
     "#CoatingSelection",
     "#ThermalSpray",
-    "#InterfaceMechanics",
+    "#Delamination",
     "#TriboCorrosion"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management",
   "paper_date": "2026-12-07",
   "paper_category": "Thermal Spray Coatings",
-  "generated_at": "2026-12-21T20:08:12",
+  "generated_at": "2026-12-22T17:55:15",
   "generator": "openai"
 }

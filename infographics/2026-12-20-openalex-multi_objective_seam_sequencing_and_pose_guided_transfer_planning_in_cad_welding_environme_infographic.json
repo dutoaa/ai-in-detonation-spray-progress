@@ -1,0 +1,26 @@
+{
+  "key_insight": "Joint seam sequencing and pose-guided transfer planning reduced clearance-checked welding transfer travel by 57.38% on the ten-seam F23A assembly.",
+  "engineering_relevance": "The approach can reduce non-welding robot travel in CAD-based welding workflows while accounting for tool clearance and seam orientation.",
+  "method": [
+    "Optimize seam order for straight-line handoff distance and seam-tangent deflection.",
+    "Select a Pareto compromise and plan transfers using two-stage pose-guided bidirectional RRT.",
+    "Apply a common tool-clearance check to evaluate routed travel."
+  ],
+  "evidence_signal": "Across five paired seeds, F23A mean transfer travel fell from 4139.37 to 1764.14 mm; reductions on two stiffened panels were 34.02% and 27.83%, and the planner beat AB-RRT* on travel in 15 of 20 paired routes.",
+  "watch_item": "Directional guidance can fail in restrictive geometry: on a capped layout, directional-prior planners succeeded in 0/30 runs versus 30/30 for unguided bidirectional planners at 1200 attempts.",
+  "hashtags": [
+    "#RoboticWelding",
+    "#SeamSequencing",
+    "#MotionPlanning",
+    "#MultiObjectiveOptimization",
+    "#CADAutomation"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-20-openalex-multi_objective_seam_sequencing_and_pose_guided_transfer_planning_in_cad_welding_environme",
+  "paper_title": "Multi-Objective Seam Sequencing and Pose-Guided Transfer Planning in CAD Welding Environments",
+  "paper_date": "2026-12-20",
+  "paper_category": "Welding Processes",
+  "generated_at": "2026-12-22T17:55:09",
+  "generator": "openai"
+}
