@@ -1,19 +1,19 @@
 {
-  "key_insight": "A unified decision toolkit combines coating-feasibility screening with interfacial delamination and tribo-corrosion indices to support engineering coating selection.",
-  "engineering_relevance": "The framework helps engineers balance surface protection against substrate compatibility, geometry, manufacturing route, thermal budget, and regulatory constraints.",
+  "key_insight": "A unified decision toolkit connects coating feasibility screening with interfacial delamination and tribo-corrosion risk across nine coating families.",
+  "engineering_relevance": "The framework helps engineers screen coatings against surface threats, substrate compatibility, geometry, manufacturing constraints, thermal limits, and regulatory requirements.",
   "method": [
-    "Compare nine coating families using a multiplicative Surface Engineering Feasibility Index.",
-    "Estimate delamination risk through simplified strain-energy scaling with distinct theoretical and engineering thresholds.",
-    "Model tribo-corrosion synergy and antagonism using a bounded sigmoid based on ASTM G119 methodology."
+    "Apply a multiplicative Surface Engineering Feasibility Index and assess ranking robustness with 10,000 Monte Carlo scenarios.",
+    "Estimate delamination risk using simplified strain-energy scaling with distinct ideal and practical thermal-barrier thresholds.",
+    "Represent tribo-corrosion synergy and antagonism using a bounded formulation based on ASTM G119."
   ],
-  "evidence_signal": "The abstract reports 10,000 Monte Carlo scenarios for ranking robustness and correct retrospective classification of 12 of 15 published YSZ spallation cases (80%).",
-  "watch_item": "Delamination thresholds are condition-dependent, and the small retrospective dataset leaves uncertainty near the engineering threshold range of 15–25.",
+  "evidence_signal": "The delamination model retrospectively classified 12 of 15 published yttria-stabilized zirconia spallation cases correctly (80%); Monte Carlo propagation yielded a 95% interval of 0.12–2.81 for the tribo-corrosion synergy factor.",
+  "watch_item": "The small retrospective delamination dataset and uncertain threshold region warrant application-specific validation before design qualification.",
   "hashtags": [
     "#SurfaceEngineering",
     "#CoatingSelection",
-    "#ThermalSpray",
-    "#Delamination",
-    "#TriboCorrosion"
+    "#ThermalBarrierCoatings",
+    "#TriboCorrosion",
+    "#MaterialsEngineering"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Engineering coating selection: A unified feasibility index framework for surface engineering — from interfacial fracture mechanics to digital lifecycle management",
   "paper_date": "2026-12-07",
   "paper_category": "Thermal Spray Coatings",
-  "generated_at": "2026-12-24T17:37:28",
+  "generated_at": "2026-12-25T17:32:46",
   "generator": "openai"
 }

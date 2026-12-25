@@ -1,17 +1,17 @@
 {
-  "key_insight": "Gradient boosting best predicted simulated GMAW weld conditions, with heat input, plate thickness and shielding-gas flow providing the most predictive information.",
+  "key_insight": "Gradient boosting best predicted simulated GMAW weld conditions, with heat input, plate thickness and shielding-gas flow carrying the most predictive information.",
   "engineering_relevance": "The framework could support pre-weld parameter screening to reduce defect risk after retraining and validation on measured production data.",
   "method": [
-    "Simulate 1,800 single-pass butt welds using nine process parameters and derived heat input.",
-    "Compare six supervised learning algorithms using stratified five-fold cross-validation and a held-out test set.",
-    "Rank predictive inputs using permutation importance."
+    "Generate 1,800 simulated single-pass butt-weld records with nine process inputs and derived heat input.",
+    "Compare six supervised classifiers using stratified five-fold cross-validation and a held-out test set.",
+    "Tune gradient boosting and assess input relevance using permutation importance."
   ],
-  "evidence_signal": "On held-out simulated welds, tuned gradient boosting achieved 70.8% accuracy, 0.602 macro F1, 0.570 Matthews correlation coefficient and 0.821 ROC AUC for defective-versus-sound classification.",
+  "evidence_signal": "On held-out simulated welds, tuned gradient boosting achieved 70.8% accuracy, 0.602 macro F1, 0.570 MCC and 0.821 ROC AUC for defective-versus-sound discrimination.",
   "watch_item": "Simulation-based scores do not establish field performance, and poor recognition of rare undercut defects highlights class-imbalance risk.",
   "hashtags": [
+    "#MachineLearning",
     "#Welding",
     "#GMAW",
-    "#MachineLearning",
     "#DefectPrediction",
     "#ManufacturingQuality"
   ],
@@ -21,6 +21,6 @@
   "paper_title": "Predicting Welding Defects from Process Parameters Using Machine Learning: A Data-Driven Framework for Gas Metal Arc Welding",
   "paper_date": "2026-12-23",
   "paper_category": "Coating Microstructure",
-  "generated_at": "2026-12-24T17:37:24",
+  "generated_at": "2026-12-25T17:32:39",
   "generator": "openai"
 }

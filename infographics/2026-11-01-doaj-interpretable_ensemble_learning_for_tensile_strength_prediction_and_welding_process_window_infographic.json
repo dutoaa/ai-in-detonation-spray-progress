@@ -1,13 +1,13 @@
 {
-  "key_insight": "An optimized gradient boosting decision tree predicts friction stir-welded 7N01 aluminum joint strength with R² = 0.978 and identifies process windows targeting at least 90% joint efficiency.",
-  "engineering_relevance": "The approach provides quantitative guidance for selecting welding parameters to achieve high-strength joints.",
+  "key_insight": "Optimized gradient boosting predicted friction stir-welded 7N01 aluminum joint strength with R² = 0.978 and identified a process window targeting at least 90% joint efficiency.",
+  "engineering_relevance": "The approach supports quantitative welding-parameter selection, with shoulder plunge depth helping refine the high-strength process window.",
   "method": [
     "Predict ultimate tensile strength from rotational speed, welding speed, and shoulder plunge depth.",
-    "Compare baseline models, then improve gradient boosting through grid-search hyperparameter tuning.",
-    "Use SHAP to interpret parameter effects and map high-strength process windows."
+    "Compare baseline models, then optimize gradient boosting decision trees using grid search.",
+    "Use SHAP to interpret parameter effects and map the predicted feasible process window."
   ],
-  "evidence_signal": "Using 27 experimental samples and leave-one-out cross-validation, reported R² increased from 0.905 for the baseline decision tree to 0.966 for gradient boosting and 0.978 after tuning.",
-  "watch_item": "The small dataset limits confidence in generalization; predicted process windows need independent experimental validation before production use.",
+  "evidence_signal": "Using 27 experimental samples and leave-one-out cross-validation, reported R² increased from 0.905 for the decision-tree baseline to 0.966 for gradient boosting and 0.978 after tuning.",
+  "watch_item": "The small dataset warrants independent experimental validation of the predicted process window before production use.",
   "hashtags": [
     "#FrictionStirWelding",
     "#AluminumAlloys",
@@ -21,6 +21,6 @@
   "paper_title": "Interpretable ensemble learning for tensile strength prediction and welding process window optimization of friction stir-welded 7N01 aluminum alloy",
   "paper_date": "2026-11-01",
   "paper_category": "AI Process Optimization",
-  "generated_at": "2026-12-24T17:37:39",
+  "generated_at": "2026-12-25T17:32:55",
   "generator": "openai"
 }

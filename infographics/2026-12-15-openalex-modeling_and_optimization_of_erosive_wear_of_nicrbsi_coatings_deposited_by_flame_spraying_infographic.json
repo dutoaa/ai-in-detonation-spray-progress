@@ -1,19 +1,19 @@
 {
-  "key_insight": "Regression-based optimization identified flame-spraying and milling settings for NiCrBSi coatings, with local confirmation in three replicate experiments.",
-  "engineering_relevance": "Coordinating spraying distance and finish-milling parameters can guide coating production for applications exposed to solid-particle erosion.",
+  "key_insight": "Sequential experimental design and regression-based optimization identified NiCrBSi coating processing settings with maximum overall desirability for surface roughness and erosive mass loss.",
+  "engineering_relevance": "Coordinating flame-spraying distance and subsequent milling parameters can support erosion-resistant NiCrBSi coating production.",
   "method": [
-    "Deposit NiCrBSi coatings by flame spraying with simultaneous fusing.",
-    "Use sequential factorial and response-surface experiments to model roughness and erosion mass loss.",
-    "Optimize regression models using multi-objective desirability and confirm selected settings."
+    "Flame spraying with simultaneous fusing, followed by milling and dry-particle erosion testing at 30°.",
+    "Sequential fractional/full factorial and response surface experiments modeled roughness and mass loss at 5 and 10 minutes.",
+    "Selected settings: approximately 6 mm spraying distance, 0.419 mm cut depth, 100.022 mm/min feed and 3193.726 rpm."
   ],
-  "evidence_signal": "Roughness correlated with mass loss at 5 min (r = 0.767) and 10 min (r = 0.728), but neither association remained statistically significant after adjustment using HC3 robust standard errors.",
-  "watch_item": "The selected settings—approximately 6 mm spraying distance, 0.419 mm cut depth, 100.022 mm/min feed and 3193.726 rpm—were verified locally, not across broader erosion conditions.",
+  "evidence_signal": "Roughness correlated with mass loss at 5 minutes (r = 0.767) and 10 minutes (r = 0.728), but adjusted associations were not statistically significant; three confirmation replicates locally verified the selected settings.",
+  "watch_item": "Confirmation was local to the selected settings; performance at other erosion angles or service conditions remains unverified.",
   "hashtags": [
     "#NiCrBSi",
     "#FlameSpraying",
     "#ErosiveWear",
-    "#ResponseSurfaceMethodology",
-    "#CoatingOptimization"
+    "#CoatingOptimization",
+    "#DesignOfExperiments"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Modeling and Optimization of Erosive Wear of NiCrBSi Coatings Deposited by Flame Spraying with Simultaneous Fusing",
   "paper_date": "2026-12-15",
   "paper_category": "Wear and Corrosion",
-  "generated_at": "2026-12-24T17:37:48",
+  "generated_at": "2026-12-25T17:33:11",
   "generator": "openai"
 }

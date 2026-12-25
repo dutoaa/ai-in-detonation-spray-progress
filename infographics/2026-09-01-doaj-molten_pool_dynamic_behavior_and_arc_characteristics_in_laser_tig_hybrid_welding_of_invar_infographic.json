@@ -1,19 +1,19 @@
 {
-  "key_insight": "In laser–TIG hybrid welding of Invar steel, increasing laser power deepens penetration, increasing welding speed narrows and shallows the weld, and increasing current widens the weld and stabilizes the arc.",
-  "engineering_relevance": "These parameter–response trends can guide weld geometry and arc stability control when manufacturing Invar molds for aerospace composites.",
+  "key_insight": "In laser–TIG hybrid welding of Invar steel, laser power, welding speed, and current govern molten-pool flow, weld geometry, and arc stability.",
+  "engineering_relevance": "These relationships can guide welding-parameter selection for low-thermal-expansion Invar molds used in aerospace composite manufacturing.",
   "method": [
     "Numerical simulation of molten-pool dynamics",
-    "High-speed photography of welding behavior",
-    "Analysis of laser power, welding speed, and welding current effects"
+    "High-speed photography of pool evolution and arc behavior",
+    "Parameter variation: 5–6 kW laser power, 0.5–0.8 m/min welding speed, and 150–170 A current"
   ],
-  "evidence_signal": "The abstract reports trends over 5–6 kW laser power, 0.5–0.8 m/min welding speed, and 150–170 A current, but provides no quantitative validation metrics.",
-  "watch_item": "Treat these trends as specific to the studied parameter ranges; the abstract does not establish an optimal operating window.",
+  "evidence_signal": "Within the tested ranges, higher power increased penetration and favored arc deflection, higher speed reduced penetration and width while promoting arc deformation, and higher current widened the weld and improved arc stability.",
+  "watch_item": "The abstract reports parameter trends but provides no quantitative simulation-validation errors or evidence that the trends extend beyond the tested ranges.",
   "hashtags": [
     "#InvarSteel",
-    "#LaserTIGHybridWelding",
+    "#LaserTIGWelding",
     "#MoltenPoolDynamics",
     "#ArcStability",
-    "#AerospaceManufacturing"
+    "#WeldingSimulation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Molten pool dynamic behavior and arc characteristics in laser-TIG hybrid welding of Invar steel",
   "paper_date": "2026-09-01",
   "paper_category": "Welding Processes",
-  "generated_at": "2026-12-24T17:37:30",
+  "generated_at": "2026-12-25T17:32:48",
   "generator": "openai"
 }
