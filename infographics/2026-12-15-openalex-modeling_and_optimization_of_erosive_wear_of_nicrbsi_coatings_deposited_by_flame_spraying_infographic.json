@@ -1,19 +1,19 @@
 {
-  "key_insight": "Sequential experimental design and regression-based optimization identified NiCrBSi coating processing settings with maximum overall desirability for surface roughness and erosive mass loss.",
-  "engineering_relevance": "Coordinating flame-spraying distance and subsequent milling parameters can support erosion-resistant NiCrBSi coating production.",
+  "key_insight": "Regression-based optimization identified NiCrBSi coating spray and milling settings that jointly target lower surface roughness and erosive mass loss.",
+  "engineering_relevance": "Coordinating flame spraying with simultaneous fusing and subsequent milling can guide finishing choices for erosion-exposed NiCrBSi coatings.",
   "method": [
-    "Flame spraying with simultaneous fusing, followed by milling and dry-particle erosion testing at 30°.",
-    "Sequential fractional/full factorial and response surface experiments modeled roughness and mass loss at 5 and 10 minutes.",
-    "Selected settings: approximately 6 mm spraying distance, 0.419 mm cut depth, 100.022 mm/min feed and 3193.726 rpm."
+    "Sequential fractional/full factorial and response surface experiments.",
+    "Measure roughness and mass loss after 5 and 10 min of dry-particle erosion at 30°.",
+    "Optimize regression models using multi-objective desirability."
   ],
-  "evidence_signal": "Roughness correlated with mass loss at 5 minutes (r = 0.767) and 10 minutes (r = 0.728), but adjusted associations were not statistically significant; three confirmation replicates locally verified the selected settings.",
-  "watch_item": "Confirmation was local to the selected settings; performance at other erosion angles or service conditions remains unverified.",
+  "evidence_signal": "Roughness correlated with mass loss at 5 min (r = 0.767) and 10 min (r = 0.728), but adjusted associations were not statistically significant; three confirmation replicates provided local verification.",
+  "watch_item": "The selected settings—approximately 6 mm spraying distance, 0.419 mm cut depth, 100.022 mm/min feed and 3193.726 rpm—were verified locally, not across other erosion conditions.",
   "hashtags": [
     "#NiCrBSi",
     "#FlameSpraying",
     "#ErosiveWear",
-    "#CoatingOptimization",
-    "#DesignOfExperiments"
+    "#SurfaceEngineering",
+    "#ProcessOptimization"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Modeling and Optimization of Erosive Wear of NiCrBSi Coatings Deposited by Flame Spraying with Simultaneous Fusing",
   "paper_date": "2026-12-15",
   "paper_category": "Wear and Corrosion",
-  "generated_at": "2026-12-25T17:33:11",
+  "generated_at": "2026-12-26T16:49:34",
   "generator": "openai"
 }

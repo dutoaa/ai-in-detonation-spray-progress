@@ -1,0 +1,26 @@
+{
+  "key_insight": "Training-free infrared vision guided a robotic arm along straight simulated weld seams, with accuracy strongly dependent on workpiece orientation.",
+  "engineering_relevance": "The detect-then-execute approach supports robotic seam following on a fixed work plane without training a vision model.",
+  "method": [
+    "Normalize workpiece orientation and locate seams using local grayscale median projection of D430 infrared images.",
+    "Map seam endpoints to robot coordinates using a planar homography calibrated from nine point correspondences.",
+    "Generate and execute linear robotic trajectories along the detected seams."
+  ],
+  "evidence_signal": "Mapping was evaluated at 15 independent points; 27 trajectories across nine orientations yielded 81 transverse-deviation measurements, with mean absolute deviation of 2.909 mm, RMSE of 4.843 mm, and maximum deviation of 22.8 mm.",
+  "watch_item": "The 160° condition clearly exceeded the task-specific 5.7 mm reference threshold; discrete simulated-task measurements do not establish acceptable errors for actual fusion welding.",
+  "hashtags": [
+    "#MachineVision",
+    "#RoboticWelding",
+    "#SeamTracking",
+    "#PlanarHomography",
+    "#ManufacturingAutomation"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-25-openalex-machine_vision_guided_simulated_welding_with_a_robotic_arm",
+  "paper_title": "Machine Vision-Guided Simulated Welding with a Robotic Arm",
+  "paper_date": "2026-12-25",
+  "paper_category": "Welding Processes",
+  "generated_at": "2026-12-26T16:48:59",
+  "generator": "openai"
+}
