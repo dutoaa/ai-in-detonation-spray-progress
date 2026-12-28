@@ -1,17 +1,17 @@
 {
-  "key_insight": "A training-free vision-to-robot pipeline guided simulated straight-seam welding on a fixed plane, but accuracy degraded markedly at 160° workpiece orientation.",
-  "engineering_relevance": "The approach demonstrates image-guided robotic path generation for V-groove butt joints without establishing suitability for actual fusion welding.",
+  "key_insight": "A training-free vision-to-robot pipeline executed simulated straight-seam welding, with substantially higher deviations at the 160° workpiece orientation.",
+  "engineering_relevance": "The approach demonstrates automated seam localization and robotic path generation for V-groove butt joints on a fixed work plane.",
   "method": [
-    "Locate seams in D430 infrared grayscale images using orientation normalization and local grayscale median projection.",
-    "Map seam endpoints to the robot work plane using a homography calibrated from nine image–robot point pairs.",
-    "Generate and execute linear robot trajectories between mapped endpoints."
+    "Localize seams in D430 infrared grayscale images using orientation normalization and local grayscale median projection.",
+    "Map seam endpoints to robot coordinates using a planar homography calibrated with nine point correspondences.",
+    "Generate and execute linear robotic trajectories in a detect-then-execute workflow."
   ],
-  "evidence_signal": "Mapping was evaluated at 15 independent points; 27 trajectories across nine orientations yielded 81 discrete transverse-deviation measurements, with 2.909 mm mean absolute deviation, 4.843 mm RMSE, and 22.8 mm maximum deviation.",
-  "watch_item": "The 5.7 mm reference threshold is specific to the simulated geometry; discrete sampling and orientation-sensitive errors limit conclusions about continuous tracking or real weld quality.",
+  "evidence_signal": "Mapping was evaluated at 15 independent points; 27 trajectories across nine orientations yielded 81 transverse-deviation measurements, with 2.909 mm mean absolute deviation, 4.843 mm RMSE, and 22.8 mm maximum deviation.",
+  "watch_item": "Discrete simulated-task measurements and the task-specific 5.7 mm geometric reference threshold do not establish acceptable errors for actual fusion welding.",
   "hashtags": [
     "#MachineVision",
     "#RoboticWelding",
-    "#SeamLocalization",
+    "#SeamDetection",
     "#PlanarHomography",
     "#ManufacturingAutomation"
   ],
@@ -21,6 +21,6 @@
   "paper_title": "Machine Vision-Guided Simulated Welding with a Robotic Arm",
   "paper_date": "2026-12-25",
   "paper_category": "Welding Processes",
-  "generated_at": "2026-12-27T17:19:09",
+  "generated_at": "2026-12-28T21:25:21",
   "generator": "openai"
 }
