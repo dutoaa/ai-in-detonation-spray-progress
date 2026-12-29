@@ -1,0 +1,26 @@
+{
+  "key_insight": "A multi-sensor AI workflow combines operating-state assessment with diagnosis of three inertia friction welding equipment faults, demonstrated on simulated data.",
+  "engineering_relevance": "The approach could support equipment condition monitoring and maintenance planning in aerospace and high-end manufacturing.",
+  "method": [
+    "Combine SVR and polynomial fitting to evaluate relative and absolute spindle-speed deviations.",
+    "Augment scarce one-dimensional fault signals using WGAN-GP.",
+    "Use a 1D CNN to distinguish abnormal spindle forging pressure, workpiece clamping misalignment, and inertia disk loosening."
+  ],
+  "evidence_signal": "The three fault types remained separable after augmentation, but all quantitative evaluation used simulated data with limited test samples.",
+  "watch_item": "Validation on operating equipment is needed before drawing conclusions about field reliability or diagnostic performance.",
+  "hashtags": [
+    "#InertiaFrictionWelding",
+    "#FaultDiagnosis",
+    "#ConditionMonitoring",
+    "#MultiSensorFusion",
+    "#AIManufacturing"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-26-openalex-multi_sensor_based_reliability_analysis_and_fault_diagnosis_of_inertia_friction_welding_eq",
+  "paper_title": "Multi-Sensor-Based Reliability Analysis and Fault Diagnosis of Inertia Friction Welding Equipment",
+  "paper_date": "2026-12-26",
+  "paper_category": "Welding Processes",
+  "generated_at": "2026-12-29T18:40:08",
+  "generator": "openai"
+}
