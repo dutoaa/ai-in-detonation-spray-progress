@@ -1,18 +1,18 @@
 {
-  "key_insight": "Back-face polyurea coatings reduce tensile spalling and fragment ejection from reinforced concrete slabs under contact blasts, while front-face coatings offer limited protection against severe cratering.",
-  "engineering_relevance": "Coating placement is critical when retrofitting protective concrete structures to limit hazardous debris.",
+  "key_insight": "Polyurea coating effectiveness depends on placement: back-face coatings reduce tensile spalling and fragment ejection, while front-face coatings offer limited protection against severe compressive cratering.",
+  "engineering_relevance": "Back-face polyurea coatings could improve fragment containment in protective reinforced-concrete slabs used in critical infrastructure.",
   "method": [
-    "Compare uncoated, front-coated, back-coated, and double-coated slabs in full-scale blast tests.",
-    "Model coupled blast–structure interactions using LS-DYNA with an ALE formulation.",
-    "Compare simulated damage, residual deformation, and blast pressures with experiments."
+    "Full-scale TNT and C-4 contact-explosion tests on uncoated, front-coated, back-coated, and double-coated RC slabs.",
+    "Three-dimensional LS-DYNA modeling using ALE to couple detonation products, air, and structural components.",
+    "Comparison of simulated and experimental damage, residual deformation, and blast pressure."
   ],
-  "evidence_signal": "The abstract reports generally reasonable simulation–experiment agreement and configuration-dependent protection, but provides no quantitative performance metrics.",
-  "watch_item": "The supplied abstract is truncated and does not establish coating thickness requirements or long-term durability.",
+  "evidence_signal": "The abstract reports generally reasonable simulation–experiment agreement and substantial back-face spall and fragment suppression, but provides no quantitative effect sizes.",
+  "watch_item": "The supplied abstract is truncated and does not establish coating thickness requirements, adhesion durability, or performance beyond the tested conditions.",
   "hashtags": [
-    "#Polyurea",
-    "#ProtectiveCoatings",
+    "#PolyureaCoatings",
     "#ReinforcedConcrete",
     "#BlastResistance",
+    "#FragmentContainment",
     "#ComputationalMechanics"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Enhancing Blast Resistance of Reinforced Concrete Slabs Using Polyurea Coatings: Experimental and Numerical Analysis Under Contact Explosions",
   "paper_date": "2026-01-01",
   "paper_category": "AI Process Optimization",
-  "generated_at": "2026-12-30T18:21:47",
+  "generated_at": "2026-12-31T18:31:49",
   "generator": "openai"
 }
