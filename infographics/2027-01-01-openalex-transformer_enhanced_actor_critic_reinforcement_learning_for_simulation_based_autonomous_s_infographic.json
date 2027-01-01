@@ -1,0 +1,26 @@
+{
+  "key_insight": "A Transformer-enhanced actor–critic controller achieved 98.8% task success and 0.96 mm positioning error in simulated sequential robotic spot welding.",
+  "engineering_relevance": "Sequence-aware control could help balance positioning, contact force, motion smoothness, energy, time, and safety in robotic spot-welding workflows.",
+  "method": [
+    "Shared temporal encoder with deterministic actor–critic learning.",
+    "Auxiliary safety and process-quality outputs with a multi-objective reward.",
+    "Comparison with PPO, DDPG, and TD3 plus a controlled 2 × 2 encoder–reward ablation."
+  ],
+  "evidence_signal": "Reported simulations yielded an average reward of 1268.9, contact-force RMSE of 24.3 N, and a process-quality proxy of 0.94; ablations showed descriptive gains from both factors, with some sub-additive interactions.",
+  "watch_item": "Missing raw multi-seed data, authenticated physical trials, complete hyperparameters, and instrumented runtime logs leave statistical reliability, physical weld quality, and deployment feasibility unverified.",
+  "hashtags": [
+    "#RoboticWelding",
+    "#ReinforcementLearning",
+    "#TransformerModels",
+    "#SimulationBasedControl",
+    "#AIProcessOptimization"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2027-01-01-openalex-transformer_enhanced_actor_critic_reinforcement_learning_for_simulation_based_autonomous_s",
+  "paper_title": "Transformer-Enhanced Actor-Critic Reinforcement Learning for Simulation-Based Autonomous Spot-Welding Control of Robotic Manipulators",
+  "paper_date": "2027-01-01",
+  "paper_category": "AI Process Optimization",
+  "generated_at": "2027-01-01T18:47:00",
+  "generator": "openai"
+}

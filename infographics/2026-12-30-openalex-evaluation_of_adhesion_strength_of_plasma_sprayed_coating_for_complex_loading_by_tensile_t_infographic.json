@@ -1,19 +1,19 @@
 {
-  "key_insight": "Coating adhesion under tensile loading is better evaluated by combining interface shear and normal peeling stresses than by considering shear alone.",
-  "engineering_relevance": "The method supports more reliable adhesion assessment of plasma-sprayed coatings where free-edge stresses can initiate delamination.",
+  "key_insight": "Coating adhesion under tensile loading is better evaluated by combining interface shear and normal peeling stresses than by using a traditional shear-lag approach alone.",
+  "engineering_relevance": "The method supports adhesion assessment of plasma-sprayed coatings where complex stresses near coating edges can initiate delamination.",
   "method": [
-    "Use a flat tensile specimen with a coated substrate.",
+    "Use a flat tensile specimen with a coating on a substrate.",
     "Apply elasticity theory to account for combined interface shear and peeling stresses.",
-    "Evaluate free-edge stresses using finite element analysis."
+    "Evaluate plasma-sprayed Co–Cr coatings of varying thicknesses using finite element calculations."
   ],
-  "evidence_signal": "Evaluation of plasma-sprayed Co–Cr coatings of various thicknesses found the combined-stress approach more accurate and reliable than the traditional shear-lag approach, with simulations identifying free-edge stresses as failure initiators.",
-  "watch_item": "The abstract provides no quantitative accuracy metrics or evidence of applicability beyond the studied Co–Cr coatings.",
+  "evidence_signal": "Finite element calculations identified coating free-edge regions as failure-initiation sites, and the abstract reports greater accuracy and reliability for the combined-stress approach than for shear-lag analysis.",
+  "watch_item": "The abstract provides no quantitative accuracy gains or validation range beyond the studied Co–Cr coatings and thicknesses.",
   "hashtags": [
     "#PlasmaSpray",
     "#CoatingAdhesion",
-    "#Delamination",
+    "#InterfaceMechanics",
     "#FiniteElementAnalysis",
-    "#InterfaceMechanics"
+    "#TensileTesting"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Evaluation of adhesion strength of plasma‑sprayed coating for complex loading by tensile test",
   "paper_date": "2026-12-30",
   "paper_category": "Coating Microstructure",
-  "generated_at": "2026-12-31T18:31:38",
+  "generated_at": "2027-01-01T18:47:22",
   "generator": "openai"
 }

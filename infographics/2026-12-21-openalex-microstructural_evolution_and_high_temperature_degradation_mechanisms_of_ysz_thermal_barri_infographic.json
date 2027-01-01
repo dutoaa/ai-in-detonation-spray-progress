@@ -1,19 +1,19 @@
 {
-  "key_insight": "Precursor injection rate creates a performance trade-off: F30 favors adhesion and thermal-shock resistance, while F60 better limits oxidation.",
-  "engineering_relevance": "YSZ thermal barrier coating design should match crack morphology to whether thermal cycling or prolonged high-temperature oxidation dominates service.",
+  "key_insight": "Precursor injection rate creates a trade-off in SP-HVFS YSZ coatings: F30 improves adhesion and thermal-shock endurance, while F60 better resists oxidation.",
+  "engineering_relevance": "Coating selection should balance thermal cycling demands against oxygen-barrier performance rather than optimize a single durability metric.",
   "method": [
-    "Deposit YSZ onto APS-NiCrAlY bond coats using solution precursor high-velocity flame spraying.",
-    "Compare injection rates of 30 and 60 cm³/min at a 10 cm standoff distance.",
-    "Evaluate microstructure, adhesion, thermal-shock resistance, and oxidation at 1100°C."
+    "Deposit YSZ on APS-NiCrAlY bond coats using solution precursor high-velocity flame spraying.",
+    "Compare precursor injection rates of 30 and 60 cm³/min at a 10 cm standoff distance.",
+    "Evaluate microstructure, adhesion, thermal-shock endurance, and oxidation at 1100°C."
   ],
   "evidence_signal": "F30 achieved 19.88 MPa adhesion and 240 thermal-shock cycles versus F60's 6.22 MPa and 105 cycles, but F60 had a lower oxidation rate constant (0.211 versus 0.326 µm²/h).",
-  "watch_item": "The abstract does not report replication or uncertainty, limiting confidence in the generalizability of the measured performance differences.",
+  "watch_item": "F30's wider vertical cracks promote oxygen ingress; the abstract does not report uncertainty or performance under combined thermal cycling and oxidation.",
   "hashtags": [
     "#ThermalBarrierCoatings",
     "#YSZ",
     "#SPHVFS",
-    "#Microstructure",
-    "#HighTemperatureOxidation"
+    "#MicrostructureEngineering",
+    "#HighTemperatureMaterials"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Microstructural evolution and high-temperature degradation mechanisms of YSZ thermal barrier coatings deposited via solution precursor high-velocity flame spraying",
   "paper_date": "2026-12-21",
   "paper_category": "Coating Quality Prediction",
-  "generated_at": "2026-12-31T18:31:53",
+  "generated_at": "2027-01-01T18:47:31",
   "generator": "openai"
 }
