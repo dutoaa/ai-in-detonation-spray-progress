@@ -1,0 +1,50 @@
+{
+  "repo_title": "AI in Detonation Spray and Detonation Spray Coating",
+  "period": "year",
+  "label": "2026",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 571,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026",
+    "executive_summary": "The supplied 2026 literature supports a review of advances relevant to AI-enabled detonation spray and detonation spray coating, but does not establish direct progress in experimentally validated AI control or optimization of detonation spraying itself. The strongest direct evidence concerns coating materials, comparative deposition studies, and post-deposition treatments: laser remelting reduced porosity in detonation-sprayed NiCrFeBSiC, ultrasonic surface modification increased the hardness of detonation-sprayed WC–Co–Cr, and additional studies examined protective Ni-based coatings and high-entropy alloy tribocorrosion. In parallel, adjacent welding research reported multimodal defect detection, physics-informed parameter recommendation, and simulation–sensor–machine-learning integration. These methods suggest transferable research directions rather than demonstrated detonation-spray capabilities. A particularly important methodological contribution was evidence that insufficiently independent evaluation data can inflate defect-classification accuracy. Overall, the supplied evidence identifies coating datasets and adjacent AI methods that could support future development, while leaving their integration and validation in detonation spraying unresolved. This assessment relies on the supplied metadata and frequently truncated abstracts; publication details and full-text results have not been independently verified.",
+    "major_themes": [
+      "Direct detonation-spray advances are primarily experimental materials and surface-engineering studies, not demonstrated AI applications.",
+      "Post-deposition treatment is an important optimization dimension: laser remelting and ultrasonic modification alter coating porosity, microstructure, and hardness.",
+      "Comparisons among detonation spraying, HVOF, and APS emphasize that deposition route and treatment history must be represented in predictive models.",
+      "Adjacent welding AI combines images, acoustic signals, temporal modeling, and explainability for process monitoring; transfer to detonation spraying remains untested.",
+      "Physics-informed parameter recommendation and hybrid digital twins offer potential frameworks for data-efficient coating optimization.",
+      "Independent evaluation, uncertainty assessment, and resistance to dataset leakage are prerequisites for credible AI-based coating inspection."
+    ],
+    "notable_papers": [
+      "Effect of Laser Remelting on the Microstructure, Mechanical and Tribological Properties of Detonation-Sprayed NiCrFeBSiC Coatings for Mechanical Engineering Applications — Directly relevant experimental evidence: laser remelting reduced reported porosity from 0.306 ± 0.014% to 0.15 ± 0.09%, with densification and reduced coating thickness. The principal reported crystalline phases were preserved. These measurements could support future process–structure modeling, but the abstract does not report AI.",
+      "Ultrasonic Surface Modification of WC-Co-Cr Thermal Spray Coatings: Microstructure, Mechanical Properties and Performance — Compares detonation spraying, HVOF, and APS before and after ultrasonic nanocrystal surface modification. The reported DS + UNSM microhardness reached 1468 HV. Its comparative design is relevant to future models that jointly consider deposition route and post-treatment.",
+      "Microstructure and surface performance of detonation gun sprayed 80Ni20Cr and NiCrAlY coatings on Al 6061-T6 substrate for structural applications — Extends direct evidence for protective D-gun coatings on aluminum. The supplied abstract reports a denser, lower-porosity NiCrAlY coating than 80Ni20Cr and broad microstructural and surface-performance characterization, without an AI component.",
+      "TRIBOCORROSION BEHAVIOR OF CoCrFeNiMn HIGH-ENTROPY ALLOY COATINGS PRODUCED BY ATMOSPHERIC PLASMA, HVOF AND DETONATION SPRAYING IN 3.5 wt.% NaCl SOLUTION — Investigates deposition-route and annealing effects under coupled sliding and corrosion. Different treatment states were selected for testing across deposition routes, an important qualification for comparative interpretation. The truncated abstract does not establish a performance ranking.",
+      "Explainable Temporal Attention-based Defect Detection For Fillet Joints in Real-Time Gas Metal Arc Welding Based on Multi-modal Data — Reports image-and-sound-based defect detection with an F1 score of 0.99 and explainability analysis. It provides an adjacent example of multimodal monitoring, not evidence of equivalent performance in detonation spraying.",
+      "Automatic classification of welding defects in radiographic images: from the radiographic method to deep learning — Demonstrates the importance of evaluation independence. Fine-tuned ResNet-18 accuracy fell from 0.984 to 0.883 under specimen grouping rather than segment grouping. This is directly relevant to designing trustworthy coating-image benchmarks.",
+      "A hybrid digital twin framework for friction stir welding integrating multi-physics simulation, sensor data, and machine learning — Presents an adjacent framework combining physical simulation, sensor acquisition, and predictive analytics. It motivates similar integration for detonation spraying, although the supplied abstract does not demonstrate transfer or quantify a detonation-spray benefit.",
+      "Development and optimization of parameter recommendation model for automotive resistance spot welding — Introduces ensemble-based parameter generation with a physics-informed heating-intensity constraint. It illustrates how physical constraints may help address ambiguity and generalization in inverse process design, while remaining specific to resistance spot welding."
+    ],
+    "field_progress": [
+      "Direct detonation-spray studies expanded the supplied evidence on composition, deposition route, and post-treatment effects. Their contribution is a stronger experimental foundation for future predictive modeling, rather than demonstrated AI deployment.",
+      "Coating characterization increasingly connects multiple outcomes, including porosity, phase constitution, hardness, wear, and corrosion. This supports a multi-objective framing of future optimization instead of relying on hardness alone.",
+      "Adjacent manufacturing AI explored integrated workflows spanning sensing, prediction, physical constraints, and parameter recommendation. The supplied studies establish methodological options, but not validated detonation-spray workflows.",
+      "The radiographic classification study strengthens the case for specimen-independent evaluation. Comparable safeguards would be needed when coating datasets contain multiple images or measurements from the same coupon or deposition run."
+    ],
+    "open_questions": [
+      "What detonation-spray datasets can link deposition conditions, powder characteristics, substrate preparation, and post-treatment to independently measured coating properties?",
+      "Can image, acoustic, and other process signals identify coating-relevant changes despite the intermittent nature of detonation spraying, and how should predictions be validated against destructive characterization?",
+      "Which physical constraints improve parameter recommendation without obscuring uncertainty or restricting models to a narrow material and equipment domain?",
+      "How well do models generalize across coating compositions, substrates, machines, deposition runs, and laboratories when evaluation excludes shared specimens and correlated image patches?",
+      "Can multi-objective optimization balance adhesion, porosity, phase stability, wear, corrosion, and processing cost, and can proposed improvements be confirmed in prospective experiments?",
+      "How should deposition and post-treatment effects be separated when comparative studies use different treatment histories or select test conditions using preliminary performance measurements?"
+    ],
+    "outlook": "The most defensible next step is to connect direct detonation-spray experiments with carefully validated AI methods, rather than infer readiness from adjacent welding results. A focused program would collect traceable process–structure–property data, establish simple predictive baselines, introduce physical constraints where justified, and test generalization using independent deposition runs and specimens. Laser remelting and ultrasonic modification should be included as explicit process variables because the supplied studies show that post-treatment can substantially alter coating characteristics. Digital twins, multimodal monitoring, and inverse parameter recommendation are promising directions, but claims of progress in AI-enabled detonation spraying should ultimately depend on prospective coating experiments, calibrated uncertainty, and measurable improvements over established practice.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026.md",
+  "generated_at": "2027-01-02T08:40:54"
+}
